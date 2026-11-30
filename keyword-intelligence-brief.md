@@ -170,7 +170,7 @@ From top 5 results across all 6 seed keywords:
 |------|-----|----------------|-------------------|----------------------|
 | Homepage | / | local seo mcallen tx | local seo mcallen, seo agency rgv, digital marketing agency mcallen tx | Local SEO McAllen TX \| Get More Calls From Google \| RankRGV |
 | Local SEO | /local-seo/ | seo company mcallen | seo services mcallen tx, google business profile optimization, google maps optimization | SEO Company McAllen \| Local SEO Services for the RGV \| RankRGV |
-| Web Design | /web-design/ | web design mcallen | web design mcallen tx, website design mcallen, web developer mcallen | Web Design McAllen TX \| 99+ PageSpeed, Built to Convert \| RankRGV |
+| Web Design | /web-design/ | web design mcallen | web design mcallen tx, website design mcallen, web developer mcallen | Web Design McAllen TX \| 99+ PageSpeed Goal, Built to Convert \| RankRGV |
 | Business Automation | /business-automation/ | business automation mcallen | lead capture mcallen, missed call text back mcallen, ai automation mcallen | Business Automation McAllen TX \| Never Miss a Lead Again \| RankRGV |
 | Service Areas Hub | /service-areas/ | digital marketing service areas rgv | seo services rio grande valley, web design rgv | Digital Marketing Service Areas \| RGV-Wide Coverage \| RankRGV |
 | McAllen Hub | /service-areas/mcallen/ | digital marketing mcallen tx | seo company mcallen, web design mcallen, mcallen digital marketing agency | Digital Marketing Agency McAllen TX \| Local SEO & Web Design \| RankRGV |

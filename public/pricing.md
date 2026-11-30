@@ -39,7 +39,7 @@ RankRGV offers transparent, flat-fee pricing with no long-term contracts and no 
 
 ### Foundation
 - **Price**: $1,500 one-time
-- **Included**: 5–7 pages, 99+ Google PageSpeed score, mobile-first design, GBP-connected and schema-ready, contact form with lead capture, basic local SEO foundation
+- **Included**: 5–7 pages, a goal of 99+ on Google PageSpeed, mobile-first design, GBP-connected and schema-ready, contact form with lead capture, basic local SEO foundation
 
 ### Growth
 - **Price**: $2,500 one-time
