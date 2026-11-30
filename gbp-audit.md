@@ -110,7 +110,7 @@ Additional businesses appearing in the pack (not consistently top 3, but worth n
 
 **Ready-to-paste 750-character description** (verified: exactly 750 chars):
 
-> RankRGV is McAllen's local SEO and digital marketing agency, built for Rio Grande Valley businesses ready to stop being invisible on Google. We specialize in local SEO and Google Maps optimization, high-performance web design with 99+ PageSpeed scores, and business automation that captures and responds to leads 24/7. Our clients in McAllen, Brownsville, Edinburg, Harlingen, Mission, and Pharr see real outcomes — more phone calls, booked appointments, and new customers — not just traffic reports with no context. We know the RGV market, the bilingual customer base, and exactly what it takes to outrank the competition across South Texas. No monthly contracts. Real-time, transparent reporting. Results measured in revenue, not vanity metrics
+> RankRGV is McAllen's local SEO and digital marketing agency, built for Rio Grande Valley businesses ready to stop being invisible on Google. We specialize in local SEO and Google Maps optimization, high-performance web design with a goal of 99+ on PageSpeed, and business automation that captures and responds to leads 24/7. Our clients in McAllen, Brownsville, Edinburg, Harlingen, Mission, and Pharr see real outcomes — more phone calls, booked appointments, and new customers — not just traffic reports with no context. We know the RGV market, the bilingual customer base, and exactly what it takes to outrank the competition across South Texas. No monthly contracts. Real-time, transparent reporting. Results measured in revenue, not vanity metrics
 
 *Copy-paste this exactly. Do not add punctuation after "metrics" — that would push to 751.*
 
@@ -125,7 +125,7 @@ Additional businesses appearing in the pack (not consistently top 3, but worth n
 
 **Recommended Products entries:**
 1. **Local SEO McAllen** — "Google Maps optimization and local search strategy for McAllen businesses. We build profiles, citations, and content that put you in the top 3 of the local map pack."
-2. **Web Design McAllen** — "High-performance websites for RGV businesses — 99+ PageSpeed, built-in SEO, and mobile-first design that converts visitors into leads."
+2. **Web Design McAllen** — "High-performance websites for RGV businesses — a goal of 99+ on PageSpeed, built-in SEO, and mobile-first design that converts visitors into leads."
 3. **Business Automation** — "Missed call text-back, AI lead response within 60 seconds, review request automation, and CRM integration for McAllen and RGV businesses."
 
 ---
