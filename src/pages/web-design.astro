@@ -24,7 +24,7 @@ const faqs = [
   {
     question: 'How much does a website cost for a McAllen small business?',
     answer:
-      "Our websites start at $1,500 for a 5–7 page Foundation site and $2,500 for a 10–15 page Growth site with a page for each service and pages for the cities where you have customers, plus sales tax. Larger multi-city builds are quoted custom. The number that matters more is the return: a site that generates 5 new calls per month pays for itself in weeks. We start with a free discovery call and give you a fixed price before any work begins. No surprises.",
+      "Our websites start at $1,500 for a 5–7 page Foundation site and $2,500 for a 10–15 page Growth site with a page for each service and pages for the cities where you have customers, plus sales tax. Larger multi-city builds are quoted custom. A site that consistently brings new calls can pay for itself. We do not promise a call count. We start with a free discovery call and give you a fixed price before any work begins. No surprises.",
   },
   {
     question: 'How long does it take to build a website?',
@@ -54,7 +54,7 @@ const faqs = [
   {
     question: 'Will my website work perfectly on mobile phones?',
     answer:
-      "Yes, and this isn't optional. Over 60% of local searches in McAllen happen on mobile. We build mobile-first: the mobile version is built first, and the desktop version extends from there. Every button, form, and navigation element is tested on real mobile devices before launch. Google also uses mobile-first indexing, meaning your mobile site is what Google actually crawls and ranks.",
+      "Yes, and this isn't optional. Google uses the mobile version of a site's content for indexing and ranking, which is why we build the mobile version first. Every button, form, and navigation element is tested on real mobile devices before launch. Google also uses mobile-first indexing, meaning your mobile site is what Google actually crawls and ranks.",
   },
 ];
 
@@ -109,7 +109,7 @@ const schema = [
   <Hero
     badge="Web Design & Development · McAllen, TX"
     headline='Websites that rank, load fast,<br /><span class="gradient-text">and actually convert.</span>'
-    subheadline="Most McAllen business websites look fine and do nothing. We build sites that show up on Google, load in under a second, and turn visitors into calls."
+    subheadline="Most McAllen business websites look fine and do nothing. We build sites that show up on Google and turn visitors into calls. Goal: Largest Contentful Paint under 2.5 seconds on a phone."
     visualType="pagespeed"
     secondaryCTA={{ label: 'See how it works', href: '#how-we-work' }}
   />
@@ -117,7 +117,7 @@ const schema = [
   <TrustSignals
     stats={[
       { value: '99+', label: 'Google PageSpeed Goal' },
-      { value: '<1s', label: 'Average load time' },
+      { value: '', label: 'Goal: Largest Contentful Paint under 2.5 seconds on a phone.' },
       { value: '100%', label: 'Mobile-first builds' },
       { value: '0', label: 'Cookie-cutter templates' },
     ]}
@@ -133,7 +133,7 @@ const schema = [
             A website is your best salesperson, or your worst first impression.
           </h2>
           <p class="text-text-muted text-lg leading-relaxed mb-6">
-            When a McAllen customer searches for your service, clicks your link, and lands on a slow or outdated website: they leave within 3 seconds. That's a customer you paid for (through SEO or ads) that you just lost to a competitor.
+            A slow site can lose the visitors you already attracted. Google's Core Web Vitals guidance is that sites should strive to have Largest Contentful Paint of 2.5 seconds or less. That's a customer you paid for (through SEO or ads) that you just lost to a competitor.
           </p>
           <p class="text-text-muted text-lg leading-relaxed mb-6">
             The bar for web design and website development in the RGV is still remarkably low. Most local business sites load slowly, aren't optimized for mobile, and have no real SEO structure. A properly built, fast-loading site stands out immediately: to visitors and to Google.
@@ -146,11 +146,11 @@ const schema = [
         <!-- Website performance visual -->
         <div class="reveal reveal-delay-1">
           <div class="bg-bg-surface rounded-2xl border border-border p-8">
-            <div class="text-xs text-text-muted font-medium uppercase tracking-wider mb-5">RankRGV site vs. typical RGV business site</div>
+            <div class="text-xs text-text-muted font-medium uppercase tracking-wider mb-5">rankrgv.com performance example</div>
             <div class="space-y-5">
               {[
-                { label: 'PageSpeed Score', ours: '99', theirs: '42', better: true },
-                { label: 'Mobile load time', ours: '0.8s', theirs: '5.4s', better: true },
+                { label: 'PageSpeed Score', ours: '99', theirs: '—', better: true },
+                { label: 'Mobile load time', ours: '0.8s', theirs: '—', better: true },
                 { label: 'Google ranking signals', ours: 'Optimized', theirs: 'Missing', better: true },
                 { label: 'Schema markup', ours: '✓', theirs: '✗', better: true },
                 { label: 'City-specific pages', ours: '✓', theirs: '✗', better: true },
@@ -164,7 +164,7 @@ const schema = [
               <div class="grid grid-cols-3 items-center gap-3 text-xs text-text-muted mt-2 pt-3 border-t border-border">
                 <div></div>
                 <div class="text-center font-semibold text-brand-blue">RankRGV</div>
-                <div class="text-center">Typical local site</div>
+                <div class="text-center">Example of a slow, unoptimized site, not a measured average of RGV businesses.</div>
               </div>
             </div>
           </div>
@@ -190,12 +190,12 @@ const schema = [
           {
             icon: 'M13 10V3L4 14h7v7l9-11h-7z',
             title: '99+ PageSpeed Goal',
-            body: 'Every site we build aims for 99+ on Google PageSpeed. Fast sites rank higher, convert better, and keep visitors from bouncing. We build in Astro: the fastest web framework available.',
+            body: 'Every site we build aims for 99+ on Google PageSpeed. Fast sites rank higher, convert better, and keep visitors from bouncing. We build in Astro, a framework we use because it produces fast, low-JavaScript pages.',
           },
           {
             icon: 'M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z',
             title: 'Mobile-First Design',
-            body: "60%+ of McAllen searches happen on mobile. We build the mobile version first. Every button, form, and navigation element is tested on real phones before launch.",
+            body: "Google uses the mobile version of a site's content for indexing and ranking, which is why we build the mobile version first. Every button, form, and navigation element is tested on real phones before launch.",
           },
           {
             icon: 'M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z',
@@ -251,10 +251,10 @@ const schema = [
         </h2>
         <div class="space-y-5 text-text-muted text-lg leading-relaxed">
           <p class="reveal reveal-delay-1">
-            We audit dozens of RGV business websites every month. The same problems show up every time: sites loading in 6+ seconds, no city-specific pages, title tags that say "Home," and zero schema markup. These are not cosmetic problems: they're ranking killers.
+            We audit RGV business websites as part of discovery and the free listing check. The same problems show up every time: sites loading in 6+ seconds, no city-specific pages, title tags that say "Home," and zero schema markup. These are not cosmetic problems: they're ranking killers.
           </p>
           <p class="reveal reveal-delay-2">
-            A slow website doesn't just annoy visitors: Google uses page speed as a direct ranking signal. A site that loads in 5 seconds ranks lower than one that loads in under a second, all else being equal. In a market where most businesses have weak sites, this gap is an opportunity.
+            A slow website doesn't just annoy visitors: Google uses page speed as a direct ranking signal. Google's Core Web Vitals guidance is that sites should strive to have Largest Contentful Paint of 2.5 seconds or less. In a market where most businesses have weak sites, this gap is an opportunity.
           </p>
           <p class="reveal reveal-delay-3">
             The good news: the RGV market is still catching up. Businesses that invest in a properly built, fast-loading, SEO-optimized website now will dominate their category for years. The ones that don't will spend that same time wondering why their phone doesn't ring.
@@ -264,8 +264,7 @@ const schema = [
         <!-- Common website problems -->
         <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-4 reveal reveal-delay-4">
           {[
-            { problem: 'Site loads in 5+ seconds', impact: 'Visitors leave, rankings drop' },
-            { problem: 'Not mobile-optimized', impact: '60%+ of traffic bounces' },
+            { problem: 'Not mobile-optimized', impact: 'If the site is weak on mobile, you lose customers who are already on their phones.' },
             { problem: 'No city-specific pages', impact: "Can't rank for local searches" },
             { problem: 'Missing schema markup', impact: 'Google ignores key signals' },
             { problem: 'Generic title tags', impact: 'No keyword targeting' },
@@ -318,7 +317,7 @@ const schema = [
       </div>
 
       <p class="text-center text-text-muted text-sm max-w-2xl mx-auto reveal">
-        We only take on 2 new website builds a month, by design. Every build gets a full discovery process, custom copy, and our 99+ PageSpeed goal. We'd rather turn away a fast yes than rush your launch.
+        We limit how many new website builds we take on at a time, so each one gets a full discovery process. Every build gets a full discovery process, custom copy, and our 99+ PageSpeed goal. We'd rather turn away a fast yes than rush your launch.
       </p>
     </div>
   </section>
