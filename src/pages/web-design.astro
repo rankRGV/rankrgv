@@ -54,7 +54,7 @@ const faqs = [
   {
     question: 'Will my website work perfectly on mobile phones?',
     answer:
-      "Yes, and this isn't optional. Google uses the mobile version of a site's content for indexing and ranking, which is why we build the mobile version first. Every button, form, and navigation element is tested on real mobile devices before launch. Google also uses mobile-first indexing, meaning your mobile site is what Google actually crawls and ranks.",
+      "Yes, and this isn't optional. Google uses the mobile version of a site's content for indexing and ranking, which is why we build the mobile version first. Every button, form, and navigation element is tested on real mobile devices before launch.",
   },
 ];
 
@@ -69,7 +69,7 @@ const howToSteps = [
   },
   {
     name: 'Design & Build',
-    text: "We build your site in Astro: the fastest-loading web framework available. Every page is mobile-first, built for a 99+ PageSpeed goal, and coded clean. No page builders, no bloated plugins, no WordPress vulnerabilities. Pure, fast, crawlable HTML.",
+    text: "We build your site in Astro, a framework we use because it produces fast, low-JavaScript pages. Every page is mobile-first, built for a 99+ PageSpeed goal, and coded clean. No page builders, no bloated plugins, no WordPress vulnerabilities. Pure, fast, crawlable HTML.",
   },
   {
     name: 'Content & Copy',
@@ -117,7 +117,7 @@ const schema = [
   <TrustSignals
     stats={[
       { value: '99+', label: 'Google PageSpeed Goal' },
-      { value: '', label: 'Goal: Largest Contentful Paint under 2.5 seconds on a phone.' },
+      { value: 'Goal', label: 'Mobile LCP under 2.5 seconds', compact: true },
       { value: '100%', label: 'Mobile-first builds' },
       { value: '0', label: 'Cookie-cutter templates' },
     ]}
@@ -149,23 +149,17 @@ const schema = [
             <div class="text-xs text-text-muted font-medium uppercase tracking-wider mb-5">rankrgv.com performance example</div>
             <div class="space-y-5">
               {[
-                { label: 'PageSpeed Score', ours: '99', theirs: '—', better: true },
-                { label: 'Mobile load time', ours: '0.8s', theirs: '—', better: true },
-                { label: 'Google ranking signals', ours: 'Optimized', theirs: 'Missing', better: true },
-                { label: 'Schema markup', ours: '✓', theirs: '✗', better: true },
-                { label: 'City-specific pages', ours: '✓', theirs: '✗', better: true },
-              ].map(({ label, ours, theirs, better }) => (
-                <div class="grid grid-cols-3 items-center gap-3 text-sm">
+                { label: 'PageSpeed Score', ours: '99' },
+                { label: 'Mobile load time', ours: '0.8s' },
+                { label: 'Google ranking signals', ours: 'Optimized' },
+                { label: 'Schema markup', ours: '✓' },
+                { label: 'City-specific pages', ours: '✓' },
+              ].map(({ label, ours }) => (
+                <div class="grid grid-cols-2 items-center gap-3 text-sm">
                   <div class="text-text-muted">{label}</div>
                   <div class="text-center font-bold text-brand-blue bg-brand-blue/5 rounded-lg py-1.5 px-3">{ours}</div>
-                  <div class="text-center font-medium text-text-muted/50 bg-bg rounded-lg py-1.5 px-3">{theirs}</div>
                 </div>
               ))}
-              <div class="grid grid-cols-3 items-center gap-3 text-xs text-text-muted mt-2 pt-3 border-t border-border">
-                <div></div>
-                <div class="text-center font-semibold text-brand-blue">RankRGV</div>
-                <div class="text-center">Example of a slow, unoptimized site, not a measured average of RGV businesses.</div>
-              </div>
             </div>
           </div>
         </div>
@@ -317,7 +311,7 @@ const schema = [
       </div>
 
       <p class="text-center text-text-muted text-sm max-w-2xl mx-auto reveal">
-        We limit how many new website builds we take on at a time, so each one gets a full discovery process. Every build gets a full discovery process, custom copy, and our 99+ PageSpeed goal. We'd rather turn away a fast yes than rush your launch.
+        We limit how many new website builds we take on at a time, so each one gets a full discovery process. Every build gets custom copy and our 99+ PageSpeed goal. We'd rather turn away a fast yes than rush your launch.
       </p>
     </div>
   </section>
