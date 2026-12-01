@@ -84,7 +84,7 @@ const schema = [
         <span class="gradient-text">Antes que su competencia.</span>
       </h1>
       <p class="text-lg sm:text-xl text-white/70 leading-relaxed mb-10 max-w-2xl">
-        El Map Pack de Google captura el 40% de todos los clics en búsquedas locales. RankRGV trabaja para que negocios del Valle aparezcan ahí, con estrategias que funcionan en el mercado del RGV.
+        El informe de septiembre de 2026 de First Page Sage, para EE. UU., encontró que los tres resultados del Map Pack tuvieron un promedio de clics del 13.1%. En el mismo informe, el Map Pack y el Perfil de Empresa de Google recibieron el 8.6% de los clics de descubrimiento en 2026. RankRGV trabaja para que negocios del Valle aparezcan ahí, con estrategias que funcionan en el mercado del RGV.
       </p>
       <div class="flex flex-col sm:flex-row gap-4">
         <a href={graderHref('seo-local-hero', 'es')} class="btn-primary">
@@ -149,10 +149,9 @@ const schema = [
           {[
             { value: 'Mensual', label: 'reporte fácil de entender', suffix: '' },
             { value: '0', label: 'contratos a largo plazo', suffix: '' },
-            { value: '40%', label: 'de clics van al Map Pack de Google', suffix: '' },
             { value: '6', label: 'ciudades del RGV que atendemos', suffix: '' },
-          ].map(({ value, label }) => (
-            <div class="bg-bg rounded-xl p-5 border border-border text-center">
+          ].map(({ value, label }, i) => (
+            <div class:list={["bg-bg rounded-xl p-5 border border-border text-center", { "col-span-2": i === 2 }]}>
               <div class="text-2xl font-extrabold gradient-text mb-1">{value}</div>
               <div class="text-xs text-text-muted leading-tight">{label}</div>
             </div>
