@@ -35,7 +35,7 @@ export const services: Service[] = [
     primaryKeyword: 'rgv web design',
     titleTag: 'RGV Web Design | Fast Astro Sites Built to Convert | RankRGV',
     metaDescription:
-      'Web design for Rio Grande Valley businesses: fast-loading, built to rank and convert. 99+ Lighthouse scores from day one. Call (956) 391-5991.',
+      'Web design for Rio Grande Valley businesses: fast-loading, built to rank and convert. We aim for 99+ on Lighthouse. Call (956) 391-5991.',
   },
   {
     slug: 'ads-management',
