@@ -1,6 +1,7 @@
 ---
 import ServiceLayout from '@/layouts/ServiceLayout.astro';
 import Hero from '@/components/Hero.astro';
+import ClientLogos from '@/components/ClientLogos.astro';
 import TrustSignals from '@/components/TrustSignals.astro';
 import HowWeWork from '@/components/HowWeWork.astro';
 import Testimonials from '@/components/Testimonials.astro';
@@ -153,11 +154,13 @@ const schema = [
   <Hero
     badge="Google & Meta Ads Management"
     headline='More leads now.<br /><span class="gradient-text">While SEO keeps compounding.</span>'
-    subheadline="Paid ads are how you create pipeline this month while your long-term rankings are still being built. We manage Google Ads and Meta Ads for RGV businesses on a flat monthly fee, no commissions, no setup fees, no long-term lock-in."
+    subheadline="Ads bring calls this month while your rankings are still being built. We run Google and Meta ads for RGV businesses on a flat monthly fee. No commissions, no setup fees, no long contracts."
     secondaryCTA={{ label: 'See how it works', href: '#how-we-work' }}
     mockupQuery="google ads management mcallen tx"
     mockupCategory="Ads Management · McAllen, TX"
   />
+
+  <ClientLogos />
 
   <TrustSignals
     stats={[

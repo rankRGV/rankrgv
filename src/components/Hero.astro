@@ -11,6 +11,9 @@ interface Props {
   visualType?: 'map-pack' | 'pagespeed' | 'sms'; // which right-side visual to render
   mockupQuery?: string;    // text in the fake search bar (map-pack only)
   mockupCategory?: string; // "type · City, TX" line under result #1 (map-pack only)
+  // When set, the right side shows the free Business Grader form instead of the visual.
+  // The value becomes utm_content so each page's grader leads stay separate.
+  graderContent?: string;
 }
 
 const {
@@ -23,7 +26,9 @@ const {
   visualType = 'map-pack',
   mockupQuery = 'local seo mcallen tx',
   mockupCategory = 'Marketing Agency · McAllen, TX',
+  graderContent,
 } = Astro.props;
+const hasSide = showVisual || !!graderContent;
 ---
 
 <section class="hero-bg pt-10 pb-20 lg:pt-20 lg:pb-28 relative overflow-hidden" aria-label="Hero">
@@ -31,7 +36,7 @@ const {
   <div class="absolute inset-0 bg-brand-blue/15 pointer-events-none" aria-hidden="true"></div>
 
   <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class={showVisual ? 'grid grid-cols-1 lg:grid-cols-[1.15fr_1fr] gap-12 xl:gap-20 items-center' : 'max-w-3xl'}>
+    <div class={hasSide ? 'grid grid-cols-1 lg:grid-cols-[1.15fr_1fr] gap-12 xl:gap-20 items-center' : 'max-w-3xl'}>
 
       <!-- Left: Text content -->
       <div>
@@ -82,8 +87,25 @@ const {
         </div>
       </div>
 
+      <!-- Right: free Business Grader form (same form and proof as the homepage hero) -->
+      {graderContent && (
+        <aside class="hero-grader relative bg-white rounded-2xl overflow-hidden" aria-labelledby="hero-grader-heading">
+          <form action={`${site.graderUrl}/`} method="get" class="p-5 sm:p-6 space-y-2.5">
+            <input type="hidden" name="utm_source" value="rankrgv.com" /><input type="hidden" name="utm_medium" value="website" /><input type="hidden" name="utm_campaign" value="business-grader" /><input type="hidden" name="utm_content" value={graderContent} />
+            <p id="hero-grader-heading" class="text-base font-bold text-text">Check your Google listing in 60 seconds</p>
+            <label class="block"><span class="sr-only">Your business name</span><input name="business" type="text" maxlength="60" autocomplete="organization" placeholder="Your business name" class="hero-grader-input" /></label>
+            <button type="submit" class="hero-grader-btn">Check my Google listing</button>
+            <p class="pt-1 text-xs text-text-muted">A free automated snapshot of your public Google Business listing. No signup. For a personal audit, talk with Eddie.</p>
+          </form>
+          <figure class="m-0 px-3.5 pb-3.5">
+            <img src="/images/grader-report-cool-aid.webp" alt="RankRGV Business Grader report for Cool Aid Air Conditioning in Edinburg: Google profile score 98 out of 100, excellent" width="1120" height="570" loading="lazy" decoding="async" class="block w-full h-auto rounded-lg" />
+            <figcaption class="mt-2 text-xs text-text-muted">A real listing check. Cool Aid Air Conditioning, a RankRGV client, scanned Oct 8, 2026.</figcaption>
+          </figure>
+        </aside>
+      )}
+
       <!-- Right: Service-specific visual -->
-      {showVisual && (
+      {showVisual && !graderContent && (
         <div class="hidden lg:block relative px-6 pt-6 pb-8">
           <!-- Glow behind card -->
           <div class="absolute inset-0 bg-brand-blue/15 rounded-3xl blur-3xl" aria-hidden="true"></div>
@@ -357,3 +379,11 @@ const {
     </div>
   </div>
 </section>
+
+<style>
+  .hero-grader { box-shadow: 0 30px 60px -20px rgb(0 0 0 / .6), 0 0 0 1px rgb(255 255 255 / .08); }
+  .hero-grader-input { width: 100%; height: 50px; padding: 0 14px; border: 1px solid var(--color-border); border-radius: 10px; background: #fff; font-size: 16px; color: var(--color-text); }
+  .hero-grader-input:focus { outline: 2px solid var(--color-brand-blue); outline-offset: 1px; border-color: transparent; }
+  .hero-grader-btn { width: 100%; height: 52px; border-radius: 10px; background: var(--color-brand-blue); color: #fff; font-weight: 700; font-size: 16px; transition: background-color 180ms ease; }
+  .hero-grader-btn:hover { background: var(--color-brand-blue-dark); }
+</style>

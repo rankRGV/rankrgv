@@ -1,6 +1,7 @@
 ---
 import ServiceLayout from '@/layouts/ServiceLayout.astro';
 import Hero from '@/components/Hero.astro';
+import ClientLogos from '@/components/ClientLogos.astro';
 import TrustSignals from '@/components/TrustSignals.astro';
 import HowWeWork from '@/components/HowWeWork.astro';
 import Testimonials from '@/components/Testimonials.astro';
@@ -109,10 +110,12 @@ const schema = [
   <Hero
     badge="Web Design & Development · McAllen, TX"
     headline='Websites that rank, load fast,<br /><span class="gradient-text">and actually convert.</span>'
-    subheadline="Most McAllen business websites look fine and do nothing. We build sites that show up on Google and turn visitors into calls. Goal: Largest Contentful Paint under 2.5 seconds on a phone."
+    subheadline="Most McAllen business websites look fine and do nothing. We build sites that show up on Google and turn visitors into calls."
     visualType="pagespeed"
     secondaryCTA={{ label: 'See how it works', href: '#how-we-work' }}
   />
+
+  <ClientLogos />
 
   <TrustSignals
     stats={[

@@ -1,6 +1,7 @@
 ---
 import ServiceLayout from '@/layouts/ServiceLayout.astro';
 import Hero from '@/components/Hero.astro';
+import ClientLogos from '@/components/ClientLogos.astro';
 import TrustSignals from '@/components/TrustSignals.astro';
 import HowWeWork from '@/components/HowWeWork.astro';
 import Testimonials from '@/components/Testimonials.astro';
@@ -116,12 +117,14 @@ const schema = [
   <Hero
     badge="Google Map Pack · McAllen & the RGV"
     headline='Three spots. Most of the calls.<br /><span class="gradient-text">Here’s how the Map Pack works.</span>'
-    subheadline="For local searches in McAllen and the RGV, the Map Pack is the block of three listings at the top of many results. First Page Sage's September 2026 U.S. report found those three listings had an average click-through rate of 13.1%, and that the local pack and Google Business Profile received 8.6% of discovery clicks. Getting in isn't luck. It's a specific set of signals Google weighs for every search. We fix the signals."
-    primaryCTA={{ label: 'Check my Google listing', href: graderHref('google-maps-hero') }}
+    subheadline="The Map Pack is the block of three listings at the top of local searches in McAllen. Getting in isn't luck. Google weighs a specific set of signals, and we fix them."
     secondaryCTA={{ label: 'See how it works', href: '#how-we-work' }}
     mockupQuery="best dentist near mcallen tx"
     mockupCategory="Dentist · McAllen, TX"
+    graderContent="google-maps-hero"
   />
+
+  <ClientLogos />
 
   <TrustSignals
     stats={[

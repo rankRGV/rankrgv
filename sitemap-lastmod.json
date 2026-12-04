@@ -1,15 +1,15 @@
 {
  "/": {
-  "hash": "9e584e46317f721a",
-  "lastmod": "2026-11-24"
+  "hash": "820683b29bee7024",
+  "lastmod": "2026-12-04"
  },
  "/about/": {
   "hash": "9728cf23928c3835",
   "lastmod": "2026-10-29"
  },
  "/ads-management/": {
-  "hash": "a7a7b7a3f7058688",
-  "lastmod": "2026-10-29"
+  "hash": "1dd5dd1e511575d5",
+  "lastmod": "2026-12-04"
  },
  "/blog/": {
   "hash": "1e41e2cb0c52d608",
@@ -144,8 +144,8 @@
   "lastmod": "2026-11-24"
  },
  "/es/seo-local/": {
-  "hash": "42103252675058b3",
-  "lastmod": "2026-11-07"
+  "hash": "1a2a2cc691ed94fd",
+  "lastmod": "2026-12-04"
  },
  "/get-started/": {
   "hash": "bfa1faa451489e78",
@@ -156,16 +156,16 @@
   "lastmod": "2026-11-24"
  },
  "/google-maps-optimization/": {
-  "hash": "31c637fb490362ec",
-  "lastmod": "2026-11-24"
+  "hash": "ed08216efe3a2f58",
+  "lastmod": "2026-12-04"
  },
  "/increase-call-plan/": {
   "hash": "2878a13a2380be89",
   "lastmod": "2026-11-23"
  },
  "/local-seo/": {
-  "hash": "03b5e28d65167a96",
-  "lastmod": "2026-11-24"
+  "hash": "0788556a582caefb",
+  "lastmod": "2026-12-04"
  },
  "/pricing/": {
   "hash": "ae7bd551ee5af91a",
@@ -200,7 +200,7 @@
   "lastmod": "2026-10-22"
  },
  "/web-design/": {
-  "hash": "7a4953f2ce8bbe9a",
-  "lastmod": "2026-11-14"
+  "hash": "26634c594d3570ea",
+  "lastmod": "2026-12-04"
  }
 }

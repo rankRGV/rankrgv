@@ -1,6 +1,7 @@
 ---
 import ServiceLayout from '@/layouts/ServiceLayout.astro';
 import Hero from '@/components/Hero.astro';
+import ClientLogos from '@/components/ClientLogos.astro';
 import TrustSignals from '@/components/TrustSignals.astro';
 import HowWeWork from '@/components/HowWeWork.astro';
 import Testimonials from '@/components/Testimonials.astro';
@@ -107,12 +108,14 @@ const schema = [
   <Hero
     badge="Local SEO for McAllen & the RGV"
     headline='Rank everywhere your customers search.<br /><span class="gradient-text">Maps. Organic. Every city you serve.</span>'
-    subheadline="Most RGV businesses are invisible to customers who are ready to call right now. They have a website. Some have a Google profile. But Google has no reason to trust or surface them. Local SEO fixes that at every level: Maps rankings, city-specific pages, citations, and reviews that compound over time."
-    primaryCTA={{ label: 'Check my Google listing', href: graderHref('local-seo-hero') }}
+    subheadline="Most RGV businesses have a website and a Google listing, and Google still has no reason to show them. We fix that with your Maps ranking, city pages, citations and reviews."
     secondaryCTA={{ label: 'See how it works', href: '#how-we-work' }}
     mockupQuery="seo company mcallen tx"
     mockupCategory="SEO Agency · McAllen, TX"
+    graderContent="local-seo-hero"
   />
+
+  <ClientLogos />
 
   <TrustSignals
     stats={[

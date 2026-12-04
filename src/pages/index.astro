@@ -6,6 +6,7 @@ import SpecHero from '@/components/SpecHero.astro';
 import ServicesSplit from '@/components/ServicesSplit.astro';
 import FAQSection from '@/components/FAQSection.astro';
 import HomeReviews from '@/components/HomeReviews.astro';
+import HowWeWork from '@/components/HowWeWork.astro';
 import { buildOrgSchema, buildFAQSchema, buildWebPageSchema } from '@/components/SchemaMarkup.astro';
 import { site } from '@/config/site';
 import { homeFaqs } from '@/data/home';
@@ -28,6 +29,18 @@ const description = 'Web design and local SEO in McAllen, TX for Rio Grande Vall
 >
   <SpecHero />
   <ServicesSplit />
+
+  <!-- Only deliverables listed on the pricing page (Local SEO cards, set 2026-11-12). -->
+  <HowWeWork
+    headline="What you get"
+    subheadline="Month to month. You see the plan before we build anything."
+    steps={[
+      { number: '01', title: 'Your Google listing', body: 'We fix your profile in month one. Then we keep it active: 4 posts a month, up to 8 of your photos a month, and a reply to every review within 1 business day.' },
+      { number: '02', title: 'Your website', body: 'A fast site with a page for each service you sell, from $1,500. Already have a site? We fix the titles, headings and descriptions on your key pages.' },
+      { number: '03', title: 'Your cities', body: 'A page for each RGV city you serve, written for the people in that city. Part of the $975 plan.' },
+      { number: '04', title: 'Your monthly report', body: 'A plain English report on where you rank each month. Questions go straight to Eddie, not an account manager.' },
+    ]}
+  />
 
   <HomeReviews />
 
