@@ -131,7 +131,7 @@ export const onboardingClients: OnboardingClient[] = [
     billingNote: 'Los $500 de arranque se cobran una sola vez, con su primer pago, e incluyen su sitio web de una página. No se vuelven a cobrar.',
     setupLabel: 'Arranque (una sola vez)',
     setupPaid: '$500',
-    cancelNote: 'Mes a mes los primeros tres meses. Si no está contento, para cuando quiera, sin penalidad. Después pasamos a acuerdos de tres meses.',
+    cancelNote: 'Mes a mes, sin contrato largo. Si no está contento, puede parar cualquier mes, sin penalidad.',
   },
   {
     // Made-up client for testing the flow end to end. Safe to remove.
