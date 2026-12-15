@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/sitemap-lastmod.mjs && node scripts/okf-build.mjs",
+    "build": "astro build && node scripts/sitemap-lastmod.mjs && node scripts/okf-build.mjs && node scripts/check-blog-inlinks.mjs",
     "preview": "astro preview",
     "astro": "astro"
   },
