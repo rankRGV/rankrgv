@@ -1,4 +1,5 @@
 ---
+import BlogGuideLinks from '@/components/BlogGuideLinks.astro';
 import ServiceLayout from '@/layouts/ServiceLayout.astro';
 import Hero from '@/components/Hero.astro';
 import ClientLogos from '@/components/ClientLogos.astro';
@@ -485,6 +486,7 @@ const schema = [
             {link.label} →
           </a>
         ))}
+        <BlogGuideLinks topics={['hvac', 'maps']} />
       </div>
     </div>
   </section>

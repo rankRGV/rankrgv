@@ -1,0 +1,17 @@
+---
+import { getPublishedPosts, guides, type BlogGuide } from '@/data/blog';
+
+interface Props {
+  topics: BlogGuide[];
+}
+
+const { topics } = Astro.props;
+const published = new Set((await getPublishedPosts()).map(({ id }) => id));
+const links = topics.map(topic => guides[topic]).filter(({ slug }) => published.has(slug));
+---
+
+{links.map(({ slug, label }) => (
+  <a href={`/blog/${slug}/`} class="block bg-bg rounded-xl border border-border p-4 text-sm font-semibold text-text hover:border-brand-blue/30 hover:text-brand-blue transition-colors no-underline">
+    {label} <span aria-hidden="true">→</span>
+  </a>
+))}

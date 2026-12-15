@@ -1,12 +1,11 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import { getCollection } from 'astro:content';
+import BlogGuideLinks from '@/components/BlogGuideLinks.astro';
+import { getPublishedPosts, regionalGuides } from '@/data/blog';
 import { buildWebPageSchema, buildBreadcrumbSchema, buildOrgSchema } from '@/components/SchemaMarkup.astro';
 import { graderHref, site } from '@/config/site';
 
-const today = new Date();
-const posts = (await getCollection('blog'))
-  .filter(post => !post.data.draft && new Date(post.data.pubDate) <= today)
+const posts = (await getPublishedPosts())
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 
 const categoryLabels: Record<string, string> = {
@@ -51,6 +50,15 @@ const schema = [
         <p class="text-lg text-text-muted">
           No fluff. Practical guides on how McAllen and RGV businesses get found on Google, get more calls, and grow.
         </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pt-12 bg-bg" aria-labelledby="local-search-guides">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 id="local-search-guides" class="text-2xl font-bold text-text mb-6">Local search guides</h2>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <BlogGuideLinks topics={regionalGuides} />
       </div>
     </div>
   </section>

@@ -1,5 +1,7 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
+import BlogGuideLinks from '@/components/BlogGuideLinks.astro';
+import { regionalGuides } from '@/data/blog';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
 import Hero from '@/components/Hero.astro';
 import TrustSignals from '@/components/TrustSignals.astro';
@@ -219,6 +221,15 @@ const schema = [
     </div>
   </section>
 
+
+  <section class="py-16 bg-bg-surface" aria-labelledby="service-area-guides">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 id="service-area-guides" class="text-2xl font-bold text-text mb-6">Local SEO guides for Valley businesses</h2>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <BlogGuideLinks topics={regionalGuides} />
+      </div>
+    </div>
+  </section>
 
   <Testimonials />
 
