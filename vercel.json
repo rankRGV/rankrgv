@@ -20,7 +20,6 @@
     }
   ],
   "redirects": [
-    { "source": "/:path*", "has": [{ "type": "host", "value": "rankrgv.vercel.app" }], "destination": "https://rankrgv.com/:path*", "permanent": true },
     { "source": "/index.html", "destination": "/", "permanent": true },
     { "source": "/service-areas/mcallen/web-design", "destination": "/web-design/", "permanent": true },
     { "source": "/service-areas/mcallen/web-design/", "destination": "/web-design/", "permanent": true },
