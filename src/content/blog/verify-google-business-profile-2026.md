@@ -46,7 +46,7 @@ For a service-area business in the RGV trying to rank in multiple cities, gettin
 
 ## How do I create or claim a Google Business Profile?
 
-Go to business.google.com and sign in with the Google account you want to use to manage the business. Search for your business name. If it already exists in Google's system (common for any business that's been operating a few years), you'll see it in the results and can claim it. If it doesn't exist, create it from scratch.
+Go to business.google.com and sign in with the Google account you want to use to manage the business. Search for your business name. If it already exists in Google's system (common for any business that's been operating a few years), you'll see it in the results and can claim it. If it doesn't exist, create it from scratch. Our [step by step Google Business Profile setup guide](/google-business-profile-setup/) walks through each screen, from the first search to the verification request.
 
 Fill out all required fields completely before starting verification: business name exactly as it appears on your signage or license (no keyword additions), primary category, address or service area, phone number, and website. The more complete your profile is before verification, the smoother the review process.
 
