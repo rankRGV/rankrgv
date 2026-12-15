@@ -1,4 +1,5 @@
 ---
+import BlogGuideLinks from '@/components/BlogGuideLinks.astro';
 import ServiceLayout from '@/layouts/ServiceLayout.astro';
 import Hero from '@/components/Hero.astro';
 import ClientLogos from '@/components/ClientLogos.astro';
@@ -350,6 +351,15 @@ const schema = [
     headline="Google Maps optimization across the Rio Grande Valley"
     serviceSlug="local-seo"
   />
+
+  <section class="py-16 bg-bg-surface" aria-labelledby="google-profile-guides">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 id="google-profile-guides" class="text-2xl font-bold text-text mb-6">Google Business Profile guides</h2>
+      <div class="grid gap-4 sm:grid-cols-2">
+        <BlogGuideLinks topics={['profileChecklist', 'profileMistakes', 'profileSuspended', 'mapsWithoutSite']} />
+      </div>
+    </div>
+  </section>
 
   <FAQSection faqs={faqs} headline="Google Maps optimization questions from RGV business owners" />
 

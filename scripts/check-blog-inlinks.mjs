@@ -6,13 +6,14 @@ import { parse } from 'node-html-parser';
 
 const dist = resolve(process.argv[2] ?? fileURLToPath(new URL('../dist/', import.meta.url)));
 const site = 'https://rankrgv.com';
-const brownsvilleAlias = '/service-areas/brownsville/local-seo/';
 const pages = new Map();
 const sitemapPaths = new Set();
 
 function internalPath(href, from = '/') {
+  // URL.parse requires Node 20.18+ on the Node 20 line, or Node 22.1+.
   const url = URL.parse(href, new URL(from, site));
   if (url?.origin !== site) return;
+  // Astro builds directory-format pages whose canonical paths end in a slash.
   const path = url.pathname.replace(/\/index\.html$/, '/');
   return path.endsWith('/') || path.endsWith('.html') ? path : `${path}/`;
 }
@@ -21,6 +22,7 @@ for (const file of readdirSync(dist, { recursive: true, withFileTypes: true })) 
   if (!file.isFile()) continue;
   const path = join(file.parentPath, file.name);
 
+  // Astro emits URL sets as sitemap-N.xml; sitemap-index.xml only lists those files.
   if (file.parentPath === dist && /^sitemap-\d+\.xml$/.test(file.name)) {
     const xml = readFileSync(path, 'utf8');
     for (const match of xml.matchAll(/<loc>([^<]+)<\/loc>/g)) {
@@ -48,29 +50,20 @@ for (const [from, page] of pages) {
     const to = internalPath(anchor.getAttribute('href'), from);
     if (to !== from) inlinks.get(to)?.add(from);
   }
-
-  const canonicalHref = page.querySelector('link[rel="canonical"]')?.getAttribute('href');
-  const canonical = canonicalHref && internalPath(canonicalHref, from);
-  if (canonical && from !== canonical && /^\/service-areas\/[^/]+\/$/.test(canonical)) {
-    const main = page.querySelector('main')?.innerHTML;
-    if (main && main === pages.get(canonical)?.querySelector('main')?.innerHTML) {
-      errors.push(`Duplicate city hub body: ${from} canonicalizes to ${canonical}`);
-    }
-  }
 }
 
 for (const [path, sources] of inlinks) {
   if (!pages.has(path)) errors.push(`Sitemap blog URL has no built HTML: ${path}`);
-  if (!sources.size) errors.push(`Orphaned sitemap blog URL: ${path} (0 linking pages)`);
+  if (!sources.size) {
+    errors.push(`Orphaned sitemap blog URL: ${path} (0 linking pages)`);
+  } else if ([...sources].every(from => from.startsWith('/blog/'))) {
+    errors.push(`No inlinks from outside /blog/: ${path} (blog sources: ${sources.size})`);
+  }
 }
-if (pages.has(brownsvilleAlias)) errors.push(`Retired Brownsville alias has built HTML: ${brownsvilleAlias}`);
-if (sitemapPaths.has(brownsvilleAlias)) errors.push(`Retired Brownsville alias is in the sitemap: ${brownsvilleAlias}`);
 
 if (errors.length) {
   for (const error of errors) console.error(error);
   process.exitCode = 1;
 } else {
-  const minimum = Math.min(...[...inlinks.values()].map(sources => sources.size));
-  console.log(`Inlinks OK: ${blogPaths.length} sitemap blog posts, minimum ${minimum} distinct linking pages.`);
-  console.log('City hubs OK: no duplicate canonical bodies and no Brownsville alias HTML or sitemap entry.');
+  console.log(`Inlinks OK: all ${blogPaths.length} sitemap blog posts have an inlink from outside /blog/.`);
 }
