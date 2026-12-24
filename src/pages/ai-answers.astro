@@ -1,0 +1,258 @@
+---
+// /ai-answers/ service pillar. Built from the TheVault brief
+// "02 - Work/RankRGV/Deliverables/seo-desk/2026-11-30_pillar_brief_-_ai-answers.md"
+// (Eddie approved the slug and "no separate AEO price" on 11/30; build approved 12/24).
+// Evidence rules come from section 1 of the 2026-11-30 AI-recommend guide brief:
+// only the 10/22 (Brave + an AI web search tool) and 11/30 (AI web search tool only)
+// checks may be reported, dated, one run per question. No ChatGPT, Gemini or
+// Perplexity results until a signed-in browser rerun.
+// Prices come from the live /pricing/ page only. scripts/check-ai-answers.mjs guards
+// the title, meta, H1, JSON-LD and FAQ schema of the built page.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Hero from '@/components/Hero.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import FAQSection from '@/components/FAQSection.astro';
+import CTASection from '@/components/CTASection.astro';
+import {
+  buildServiceSchema,
+  buildFAQSchema,
+  buildBreadcrumbSchema,
+  buildWebPageSchema,
+} from '@/components/SchemaMarkup.astro';
+import { graderHref, site } from '@/config/site';
+
+const path = '/ai-answers/';
+const title = 'Get Recommended in AI Answers | RankRGV';
+const description =
+  'ChatGPT, Google AI, and other assistants already name local businesses. Here is how they pick, what AEO and GEO mean, and how our local SEO and website work support that.';
+const h1 = 'Get your RGV business named in AI answers';
+
+const link = (href: string, text: string) =>
+  `<a href="${href}" class="text-brand-blue font-semibold hover:underline">${text}</a>`;
+
+const faqs = [
+  {
+    question: 'Do ChatGPT and Google AI recommend local businesses?',
+    answer: `Yes. Many AI assistants search the web and name specific businesses, often with links. They do not have a secret list. They summarize the pages they find, so what your site and your Google profile say is what they repeat. For Google's AI Overviews in particular, see our ${link('/blog/google-ai-overviews-local-business-rgv/', 'guide to Google AI Overviews for RGV businesses')}.`,
+  },
+  {
+    question: 'What is answer engine optimization?',
+    answer: `Answer engine optimization (AEO) is the work of making your business easy for AI answers to name correctly: clear service and city pages, real prices, a complete Google profile, and the same details on other sites. ${link('#aeo-geo', 'Read the plain-language definitions')}.`,
+  },
+  {
+    question: 'What is generative engine optimization, and is it different?',
+    answer:
+      'Generative engine optimization (GEO) is the other common name for the same kind of work: being named, and cited, in AI-generated answers. People use the two terms in slightly different ways, but for a local business the work is the same, and it overlaps with good local SEO and a clear website.',
+  },
+  {
+    question: 'How do I get my McAllen business recommended by AI?',
+    answer:
+      'Say what you do, where, for whom, and what it costs, on your own site. Keep your Google profile complete. Get mentioned on other local pages. Answer real customer questions in plain question-and-answer blocks. Then check what the assistants say about you, and fix anything they get wrong.',
+  },
+  {
+    question: 'Can I pay ChatGPT to recommend me?',
+    answer:
+      'We only repeat what Google and OpenAI say publicly about how their AI answers work, and we do not sell a placement in AI answers. What we can do is make sure the pages those answers read about your business are clear, complete, and correct.',
+  },
+  {
+    question: 'Is this a separate RankRGV package?',
+    answer: `No. This work lives inside the website build and the local SEO plan. See ${link('/web-design/', 'web design')}, ${link('/local-seo/', 'local SEO')}, and ${link('/pricing/', 'pricing')}.`,
+  },
+  {
+    question: 'How much does answer engine optimization cost?',
+    answer: `With us, there is no separate fee for it. It is part of a website build, from $1,500, and our local SEO plans, from $600 a month. The Increase Call Plan, at $397 a month, is our Google profile and calls plan, not an AEO package. Every price is on our ${link('/pricing/', 'pricing page')}.`,
+  },
+];
+
+const steps = [
+  {
+    title: 'Say it plainly on your own site',
+    body: 'What you do, which RGV cities you serve, who you serve, and what it costs. An AI answer cannot repeat a price or a service area your site never states.',
+  },
+  {
+    title: 'Keep your Google profile complete',
+    body: 'Categories, services, hours, service area, photos, and replies to reviews. Google’s own AI pulls from it, and other assistants see the same details around the web.',
+  },
+  {
+    title: 'Get mentioned on other local pages',
+    body: 'Directories, local lists, and partners that name your business with the same name, address, and phone. Matching details make you easier to name with confidence.',
+  },
+  {
+    title: 'Answer real customer questions',
+    body: 'Short question-and-answer blocks in your customers’ own words, like “who is a good roofer in Edinburg?” or “how much is an AC tune-up in McAllen?”',
+  },
+  {
+    title: 'Check the answers and fix what is wrong',
+    body: 'Ask the assistants about your business and your service. If an answer gets a price or a detail wrong, fix the page it learned it from.',
+  },
+];
+
+const schema = [
+  {
+    ...buildServiceSchema(
+      'Getting named in AI answers (answer engine optimization)',
+      'Answer engine optimization and generative engine optimization for Rio Grande Valley businesses, done as part of RankRGV website builds and local SEO plans: clear service and city pages, real prices, a complete Google Business Profile, matching details on other sites, and question-and-answer content. There is no separate fee.',
+      site.areaServed
+    ),
+    url: `${site.url}${path}`,
+  },
+  buildWebPageSchema(title, description, path),
+  buildFAQSchema(faqs),
+  buildBreadcrumbSchema([
+    { label: 'Home', href: '/' },
+    { label: 'AI answers', href: path },
+  ]),
+];
+---
+
+<BaseLayout title={title} description={description} schema={schema}>
+  <Hero
+    badge="AI answers · McAllen & the RGV"
+    headline={h1}
+    subheadline="When someone asks ChatGPT or Google’s AI for a good roofer in Edinburg, the answer names real businesses. Here is how those answers pick, and how a clear website and local SEO help them name you correctly."
+    secondaryCTA={{ label: 'See pricing', href: '/pricing/' }}
+    graderContent="ai-answers-hero"
+  />
+
+  <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'AI answers', href: path }]} />
+
+  <!-- ===================== How AI answers pick ===================== -->
+  <section class="py-20 bg-bg" aria-labelledby="how-they-pick">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 id="how-they-pick" class="text-3xl sm:text-4xl font-bold text-text mb-6">AI assistants already name local businesses</h2>
+      <p class="text-text-muted text-lg leading-relaxed mb-5">
+        Ask an assistant “who should I call for AC repair in McAllen?” and you often get a short list of real businesses, with links. Those tools do not keep a secret list. Many of them search the web, read the pages they find, and summarize them.
+      </p>
+      <p class="text-text-muted text-lg leading-relaxed mb-5">
+        That means the answer is only as good as what is out there about you. If your prices, hours, or services are out of date on your site, AI will repeat the old number. If your city pages are thin, it has little to say about you at all.
+      </p>
+      <p class="text-text-muted text-lg leading-relaxed">
+        Google’s AI Overviews work a little differently from chat assistants. We cover them on their own in our <a href="/blog/google-ai-overviews-local-business-rgv/" class="text-brand-blue font-semibold hover:underline">guide to Google AI Overviews for RGV businesses</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== AEO and GEO (required by the brief) ===================== -->
+  <section id="aeo-geo" class="py-20 bg-bg-surface" aria-labelledby="aeo-geo-heading">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 id="aeo-geo-heading" class="text-3xl sm:text-4xl font-bold text-text mb-8">What answer engine optimization and generative engine optimization mean</h2>
+      <div class="space-y-5">
+        <div class="bg-white border border-border rounded-2xl p-6">
+          <h3 class="text-xl font-bold text-text mb-2">Answer engine optimization (AEO)</h3>
+          <p class="text-text-muted leading-relaxed">The work of making your business easy for AI answers to name correctly. In practice: clear service and city pages, real prices, a complete Google profile, and the same details on other sites.</p>
+        </div>
+        <div class="bg-white border border-border rounded-2xl p-6">
+          <h3 class="text-xl font-bold text-text mb-2">Generative engine optimization (GEO)</h3>
+          <p class="text-text-muted leading-relaxed">The other common name for the same kind of work: being named, and cited, in answers that AI tools write. You will see both terms used by agencies and in articles. For a local business, we treat them as one job.</p>
+        </div>
+        <div class="bg-white border border-border rounded-2xl p-6">
+          <h3 class="text-xl font-bold text-text mb-2">Where it overlaps with local SEO</h3>
+          <p class="text-text-muted leading-relaxed">Almost everywhere. The things that help Google show your business, like a complete profile, matching listings, reviews with replies, and pages that say what you do and where, are the same things AI answers read. A clear, fast website gives them the facts to repeat.</p>
+        </div>
+      </div>
+      <p class="text-text text-lg leading-relaxed mt-8 font-semibold">
+        RankRGV does not sell a separate AEO fee. This work is part of our website builds and local SEO plans.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== How an RGV business gets named ===================== -->
+  <section class="py-20 bg-bg" aria-labelledby="get-named">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 id="get-named" class="text-3xl sm:text-4xl font-bold text-text mb-4">How an RGV business gets named</h2>
+      <p class="text-text-muted text-lg leading-relaxed mb-10">Five steps, in the order we work on them.</p>
+      <ol class="space-y-4">
+        {steps.map((s, i) => (
+          <li class="flex gap-5 bg-white border border-border rounded-2xl p-6">
+            <span class="flex-shrink-0 w-10 h-10 rounded-full bg-brand-blue text-white font-bold flex items-center justify-center" aria-hidden="true">{i + 1}</span>
+            <div>
+              <h3 class="text-lg font-bold text-text mb-1">{s.title}</h3>
+              <p class="text-text-muted leading-relaxed">{s.body}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+      <p class="text-text-muted leading-relaxed mt-8">
+        If your customers ask in Spanish, your site and your profile should answer in Spanish too. Read how we handle that in <a href="/blog/bilingual-seo-rio-grande-valley/" class="text-brand-blue font-semibold hover:underline">bilingual SEO for the Rio Grande Valley</a>, or see <a href="/es/seo-local/" hreflang="es" lang="es" class="text-brand-blue font-semibold hover:underline">SEO local en español</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== What we have tested (evidence rules: dated, one run per question) ===================== -->
+  <section class="py-20 bg-bg-surface" aria-labelledby="tested">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 id="tested" class="text-3xl sm:text-4xl font-bold text-text mb-6">What we have actually tested</h2>
+      <p class="text-text text-lg leading-relaxed mb-8">
+        We tested our own business first, with three questions a McAllen owner might ask about local SEO. Each question was asked once per tool, so these are single tests, not rates.
+      </p>
+      <div class="space-y-5">
+        <div class="bg-white border border-border rounded-2xl p-6">
+          <h3 class="text-lg font-bold text-text mb-2">October 22, 2026: Brave and an AI web search tool</h3>
+          <p class="text-text-muted leading-relaxed">We asked the three questions in two public AI search tools: Brave’s AI answer and an AI web search tool. RankRGV was the first agency named for all three questions in both.</p>
+        </div>
+        <div class="bg-white border border-border rounded-2xl p-6">
+          <h3 class="text-lg font-bold text-text mb-2">The $500 mistake, same day</h3>
+          <p class="text-text-muted leading-relaxed">In that October 22 Brave test, one answer said our plans start at $500 a month. Our local SEO plans start at $600 a month. AI repeats whatever it finds, which is why we keep prices current everywhere they appear.</p>
+        </div>
+        <div class="bg-white border border-border rounded-2xl p-6">
+          <h3 class="text-lg font-bold text-text mb-2">November 30, 2026: the AI web search tool only</h3>
+          <p class="text-text-muted leading-relaxed">We asked the same three questions again, in that AI web search tool only. RankRGV was named first on two of them, and named but not first on the third. Both answers that gave our price had it right at $600 a month.</p>
+        </div>
+      </div>
+      <p class="text-text leading-relaxed mt-8">
+        We only report the tools we actually tested, on the date we tested them. Other assistants need a signed-in check before we report anything about them here.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== How it fits our plans ===================== -->
+  <section class="py-20 bg-bg" aria-labelledby="fits">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 id="fits" class="text-3xl sm:text-4xl font-bold text-text mb-4">Where this work lives at RankRGV</h2>
+      <p class="text-text-muted text-lg leading-relaxed mb-10 max-w-3xl">Getting named in AI answers is not an add-on. It comes from the same work we already do.</p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div class="bg-white border border-border rounded-2xl p-6">
+          <h3 class="text-lg font-bold text-text mb-2">Your website</h3>
+          <p class="text-text-muted text-sm leading-relaxed mb-4">Clear service and city pages, real prices, question-and-answer blocks, and the business details search engines read (schema), built in from day one.</p>
+          <a href="/web-design/" class="text-brand-blue font-semibold hover:underline text-sm">Web design</a>
+        </div>
+        <div class="bg-white border border-border rounded-2xl p-6">
+          <h3 class="text-lg font-bold text-text mb-2">Local SEO</h3>
+          <p class="text-text-muted text-sm leading-relaxed mb-4">Your Google profile kept active, your name, address, and phone matched across directories, new content every month, and technical fixes on your key pages.</p>
+          <a href="/local-seo/" class="text-brand-blue font-semibold hover:underline text-sm">Local SEO plans</a>
+        </div>
+        <div class="bg-white border border-border rounded-2xl p-6">
+          <h3 class="text-lg font-bold text-text mb-2">Increase Call Plan</h3>
+          <p class="text-text-muted text-sm leading-relaxed mb-4">Our Google profile and calls plan. It is not an AEO package, but a complete, accurate Google profile still supports how AI answers describe you.</p>
+          <a href="/increase-call-plan/" class="text-brand-blue font-semibold hover:underline text-sm">Increase Call Plan</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== What it costs (live /pricing/ values only) ===================== -->
+  <section class="py-20 bg-bg-surface" aria-labelledby="cost">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white border border-border rounded-3xl p-8 sm:p-10 shadow-sm">
+        <h2 id="cost" class="text-3xl sm:text-4xl font-extrabold text-text mb-6">What it costs</h2>
+        <p class="text-text-muted text-lg leading-relaxed mb-5">There is no separate AEO price. You pay for the plan you choose, and this work comes with it.</p>
+        <ul class="space-y-3 text-text-muted leading-relaxed list-disc pl-5 mb-6">
+          <li><strong class="text-text">Websites:</strong> from $1,500, one time.</li>
+          <li><strong class="text-text">Local SEO:</strong> from $600 a month.</li>
+          <li><strong class="text-text">Increase Call Plan:</strong> $397 a month. This is the profile-and-calls plan, not an AEO package.</li>
+        </ul>
+        <a href="/pricing/" class="btn-outline">See full pricing</a>
+      </div>
+    </div>
+  </section>
+
+  <FAQSection faqs={faqs} headline="Questions about AI answers" />
+
+  <CTASection
+    headline="See what AI can learn about your business."
+    subheadline="Run the free Google listing check, or call us and we will go through your site and profile with you."
+    primaryCTA={{ label: 'Check my Google listing', href: graderHref('ai-answers-final') }}
+    secondaryCTA={{ label: `Call ${site.phone}`, href: site.phoneHref }}
+    primaryIcon={false}
+  />
+</BaseLayout>
