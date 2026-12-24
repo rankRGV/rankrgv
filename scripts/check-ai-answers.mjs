@@ -5,9 +5,10 @@
 // Default path: dist/ai-answers/index.html. Exits 1 (and lists every failure) if:
 //   - the title, meta description or H1 is missing or differs from the 2026-11-30 brief;
 //   - a JSON-LD block is not valid JSON, an expected @type is missing, a required field
-//     is missing, or a Review / AggregateRating type appears (the brief forbids them);
+//     is missing or has the wrong shape (e.g. areaServed: false, blank acceptedAnswer.text)
+//     or a Review / AggregateRating type appears (the brief forbids them);
 //   - the FAQPage schema no longer matches the visible FAQ (same count, same questions
-//     and answers, same order), or a required FAQ question from the brief is gone.
+//     and answers, same order, none blank), or a required FAQ question from the brief is gone.
 import { readFileSync, existsSync } from 'node:fs';
 import { parse } from 'node-html-parser';
 
@@ -101,49 +102,85 @@ for (const t of EXPECTED.types) {
 }
 for (const t of EXPECTED.forbiddenTypes) if (allTypes.has(t)) fail(`json-ld: forbidden @type ${t} present`);
 
-const need = (obj, label, keys) => {
-  for (const k of keys) {
-    const v = obj?.[k];
-    if (v === undefined || v === null || v === '' || (Array.isArray(v) && v.length === 0))
-      fail(`json-ld: ${label} is missing required field "${k}"`);
-  }
+// Shape checks, not just presence: each required field must be the right kind of value
+// (nonempty string, absolute https URL, typed object, nonempty array), so a value like
+// areaServed: false or a missing acceptedAnswer.text fails.
+const isStr = (v) => typeof v === 'string' && v.trim() !== '';
+const isUrl = (v) => isStr(v) && /^https:\/\/[^\s]+$/.test(v);
+const isObj = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
+const hasType = (v, t) => isObj(v) && typesOf(v).includes(t);
+const shape = (ok, label, want, v) => {
+  if (!ok) fail(`json-ld: ${label} must be ${want}, got ${JSON.stringify(v)}`);
+  return ok;
 };
+const str = (obj, label, k) => shape(isStr(obj?.[k]), `${label}.${k}`, 'a nonempty string', obj?.[k]);
+const url = (obj, label, k) => shape(isUrl(obj?.[k]), `${label}.${k}`, 'an absolute https URL', obj?.[k]);
+const typed = (obj, label, k, t) => shape(hasType(obj?.[k], t), `${label}.${k}`, `an object with @type ${t}`, obj?.[k]);
+const list = (obj, label, k) => shape(Array.isArray(obj?.[k]) && obj[k].length > 0, `${label}.${k}`, 'a nonempty array', obj?.[k]);
+
+for (const node of nodes) {
+  const t = node?.['@type'];
+  const ok = isStr(t) || (Array.isArray(t) && t.length > 0 && t.every(isStr));
+  shape(ok, 'block @type', 'a nonempty string or array of strings', t);
+}
 
 const [service] = byType('Service');
 if (service) {
-  need(service, 'Service', ['name', 'description', 'provider', 'areaServed', 'url']);
-  need(service.provider, 'Service.provider', ['@type', 'name', 'url']);
-  if (service.url && service.url !== PAGE_URL) fail(`json-ld: Service.url is "${service.url}", expected ${PAGE_URL}`);
+  str(service, 'Service', 'name');
+  str(service, 'Service', 'description');
+  if (typed(service, 'Service', 'provider', 'Organization')) {
+    str(service.provider, 'Service.provider', 'name');
+    url(service.provider, 'Service.provider', 'url');
+  }
+  const area = service.areaServed;
+  const places = Array.isArray(area) ? area : [area];
+  if (shape((isObj(area) || (Array.isArray(area) && area.length > 0)), 'Service.areaServed', 'a place object or a nonempty array of them', area)) {
+    places.forEach((p, i) => {
+      if (shape(isObj(p) && isStr(p['@type']), `Service.areaServed[${i}]`, 'an object with a string @type', p)) str(p, `Service.areaServed[${i}]`, 'name');
+    });
+  }
+  if (url(service, 'Service', 'url') && service.url !== PAGE_URL) fail(`json-ld: Service.url is "${service.url}", expected ${PAGE_URL}`);
 }
 
 const [webPage] = byType('WebPage');
 if (webPage) {
-  need(webPage, 'WebPage', ['name', 'description', 'url']);
-  if (webPage.url && webPage.url !== PAGE_URL) fail(`json-ld: WebPage.url is "${webPage.url}", expected ${PAGE_URL}`);
-  if (webPage.name && webPage.name !== EXPECTED.title) fail(`json-ld: WebPage.name is "${webPage.name}", expected the title`);
-  if (webPage.description && webPage.description !== EXPECTED.description) fail('json-ld: WebPage.description differs from the meta description');
+  if (str(webPage, 'WebPage', 'name') && webPage.name !== EXPECTED.title) fail(`json-ld: WebPage.name is "${webPage.name}", expected the title`);
+  if (str(webPage, 'WebPage', 'description') && webPage.description !== EXPECTED.description) fail('json-ld: WebPage.description differs from the meta description');
+  if (url(webPage, 'WebPage', 'url') && webPage.url !== PAGE_URL) fail(`json-ld: WebPage.url is "${webPage.url}", expected ${PAGE_URL}`);
+  if (typed(webPage, 'WebPage', 'isPartOf', 'WebSite')) {
+    str(webPage.isPartOf, 'WebPage.isPartOf', 'name');
+    url(webPage.isPartOf, 'WebPage.isPartOf', 'url');
+  }
 }
 
 const [crumbs] = byType('BreadcrumbList');
-if (crumbs) {
-  need(crumbs, 'BreadcrumbList', ['itemListElement']);
-  const items = crumbs.itemListElement ?? [];
+if (crumbs && list(crumbs, 'BreadcrumbList', 'itemListElement')) {
+  const items = crumbs.itemListElement;
   items.forEach((it, i) => {
-    need(it, `BreadcrumbList item ${i + 1}`, ['@type', 'position', 'name', 'item']);
-    if (it.position !== i + 1) fail(`json-ld: BreadcrumbList item ${i + 1} has position ${it.position}`);
+    const label = `BreadcrumbList.itemListElement[${i}]`;
+    if (!shape(hasType(it, 'ListItem'), label, 'an object with @type ListItem', it)) return;
+    shape(Number.isInteger(it.position) && it.position === i + 1, `${label}.position`, `the integer ${i + 1}`, it.position);
+    str(it, label, 'name');
+    url(it, label, 'item');
   });
   const last = items[items.length - 1];
-  if (last && last.item !== PAGE_URL) fail(`json-ld: last breadcrumb item is "${last.item}", expected ${PAGE_URL}`);
+  if (isObj(last) && last.item !== PAGE_URL) fail(`json-ld: last breadcrumb item is "${last.item}", expected ${PAGE_URL}`);
 }
 
 // ── FAQPage schema vs the visible FAQ ───────────────────────────────────────
+// Every question and answer must be nonempty on both sides before they are compared,
+// so a blank schema answer cannot "match" a blank visible answer.
 const [faqPage] = byType('FAQPage');
-const schemaFaqs = (faqPage?.mainEntity ?? []).map((q, i) => {
-  if (!typesOf(q).includes('Question')) fail(`faq schema: entry ${i + 1} is not a Question`);
-  if (!typesOf(q.acceptedAnswer).includes('Answer')) fail(`faq schema: entry ${i + 1} has no Answer`);
-  return { q: norm(q.name), a: norm(q.acceptedAnswer?.text) };
-});
-if (faqPage && schemaFaqs.length === 0) fail('faq schema: FAQPage has no mainEntity questions');
+const schemaFaqs = [];
+if (faqPage && list(faqPage, 'FAQPage', 'mainEntity')) {
+  faqPage.mainEntity.forEach((q, i) => {
+    const label = `FAQPage.mainEntity[${i}]`;
+    if (!shape(hasType(q, 'Question'), label, 'an object with @type Question', q)) return schemaFaqs.push({ q: '', a: '' });
+    str(q, label, 'name');
+    if (typed(q, label, 'acceptedAnswer', 'Answer')) str(q.acceptedAnswer, `${label}.acceptedAnswer`, 'text');
+    schemaFaqs.push({ q: isStr(q.name) ? norm(q.name) : '', a: isStr(q.acceptedAnswer?.text) ? norm(q.acceptedAnswer.text) : '' });
+  });
+}
 
 const faqSection = root.querySelector('section[aria-label="Frequently asked questions"]');
 if (!faqSection) fail('faq: visible FAQ section not found');
@@ -151,6 +188,11 @@ const visibleFaqs = (faqSection?.querySelectorAll('details') ?? []).map((d) => (
   q: norm(d.querySelector('summary')?.text),
   a: norm(d.querySelector('summary + div')?.text),
 }));
+if (faqSection && visibleFaqs.length === 0) fail('faq: visible FAQ section has no questions');
+visibleFaqs.forEach((f, i) => {
+  if (!f.q) fail(`faq ${i + 1}: visible question is empty`);
+  if (!f.a) fail(`faq ${i + 1}: visible answer is empty`);
+});
 
 if (visibleFaqs.length !== schemaFaqs.length)
   fail(`faq: ${visibleFaqs.length} visible questions but ${schemaFaqs.length} in FAQPage schema`);
