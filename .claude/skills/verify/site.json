@@ -1,0 +1,284 @@
+{
+  "name": "rankrgv",
+  "site": "https://rankrgv.com",
+  "build": "npm run build",
+  "dist": "dist",
+  "sitemap": "sitemap-0.xml",
+  "min_pages": 60,
+  "phones": [
+    "9563915991"
+  ],
+  "skip_dirs": [
+    "_astro",
+    "og-preview.html"
+  ],
+  "utility_pages": [
+    "/thank-you/",
+    "/welcome/",
+    "/welcome/increase-call-plan/",
+    "/es/bienvenida/plan-mas-llamadas/",
+    "/privacy-policy/",
+    "/terms/",
+    "/google-ads-tool/",
+    "/start/collision-masters/",
+    "/start/vaultx/",
+    "/start/yoga-house/",
+    "/start/bellissimo/",
+    "/start/demo/",
+    "/start/reliableac/"
+  ],
+  "not_in_sitemap": [
+    "/og-preview",
+    "/thank-you/",
+    "/welcome/",
+    "/welcome/increase-call-plan/",
+    "/es/bienvenida/plan-mas-llamadas/",
+    "/privacy-policy/",
+    "/terms/",
+    "/google-ads-tool/",
+    "/start/collision-masters/",
+    "/start/vaultx/",
+    "/start/yoga-house/",
+    "/start/bellissimo/",
+    "/start/demo/",
+    "/start/reliableac/"
+  ],
+  "menu": {
+    "pages": [
+      "/",
+      "/es/"
+    ],
+    "button": "#mobile-menu-btn",
+    "panel": "#mobile-menu",
+    "min_links": 6
+  },
+  "forms": [
+    {
+      "page": "/contact/",
+      "id": "contact-form",
+      "endpoint": "https://submit-form.com/CTzJGJckq",
+      "redirect": "/thank-you/",
+      "lead_event": "generate_lead",
+      "fill": {
+        "name": "Verify Test",
+        "business": "Verify Test Co",
+        "email": "verify@example.com",
+        "phone": "9565550100",
+        "sms_consent": "yes",
+        "city": "",
+        "website": "https://example.com",
+        "message": "Automated check"
+      }
+    },
+    {
+      "page": "/get-started/",
+      "id": "contact-form",
+      "endpoint": "https://submit-form.com/CTzJGJckq",
+      "redirect": "/thank-you/",
+      "lead_event": "generate_lead",
+      "fill": {
+        "name": "Verify Test",
+        "business": "Verify Test Co",
+        "email": "verify@example.com",
+        "phone": "9565550100",
+        "sms_consent": "yes",
+        "city": "",
+        "website": "https://example.com",
+        "message": "Automated check"
+      }
+    },
+    {
+      "page": "/",
+      "id": null,
+      "selector": "form[action=\"https://grader.rankrgv.com/\"]",
+      "method": "get",
+      "endpoint": "https://grader.rankrgv.com/",
+      "fill": {
+        "business": "Verify Test Co"
+      },
+      "also_sends": {
+        "utm_source": "rankrgv.com",
+        "utm_content": "homepage-hero"
+      }
+    },
+    {
+      "page": "/es/",
+      "id": null,
+      "selector": "form[action=\"https://grader.rankrgv.com/\"]",
+      "method": "get",
+      "endpoint": "https://grader.rankrgv.com/",
+      "fill": {
+        "business": "Verify Test Co"
+      },
+      "also_sends": {
+        "utm_source": "rankrgv.com",
+        "utm_content": "homepage-hero",
+        "lang": "es"
+      }
+    },
+    {
+      "page": "/local-seo/",
+      "id": null,
+      "selector": "form[action=\"https://grader.rankrgv.com/\"]",
+      "method": "get",
+      "endpoint": "https://grader.rankrgv.com/",
+      "fill": {
+        "business": "Verify Test Co"
+      },
+      "also_sends": {
+        "utm_source": "rankrgv.com",
+        "utm_content": "local-seo-hero"
+      }
+    },
+    {
+      "page": "/google-maps-optimization/",
+      "id": null,
+      "selector": "form[action=\"https://grader.rankrgv.com/\"]",
+      "method": "get",
+      "endpoint": "https://grader.rankrgv.com/",
+      "fill": {
+        "business": "Verify Test Co"
+      },
+      "also_sends": {
+        "utm_source": "rankrgv.com",
+        "utm_content": "google-maps-hero"
+      }
+    },
+    {
+      "page": "/ai-answers/",
+      "id": null,
+      "selector": "form[action=\"https://grader.rankrgv.com/\"]",
+      "method": "get",
+      "endpoint": "https://grader.rankrgv.com/",
+      "fill": {
+        "business": "Verify Test Co"
+      },
+      "also_sends": {
+        "utm_source": "rankrgv.com",
+        "utm_content": "ai-answers-hero"
+      }
+    },
+    {
+      "page": "/start/collision-masters/",
+      "id": "wizard",
+      "endpoint": "https://submit-form.com/CTzJGJckq",
+      "next": "#next",
+      "submit": "#next:text-is(\"Finish\")",
+      "invalid_selector": "[data-error-for=\"reach_by\"]:not([hidden])",
+      "success_text": "You're all set,",
+      "error_text": "That didn't go through",
+      "keeps": "phone",
+      "fill": {
+        "reach_by": "Text",
+        "phone": "9565550100"
+      },
+      "also_sends": {
+        "client": "collision-masters",
+        "form_type": "onboarding-wizard"
+      }
+    },
+    {
+      "page": "/start/vaultx/",
+      "id": "wizard",
+      "endpoint": "https://submit-form.com/CTzJGJckq",
+      "next": "#next",
+      "submit": "#next:text-is(\"Finish\")",
+      "invalid_selector": "[data-error-for=\"reach_by\"]:not([hidden])",
+      "success_text": "You're all set,",
+      "error_text": "That didn't go through",
+      "keeps": "phone",
+      "fill": {
+        "reach_by": "Text",
+        "phone": "9565550100"
+      },
+      "also_sends": {
+        "client": "vaultx",
+        "form_type": "onboarding-wizard"
+      }
+    },
+    {
+      "page": "/start/yoga-house/",
+      "id": "wizard",
+      "endpoint": "https://submit-form.com/CTzJGJckq",
+      "next": "#next",
+      "submit": "#next:text-is(\"Finish\")",
+      "invalid_selector": "[data-error-for=\"reach_by\"]:not([hidden])",
+      "success_text": "You're all set,",
+      "error_text": "That didn't go through",
+      "keeps": "phone",
+      "fill": {
+        "reach_by": "Text",
+        "phone": "9565550100"
+      },
+      "also_sends": {
+        "client": "yoga-house",
+        "form_type": "onboarding-wizard"
+      }
+    },
+    {
+      "page": "/start/bellissimo/",
+      "id": "wizard",
+      "endpoint": "https://submit-form.com/CTzJGJckq",
+      "next": "#next",
+      "submit": "#next:text-is(\"Finish\")",
+      "invalid_selector": "[data-error-for=\"reach_by\"]:not([hidden])",
+      "success_text": "You're all set,",
+      "error_text": "That didn't go through",
+      "keeps": "phone",
+      "fill": {
+        "reach_by": "Text",
+        "phone": "9565550100"
+      },
+      "also_sends": {
+        "client": "bellissimo",
+        "form_type": "onboarding-wizard"
+      }
+    },
+    {
+      "page": "/start/demo/",
+      "id": "wizard",
+      "endpoint": "https://submit-form.com/CTzJGJckq",
+      "next": "#next",
+      "submit": "#next:text-is(\"Finish\")",
+      "invalid_selector": "[data-error-for=\"reach_by\"]:not([hidden])",
+      "success_text": "You're all set,",
+      "error_text": "That didn't go through",
+      "keeps": "phone",
+      "fill": {
+        "reach_by": "Text",
+        "phone": "9565550100"
+      },
+      "also_sends": {
+        "client": "demo",
+        "form_type": "onboarding-wizard"
+      }
+    },
+    {
+      "page": "/start/reliableac/",
+      "id": "wizard",
+      "endpoint": "https://submit-form.com/CTzJGJckq",
+      "next": "#next",
+      "submit": "#next:text-is(\"Terminar\")",
+      "invalid_selector": "[data-error-for=\"reach_by\"]:not([hidden])",
+      "success_text": "Todo listo,",
+      "error_text": "No se pudo enviar",
+      "keeps": "phone",
+      "fill": {
+        "reach_by": "Text",
+        "phone": "9565550100"
+      },
+      "also_sends": {
+        "client": "reliableac",
+        "form_type": "onboarding-wizard"
+      }
+    }
+  ],
+  "not_checked": [
+    "The Cloudflare spam check on the contact and onboarding forms, and FormSpark's own spam filter and honeypot (outside services, blocked here).",
+    "Real FormSpark delivery to an inbox.",
+    "What a visitor sees on /contact/ or /get-started/ if FormSpark is down (the form hands the visitor to FormSpark's own page).",
+    "The Business Grader itself at grader.rankrgv.com, and Stripe checkout links (outside sites).",
+    "The passcode screen on /start/ pages (middleware.js only runs on Vercel).",
+    "Google maps (blocked here)."
+  ]
+}
