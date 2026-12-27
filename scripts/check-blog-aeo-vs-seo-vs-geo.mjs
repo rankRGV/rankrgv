@@ -6,16 +6,22 @@
 // the live price list from <dist>/pricing/index.html, and every other built page is scanned for
 // inbound links. Not wired into package.json; run it by hand. Exits 1 (and lists every failure) if:
 //   - the title tag, meta description or H1 is missing or differs from the 2026-12-23 brief;
-//   - a JSON-LD block is not valid JSON, an expected @type (Article, BreadcrumbList, WebPage,
-//     FAQPage) is missing, a required field has the wrong shape (strings, https URLs, ISO dates,
+//   - a JSON-LD block is not valid JSON, the top-level blocks are not exactly Article,
+//     BreadcrumbList, WebPage and FAQPage (an extra block, e.g. a Service, fails), a nested @type is
+//     outside the allowlist, a required field has the wrong shape (strings, https URLs, ISO dates,
 //     author), or a Review / AggregateRating type appears;
 //   - the FAQPage schema does not match the visible FAQ (same count, questions, answers, order,
 //     none blank), a brief question is gone, or an answer leaves 40 to 60 words;
-//   - the article uses an em dash, a banned claim ("20+ calls", "#1 on Maps", Map Pack,
-//     guarantees, ranking or AI-citation promises, "RankRGV is recommended by ChatGPT" style
-//     claims) or a dollar amount that is not on the built /pricing/ page;
-//   - a required internal link is missing (/ai-answers/, /local-seo/,
-//     /blog/google-ai-overviews-local-business-rgv/), the unpublished
+//   - the body, visible FAQ, FAQ schema, title or meta uses an em dash, a banned claim ("20+ calls",
+//     "#1 on Maps", Map Pack, guarantees, ranking or AI-citation promises), or any sentence that
+//     names RankRGV with an AI tool and an endorsement word (recommended, lists, preferred, top
+//     pick, featured, cited, named...);
+//   - a price sits next to AEO/GEO/AI answers, a separate or standalone AEO fee is implied, or a
+//     dollar amount is not $600 tied to local SEO per month or $1,500 tied to a one-time website,
+//     as the built /pricing/ page shows them;
+//   - a brief section 5 link is missing as a same-site link (/ai-answers/, /local-seo/,
+//     /blog/google-ai-overviews-local-business-rgv/, /blog/bilingual-seo-rio-grande-valley/,
+//     /increase-call-plan/, /pricing/), the unpublished
 //     /blog/does-chatgpt-recommend-local-businesses/ is linked, or the hero image is missing;
 //   - no page outside /blog/ links to the post, or /ai-answers/ or /local-seo/ stop linking to it.
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
@@ -34,6 +40,8 @@ const EXPECTED = {
   author: 'Eddie Urbano',
   types: ['Article', 'BreadcrumbList', 'WebPage', 'FAQPage'],
   forbiddenTypes: ['Review', 'AggregateRating'],
+  // Types allowed anywhere inside those four blocks. Anything else (Service, Offer, Product...) fails.
+  nestedTypes: ['Person', 'Organization', 'ImageObject', 'WebPage', 'WebSite', 'ListItem', 'Question', 'Answer'],
   // Brief section 3, in order.
   faqQuestions: [
     'What is the difference between SEO, AEO and GEO?',
@@ -45,7 +53,15 @@ const EXPECTED = {
   ],
   faqWords: [40, 60],
   bodyWords: [1400, 1800],
-  linksRequired: ['/ai-answers/', '/local-seo/', '/blog/google-ai-overviews-local-business-rgv/'],
+  // Brief section 5 outbound links that apply now, as same-site links (relative or https://rankrgv.com).
+  linksRequired: [
+    '/ai-answers/',
+    '/local-seo/',
+    '/blog/google-ai-overviews-local-business-rgv/',
+    '/blog/bilingual-seo-rio-grande-valley/',
+    '/increase-call-plan/',
+    '/pricing/',
+  ],
   linksForbidden: ['/blog/does-chatgpt-recommend-local-businesses/'],
   inboundRequired: ['/ai-answers/', '/local-seo/'],
 };
@@ -140,6 +156,14 @@ for (const t of EXPECTED.types) {
   if (found.length > 1) fail(`json-ld: ${found.length} ${t} blocks, expected 1`);
 }
 for (const t of EXPECTED.forbiddenTypes) if (allTypes.has(t)) fail(`json-ld: forbidden @type ${t} present`);
+// Exactly the four expected top-level blocks: no extra block (e.g. a Service advertising an AEO offer).
+if (nodes.length !== EXPECTED.types.length) fail(`json-ld: ${nodes.length} top-level JSON-LD nodes, expected exactly ${EXPECTED.types.length} (${EXPECTED.types.join(', ')})`);
+for (const n of nodes) {
+  const ts = typesOf(n);
+  if (ts.length !== 1 || !EXPECTED.types.includes(ts[0])) fail(`json-ld: unexpected top-level block @type ${JSON.stringify(n?.['@type'])}`);
+}
+const allowedTypes = new Set([...EXPECTED.types, ...EXPECTED.nestedTypes]);
+for (const t of allTypes) if (!allowedTypes.has(t) && !EXPECTED.forbiddenTypes.includes(t)) fail(`json-ld: unexpected @type ${t} inside the page's JSON-LD`);
 
 const isStr = (v) => typeof v === 'string' && v.trim() !== '';
 const isUrl = (v) => isStr(v) && /^https:\/\/[^\s]+$/.test(v);
@@ -261,11 +285,39 @@ if (prose && (bodyWords < EXPECTED.bodyWords[0] || bodyWords > EXPECTED.bodyWord
 // ── Claim locks and banned phrases ──────────────────────────────────────────
 const scanned = [
   ['article body', bodyText],
+  ['visible FAQ', visibleFaqs.map((f) => `${f.q} ${f.a}`).join(' \n ')],
+  ['FAQ schema', schemaFaqs.map((f) => `${f.q} ${f.a}`).join(' \n ')],
   ['title', titleText],
   ['meta description', metaText],
   ['h1', norm(h1s[0]?.text)],
   ['json-ld', jsonStrings.join(' \n ')],
 ];
+const sentences = (text) => text.split(/(?<=[.!?])\s+|\s*\n\s*/).filter((x) => x.trim());
+const NEGATION = /\b(no|not|never|isn't|aren't|doesn't|don't|won't|cannot|can't|nobody|none)\b/i;
+
+// Endorsement guard: a sentence that names RankRGV (or "us") together with an AI tool and an
+// endorsement word, e.g. "ChatGPT lists RankRGV among its preferred agencies".
+const US = /\b(rankrgv|us)\b/i;
+const AI_TOOL = /\b(chatgpt|openai|perplexity|gemini|claude|copilot|bard|grok|llms?|google\s+ai|ai\s+overviews?|ai\s+mode|ai\s+(tools?|assistants?|answers?|search|engines?|chatbots?)|answer\s+engines?)\b/i;
+const ENDORSE = /\b(recommend\w*|lists?|listed|listing|prefer\w*|top\s+picks?|picks?|picked|featur\w*|cites?|cited|citing|names?|named|naming|ranks?|ranked|endors\w*|trust\w*|favou?rites?|go-to|top-rated|choice|suggest\w*|mentions?|mentioned|backed|approved)\b/i;
+for (const [where, text] of scanned) {
+  for (const sen of sentences(text)) {
+    if (US.test(sen) && AI_TOOL.test(sen) && ENDORSE.test(sen)) fail(`claims: AI recommendation/endorsement claim about RankRGV in ${where}: "${sen.slice(0, 160)}"`);
+  }
+}
+
+// No separate AEO price: a dollar amount may never share a sentence with AEO / GEO / AI answers,
+// and "separate/standalone AEO fee"-style wording is only allowed when negated ("no separate AEO price").
+const AEO = /\b(aeo|geo|answer\s+engine\s+optimi[sz]ation|generative\s+engine\s+optimi[sz]ation|ai\s+answers?|ai\s+search|ai\s+visibility)\b/i;
+const SEPARATE = /\b(separate|standalone|stand-alone|add-on|addon|extra|dedicated|own)\b/i;
+const PRICE_WORD = /\b(price[sd]?|pricing|fee|fees|costs?|package|plan|charge[sd]?|rate|retainer)\b/i;
+for (const [where, text] of scanned) {
+  for (const sen of sentences(text)) {
+    if (/\$\s?\d/.test(sen) && AEO.test(sen)) fail(`prices: a price appears next to AEO/GEO/AI answers in ${where}: "${sen.slice(0, 160)}"`);
+    else if (AEO.test(sen) && SEPARATE.test(sen) && PRICE_WORD.test(sen) && !NEGATION.test(sen))
+      fail(`prices: separate AEO/GEO price or fee implied in ${where}: "${sen.slice(0, 160)}"`);
+  }
+}
 for (const [where, text] of scanned) {
   for (const [re, label] of BANNED) {
     const m = text.match(re);
@@ -273,13 +325,30 @@ for (const [where, text] of scanned) {
   }
 }
 
-// Prices: every dollar amount in the post must appear on the built /pricing/ page.
+// Prices: only the two prices the brief allows, each tied to its service and billing period, and
+// each confirmed on the built /pricing/ page with that same service and period.
 const money = (s) => [...s.matchAll(/\$\s?\d[\d,]*(?:\.\d+)?/g)].map((m) => m[0].replace(/\s/g, ''));
+const PRICE_RULES = {
+  '$600': { service: /\blocal\s+seo\b/i, period: /^\s*(a\s+month|per\s+month|\/\s*month|\/\s*mo\b|monthly)/i, pricing: /Visibility\s*\$600\s*\/\s*month/, label: 'local SEO, per month' },
+  '$1,500': { service: /\bwebsite/i, period: /^\s*(one[\s-]time)/i, pricing: /Foundation\s*\$1,500\s*one-time/, label: 'website, one time' },
+};
 if (!existsSync(pricingFile)) fail(`prices: ${pricingFile} not found, cannot verify prices`);
 else {
-  const allowed = new Set(money(parse(readFileSync(pricingFile, 'utf8')).text));
+  const pricingText = norm(parse(readFileSync(pricingFile, 'utf8')).text);
+  const allowed = new Set(money(pricingText));
+  for (const [amount, rule] of Object.entries(PRICE_RULES))
+    if (!rule.pricing.test(pricingText)) fail(`prices: /pricing/ no longer shows ${amount} for ${rule.label}`);
   for (const [where, text] of scanned) {
-    for (const p of money(text)) if (!allowed.has(p)) fail(`prices: ${p} in ${where} is not on /pricing/`);
+    for (const m of text.matchAll(/\$\s?\d[\d,]*(?:\.\d+)?/g)) {
+      const p = m[0].replace(/\s/g, '');
+      const rule = PRICE_RULES[p];
+      if (!allowed.has(p)) fail(`prices: ${p} in ${where} is not on /pricing/`);
+      if (!rule) { fail(`prices: ${p} in ${where} is not one of the brief's prices (${Object.keys(PRICE_RULES).join(', ')})`); continue; }
+      const before = text.slice(Math.max(0, m.index - 60), m.index);
+      const after = text.slice(m.index + m[0].length, m.index + m[0].length + 20);
+      if (!rule.service.test(before) || !rule.period.test(after))
+        fail(`prices: ${p} in ${where} is not tied to ${rule.label}: "...${before}${m[0]}${after}..."`);
+    }
   }
 }
 
@@ -318,9 +387,10 @@ if (failures.length) {
 }
 console.log(`check-blog-${SLUG}: PASS ${file}`);
 console.log('  title, meta description, h1 match the brief');
-console.log(`  ${blocks.length} JSON-LD blocks parse: ${nodes.map((x) => typesOf(x).join('/')).join(', ')}; field shapes OK; no Review/AggregateRating`);
+console.log(`  ${blocks.length} JSON-LD blocks parse: exactly ${nodes.map((x) => typesOf(x).join('/')).join(', ')}; nested types ${[...allTypes].filter((t) => !EXPECTED.types.includes(t)).sort().join(', ')} all allowed; field shapes OK; no Review/AggregateRating`);
 console.log(`  Article: headline=H1, author=${article?.author?.name} (${article?.author?.url}), datePublished=${article?.datePublished}`);
 console.log(`  FAQPage matches the visible FAQ: ${visibleFaqs.length} questions, same text and order; answers ${visibleFaqs.map((f) => words(f.a)).join('/')} words`);
-console.log(`  article body ${bodyWords} words; no em dash or banned claims; prices ${[...new Set(money(bodyText))].join(', ')} all on /pricing/`);
+console.log(`  article body ${bodyWords} words; no em dash, banned claims or AI endorsement claims in body, visible FAQ, FAQ schema, title or meta`);
+console.log(`  prices: ${Object.entries(PRICE_RULES).map(([a, r]) => `${a} = ${r.label}`).join('; ')}, matching /pricing/; no separate AEO price`);
 console.log(`  links out OK (${EXPECTED.linksRequired.join(', ')}); not linked: ${EXPECTED.linksForbidden.join(', ')}; hero ${heroSrc} built`);
 console.log(`  inbound from outside /blog/: ${[...inbound].sort().join(', ')}`);
