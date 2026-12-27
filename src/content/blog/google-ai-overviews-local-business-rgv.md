@@ -118,3 +118,4 @@ Refine it, don't abandon it. Write content that's more specific, more local, and
 - [Local SEO for RGV Home Service Businesses](/blog/local-seo-home-services-rgv/): The organic ranking fundamentals that still drive most local search visibility.
 - [How to Rank on Google Maps in McAllen](/blog/how-to-rank-google-maps-mcallen/): The map pack is still where local commercial search happens. Here's how it works.
 - [RGV Local Search Trends 2026](/blog/rgv-local-search-trends-2026/): What's shifting in how Valley customers find local businesses.
+- [AEO vs SEO vs GEO](/blog/aeo-vs-seo-vs-geo/): How AI answers relate to regular search for a local business.
