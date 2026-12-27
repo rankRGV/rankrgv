@@ -54,7 +54,7 @@ So the answer depends on what is out there about you, on your own site and on ot
 
 GEO is the other common name for the same kind of work. "Generative" refers to AI tools that write, or generate, an answer. GEO is about being named and cited in those written answers.
 
-You will see agencies and articles draw lines between the two terms, and people do use them in slightly different ways. For a local business, we treat them as one job. The steps are the same, and the things that help one help the other.
+People use the two terms in slightly different ways. For a local business, we treat them as one job. The steps are the same.
 
 ## AEO vs SEO vs GEO: side by side
 
@@ -80,7 +80,7 @@ When AI names a local business, it is not magic. Look at what that business show
 
 AI readiness sounds complicated. Most of it starts with basics you can check yourself, and those basics carry across every search change.
 
-1. **Say what you do, where, for whom and what it costs.** Put it on your own site, in plain words. An Edinburg AC company should have a page that says it repairs and installs AC, lists the cities it serves and gives a starting price if it can. An AI tool can't repeat a service area your site never states.
+1. **Say what you do, where, for whom and what it costs.** Put it on your own site, in plain words. An Edinburg AC company should have a page that says it repairs and installs AC, lists the cities it serves and gives a starting price if it can. Stating your service area on your own site gives AI tools one more clear source to check.
 2. **Keep your Google Business Profile complete.** Categories, services, hours, service area, photos and replies to reviews. Claiming your profile, uploading one photo and walking away is what I call Claim and Ghost. It can hand customers to the shop down the street. If profile work is where you want to start, see our [Increase Call Plan](/increase-call-plan/).
 3. **Keep your details the same on other sites.** Your name, address and phone number should match on your site, your Google profile, Facebook, Yelp and every directory. If your details differ across the web, it is harder for any system to be sure which is right.
 4. **Answer the questions customers actually ask.** Add short question-and-answer blocks in their words, like "how much is an AC tune-up in McAllen?" or "do you work on weekends?" A page that answers the real question is more useful than a generic blog post.
@@ -88,7 +88,7 @@ AI readiness sounds complicated. Most of it starts with basics you can check you
 
 ## English and Spanish searches
 
-Your customers do not all ask in English. Many RGV customers ask questions in Spanish, including the questions they type into AI tools. Owners rarely check what AI says when the question is in Spanish.
+Your customers do not all ask in English. Many RGV customers ask questions in Spanish, including the questions they type into AI tools. It is easy to forget to check what AI says when the question is in Spanish.
 
 Try it. Ask the same question in both languages, like "who is a good plumber in McAllen?" and "¿quién es un buen plomero en McAllen?", and compare the answers. If your key pages only exist in English, or your Spanish page has old prices, the Spanish answer has less to work with. Keep both versions of your key pages accurate and in sync. We go deeper on this in our guide to [bilingual SEO in the Rio Grande Valley](/blog/bilingual-seo-rio-grande-valley/).
 

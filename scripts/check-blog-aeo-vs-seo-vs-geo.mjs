@@ -13,12 +13,15 @@
 //   - the FAQPage schema does not match the visible FAQ (same count, questions, answers, order,
 //     none blank), a brief question is gone, or an answer leaves 40 to 60 words;
 //   - the body, visible FAQ, FAQ schema, title or meta uses an em dash, a banned claim ("20+ calls",
-//     "#1 on Maps", Map Pack, guarantees, ranking or AI-citation promises), or any sentence that
-//     names RankRGV with an AI tool and an endorsement word (recommended, lists, preferred, top
-//     pick, featured, cited, named...);
-//   - a price sits next to AEO/GEO/AI answers, a separate or standalone AEO fee is implied, or a
-//     dollar amount is not $600 tied to local SEO per month or $1,500 tied to a one-time website,
-//     as the built /pricing/ page shows them;
+//     "#1 on Maps", Map Pack, guarantees, ranking or AI-citation promises), or any sentence or
+//     adjacent pair of sentences that puts RankRGV (or us / our agency) with an AI tool and an
+//     endorsement or referral word (recommends, lists, prefers, sends customers to, refers, points,
+//     picks, chooses, suggests, names as a top option...);
+//   - a price sits next to AEO/GEO/AI answers, AEO/GEO (or "this service"/"it" after it) is called
+//     its own / separate / standalone service within one sentence of a price, a separate AEO fee
+//     is implied, or a dollar amount is not bound, in its own sentence and without comparison
+//     wording, to $600 a month for local SEO or $1,500 one time for a website, as the built
+//     /pricing/ page shows them;
 //   - a brief section 5 link is missing as a same-site link (/ai-answers/, /local-seo/,
 //     /blog/google-ai-overviews-local-business-rgv/, /blog/bilingual-seo-rio-grande-valley/,
 //     /increase-call-plan/, /pricing/), the unpublished
@@ -295,28 +298,61 @@ const scanned = [
 const sentences = (text) => text.split(/(?<=[.!?])\s+|\s*\n\s*/).filter((x) => x.trim());
 const NEGATION = /\b(no|not|never|isn't|aren't|doesn't|don't|won't|cannot|can't|nobody|none)\b/i;
 
-// Endorsement guard: a sentence that names RankRGV (or "us") together with an AI tool and an
-// endorsement word, e.g. "ChatGPT lists RankRGV among its preferred agencies".
-const US = /\b(rankrgv|us)\b/i;
-const AI_TOOL = /\b(chatgpt|openai|perplexity|gemini|claude|copilot|bard|grok|llms?|google\s+ai|ai\s+overviews?|ai\s+mode|ai\s+(tools?|assistants?|answers?|search|engines?|chatbots?)|answer\s+engines?)\b/i;
-const ENDORSE = /\b(recommend\w*|lists?|listed|listing|prefer\w*|top\s+picks?|picks?|picked|featur\w*|cites?|cited|citing|names?|named|naming|ranks?|ranked|endors\w*|trust\w*|favou?rites?|go-to|top-rated|choice|suggest\w*|mentions?|mentioned|backed|approved)\b/i;
+// Endorsement / referral guard. Two checks, run on every sentence and on every pair of adjacent
+// sentences (so "Ask ChatGPT about local SEO. It sends people to us." is caught too):
+//   1. co-occurrence: an AI tool, a self reference (RankRGV, us, our agency/team/company...) and an
+//      endorsement or referral word (recommends, lists, prefers, sends, refers, points, picks,
+//      chooses, suggests, names, top pick, best option...) in the same window;
+//   2. ordered "we" forms, where bare "we" is too common for co-occurrence: "RankRGV/we/our agency
+//      is|are|gets ... recommended|named|picked|the top choice ... by|in <AI tool>", and
+//      "RankRGV is ChatGPT's top pick".
+const AI_SRC = String.raw`(?:chatgpt|openai|perplexity|gemini|claude|copilot|bard|grok|llms?|google(?:'s|’s)?\s+ai|ai\s+overviews?|ai\s+mode|ai\s+(?:tools?|assistants?|answers?|search|engines?|chatbots?|models?)|answer\s+engines?)`;
+const AI_TOOL = new RegExp(String.raw`\b${AI_SRC}\b`, 'i');
+const SELF_OBJ = /\b(rankrgv|us|our\s+(agency|team|company|business|firm|services?|shop))\b/i;
+const ENDORSE = /\b(recommend\w*|lists?|listed|listing|prefer\w*|top\s+picks?|picks?|picked|featur\w*|cites?|cited|citing|names?|named|naming|ranks?|ranked|endors\w*|trust\w*|favou?r\w*|go-to|top-rated|choices?|chooses?|choosing|chose|chosen|suggest\w*|mentions?|mentioned|backed|approved|sends?|sending|sent|refers?|referr\w*|points?|pointing|pointed|directs?|directing|directed|steers?|steered|vouch\w*|highlight\w*|best\s+option|top\s+option)\b/i;
+const SELF_SRC = String.raw`(?:rankrgv|we|our\s+(?:agency|team|company|business|firm|services?))`;
+const ENDORSED_SRC = String.raw`(?:recommended|named|listed|picked|chosen|suggested|featured|cited|referred|preferred|ranked|endorsed|mentioned|top\s+picks?|first\s+choice|top\s+choice|go-to|favou?rite|best\s+option|top\s+option)`;
+const ORDERED = [
+  new RegExp(String.raw`\b${SELF_SRC}\s+(?:\w+ly\s+)?(?:is|are|was|were|gets?|got|getting|has\s+been|have\s+been|keeps?\s+getting|shows?\s+up\s+as)\b[^.!?]{0,40}?\b${ENDORSED_SRC}\b[^.!?]{0,60}?\b${AI_SRC}\b`, 'i'),
+  new RegExp(String.raw`\b${SELF_SRC}\s+(?:is|are|was|were)\s+[^.!?]{0,20}?${AI_SRC}(?:'s|’s)\s+(?:\w+\s+){0,2}(?:pick|choice|recommendation|favou?rite|go-to|suggestion)`, 'i'),
+];
+const windows = (text) => {
+  const ss = sentences(text);
+  return ss.flatMap((x, i) => (i + 1 < ss.length ? [x, `${x} ${ss[i + 1]}`] : [x]));
+};
 for (const [where, text] of scanned) {
-  for (const sen of sentences(text)) {
-    if (US.test(sen) && AI_TOOL.test(sen) && ENDORSE.test(sen)) fail(`claims: AI recommendation/endorsement claim about RankRGV in ${where}: "${sen.slice(0, 160)}"`);
+  const seen = new Set();
+  for (const w of windows(text)) {
+    const hit = (AI_TOOL.test(w) && SELF_OBJ.test(w) && ENDORSE.test(w)) || ORDERED.some((re) => re.test(w));
+    if (hit && !seen.has(w)) {
+      seen.add(w);
+      fail(`claims: AI recommendation/referral claim about RankRGV in ${where}: "${w.slice(0, 200)}"`);
+    }
   }
 }
 
-// No separate AEO price: a dollar amount may never share a sentence with AEO / GEO / AI answers,
-// and "separate/standalone AEO fee"-style wording is only allowed when negated ("no separate AEO price").
+// No separate AEO price. Per sentence:
+//   - a dollar amount may never share a sentence with AEO / GEO / AI answers;
+//   - a sentence that describes AEO/GEO/AI answers (or "this service"/"it" right after one) as its
+//     own, separate, standalone or add-on service fails next to a price word, and fails when it
+//     sits within one sentence of any dollar amount, even if "local SEO" appears as a comparison.
+//     A negation right before the word ("no separate AEO price") is the only exception.
 const AEO = /\b(aeo|geo|answer\s+engine\s+optimi[sz]ation|generative\s+engine\s+optimi[sz]ation|ai\s+answers?|ai\s+search|ai\s+visibility)\b/i;
-const SEPARATE = /\b(separate|standalone|stand-alone|add-on|addon|extra|dedicated|own)\b/i;
+const SEPARATE = /\b(separate(ly)?|standalone|stand-alone|add-on|addon|extra|dedicated|own\s+(service|price|fee|package|plan|offer|product)|its\s+own|on\s+its\s+own|by\s+itself|sold\s+(separately|alone|on\s+its\s+own|as))\b/i;
+const LOCAL_NEG = /\b(no|not|never|without|isn't|aren't|doesn't|don't|isn’t|aren’t|doesn’t|don’t)\s+(?:\w+\s+){0,3}?(separate(ly)?|standalone|stand-alone|add-on|addon|extra|dedicated|own|sold)\b/i;
+const REFERS_BACK = /^\s*(this|that|the)\s+(service|work|package|offer|product)\b|^\s*it\b/i;
 const PRICE_WORD = /\b(price[sd]?|pricing|fee|fees|costs?|package|plan|charge[sd]?|rate|retainer)\b/i;
+const HAS_PRICE = /\$\s?\d/;
 for (const [where, text] of scanned) {
-  for (const sen of sentences(text)) {
-    if (/\$\s?\d/.test(sen) && AEO.test(sen)) fail(`prices: a price appears next to AEO/GEO/AI answers in ${where}: "${sen.slice(0, 160)}"`);
-    else if (AEO.test(sen) && SEPARATE.test(sen) && PRICE_WORD.test(sen) && !NEGATION.test(sen))
-      fail(`prices: separate AEO/GEO price or fee implied in ${where}: "${sen.slice(0, 160)}"`);
-  }
+  const ss = sentences(text);
+  const aeoish = ss.map((x, i) => AEO.test(x) || (i > 0 && AEO.test(ss[i - 1]) && REFERS_BACK.test(x)));
+  const separate = ss.map((x, i) => aeoish[i] && SEPARATE.test(x) && !LOCAL_NEG.test(x));
+  ss.forEach((x, i) => {
+    if (HAS_PRICE.test(x) && AEO.test(x)) fail(`prices: a price appears next to AEO/GEO/AI answers in ${where}: "${x.slice(0, 160)}"`);
+    if (separate[i] && PRICE_WORD.test(x)) fail(`prices: separate AEO/GEO price or fee implied in ${where}: "${x.slice(0, 160)}"`);
+    if (HAS_PRICE.test(x) && (separate[i - 1] || separate[i] || separate[i + 1]))
+      fail(`prices: a price sits next to AEO/GEO described as its own service in ${where}: "${[ss[i - 1], x, ss[i + 1]].filter(Boolean).join(' ').slice(0, 220)}"`);
+  });
 }
 for (const [where, text] of scanned) {
   for (const [re, label] of BANNED) {
@@ -325,13 +361,24 @@ for (const [where, text] of scanned) {
   }
 }
 
-// Prices: only the two prices the brief allows, each tied to its service and billing period, and
-// each confirmed on the built /pricing/ page with that same service and period.
-const money = (s) => [...s.matchAll(/\$\s?\d[\d,]*(?:\.\d+)?/g)].map((m) => m[0].replace(/\s/g, ''));
+// Prices: only the two prices the brief allows. Each must be bound to its service inside its own
+// sentence ("local SEO plans, which start at $600 a month", "website builds, which start at
+// $1,500 one time"), with no comparison wording in that sentence, and each must still appear on
+// the built /pricing/ page with the same service and billing period.
 const PRICE_RULES = {
-  '$600': { service: /\blocal\s+seo\b/i, period: /^\s*(a\s+month|per\s+month|\/\s*month|\/\s*mo\b|monthly)/i, pricing: /Visibility\s*\$600\s*\/\s*month/, label: 'local SEO, per month' },
-  '$1,500': { service: /\bwebsite/i, period: /^\s*(one[\s-]time)/i, pricing: /Foundation\s*\$1,500\s*one-time/, label: 'website, one time' },
+  '$600': {
+    bind: /\blocal\s+seo(?:\s+plans?)?,?\s+(?:which\s+|that\s+)?(?:starts?|begins?|costs?|runs?|is|are)?\s*(?:at|from)?\s*\$600\s*(?:a\s+month|per\s+month|\/\s*month|\/\s*mo\b|monthly)/i,
+    pricing: /Visibility\s*\$600\s*\/\s*month/,
+    label: 'local SEO, per month',
+  },
+  '$1,500': {
+    bind: /\bwebsites?(?:\s+builds?)?,?\s+(?:which\s+|that\s+)?(?:starts?|begins?|costs?|runs?|is|are)?\s*(?:at|from)?\s*\$1,500\s*(?:one[\s-]time)/i,
+    pricing: /Foundation\s*\$1,500\s*one-time/,
+    label: 'website, one time',
+  },
 };
+const COMPARISON = /\b(unlike|compared|comparison|than|instead\s+of|versus|vs\.?|besides|apart\s+from|other\s+than|rather\s+than|whereas|while)\b/i;
+const money = (s) => [...s.matchAll(/\$\s?\d[\d,]*(?:\.\d+)?/g)].map((m) => m[0].replace(/\s/g, ''));
 if (!existsSync(pricingFile)) fail(`prices: ${pricingFile} not found, cannot verify prices`);
 else {
   const pricingText = norm(parse(readFileSync(pricingFile, 'utf8')).text);
@@ -339,15 +386,14 @@ else {
   for (const [amount, rule] of Object.entries(PRICE_RULES))
     if (!rule.pricing.test(pricingText)) fail(`prices: /pricing/ no longer shows ${amount} for ${rule.label}`);
   for (const [where, text] of scanned) {
-    for (const m of text.matchAll(/\$\s?\d[\d,]*(?:\.\d+)?/g)) {
-      const p = m[0].replace(/\s/g, '');
-      const rule = PRICE_RULES[p];
-      if (!allowed.has(p)) fail(`prices: ${p} in ${where} is not on /pricing/`);
-      if (!rule) { fail(`prices: ${p} in ${where} is not one of the brief's prices (${Object.keys(PRICE_RULES).join(', ')})`); continue; }
-      const before = text.slice(Math.max(0, m.index - 60), m.index);
-      const after = text.slice(m.index + m[0].length, m.index + m[0].length + 20);
-      if (!rule.service.test(before) || !rule.period.test(after))
-        fail(`prices: ${p} in ${where} is not tied to ${rule.label}: "...${before}${m[0]}${after}..."`);
+    for (const sen of sentences(text)) {
+      for (const p of money(sen)) {
+        const rule = PRICE_RULES[p];
+        if (!allowed.has(p)) fail(`prices: ${p} in ${where} is not on /pricing/`);
+        if (!rule) { fail(`prices: ${p} in ${where} is not one of the brief's prices (${Object.keys(PRICE_RULES).join(', ')})`); continue; }
+        if (!rule.bind.test(sen)) fail(`prices: ${p} in ${where} is not bound to ${rule.label} in its own sentence: "${sen.slice(0, 180)}"`);
+        if (COMPARISON.test(sen)) fail(`prices: ${p} in ${where} sits in a comparison sentence: "${sen.slice(0, 180)}"`);
+      }
     }
   }
 }
@@ -391,6 +437,6 @@ console.log(`  ${blocks.length} JSON-LD blocks parse: exactly ${nodes.map((x) =>
 console.log(`  Article: headline=H1, author=${article?.author?.name} (${article?.author?.url}), datePublished=${article?.datePublished}`);
 console.log(`  FAQPage matches the visible FAQ: ${visibleFaqs.length} questions, same text and order; answers ${visibleFaqs.map((f) => words(f.a)).join('/')} words`);
 console.log(`  article body ${bodyWords} words; no em dash, banned claims or AI endorsement claims in body, visible FAQ, FAQ schema, title or meta`);
-console.log(`  prices: ${Object.entries(PRICE_RULES).map(([a, r]) => `${a} = ${r.label}`).join('; ')}, matching /pricing/; no separate AEO price`);
+console.log(`  prices: ${Object.entries(PRICE_RULES).map(([a, r]) => `${a} = ${r.label}`).join('; ')}, each bound in its own sentence and matching /pricing/; no separate AEO price or AEO-as-own-service wording near a price`);
 console.log(`  links out OK (${EXPECTED.linksRequired.join(', ')}); not linked: ${EXPECTED.linksForbidden.join(', ')}; hero ${heroSrc} built`);
 console.log(`  inbound from outside /blog/: ${[...inbound].sort().join(', ')}`);
