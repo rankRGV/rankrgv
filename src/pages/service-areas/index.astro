@@ -30,7 +30,7 @@ const faqs = [
   {
     question: 'Which cities in the Rio Grande Valley does RankRGV serve?',
     answer:
-      'RankRGV serves businesses throughout the Rio Grande Valley, with dedicated SEO strategies for McAllen, Brownsville, Edinburg, Harlingen, Mission, and Pharr. Each city gets its own set of optimized pages, not a copy-paste of another city\'s content. We understand the local market dynamics, search patterns, and competitive market for each RGV city.',
+      'RankRGV serves businesses throughout the Rio Grande Valley, with dedicated SEO strategies for McAllen, Brownsville, Edinburg, Harlingen, Mission, and Pharr. Each city gets its own set of optimized pages, not a copy-paste of another city\'s content. We check the searches and the businesses already showing up in each one.',
   },
   {
     question: 'Does RankRGV work with businesses that serve multiple RGV cities?',
@@ -45,12 +45,12 @@ const faqs = [
   {
     question: 'Can you rank my business in cities where I have no physical presence?',
     answer:
-      'Yes. Google\'s local algorithm allows service area businesses to rank in cities they actively serve, without a physical address there. The key is the right combination: a properly configured Google Business Profile with service areas set, dedicated city pages on your website, and local signals (citations, reviews mentioning the city) that confirm you actually operate there. We handle all of this.',
+      "It is possible, but nobody can promise it. Google lets a service area business list the places it serves, and it also weighs how close you are to the person searching. We set your service areas correctly, build a real page for each city you work in, and help you collect reviews from customers there.",
   },
   {
     question: 'Is SEO competition the same across all RGV cities?',
     answer:
-      'No, and this matters for prioritization. McAllen is the most competitive market in the RGV, though still weak compared to Austin or Dallas. Brownsville, Edinburg, and Harlingen are slightly less competitive. Mission and Pharr have the least competition for most keywords. We prioritize your primary city first, then build outward across the RGV as rankings establish.',
+      "No, and it changes by service as much as by city. On October 22, 2026, DataForSEO scored ac repair McAllen at 0 out of 100 for difficulty and personal injury attorney McAllen at 36. Many searches in the smaller cities are too few to score. We check your service in each city, start with your main one, then add the others.",
   },
 ];
 
@@ -78,7 +78,7 @@ const schema = [
     stats={[
       { value: '6', label: 'RGV cities served' },
       { value: '4', label: 'Services available per city' },
-      { value: 'RGV', label: 'Our only market, no national clients' },
+      { value: 'RGV', label: 'Our main focus' },
       { value: '0', label: 'Generic "we serve the whole region" pages' },
     ]}
   />
@@ -107,7 +107,7 @@ const schema = [
           {[
             {
               city: 'McAllen',
-              desc: 'RGV economic hub. Most competitive market, also the highest search volume and highest revenue per client.',
+              desc: "The Valley's business center, with clinics, shops and professional offices. Customers search in English and Spanish.",
             },
             {
               city: 'Brownsville',
@@ -119,15 +119,15 @@ const schema = [
             },
             {
               city: 'Harlingen',
-              desc: 'Healthcare hub anchored by Valley Baptist. Slightly less competitive than McAllen with solid local search volume.',
+              desc: "Valley Baptist, the airport and customers from across Cameron County.",
             },
             {
               city: 'Mission',
-              desc: 'Fast-growing McAllen suburb. Business corridor along Mile 2 is expanding quickly, low competition window still open.',
+              desc: "Growing city next to McAllen, with new homes and a busy Mile 2 Road.",
             },
             {
               city: 'Pharr',
-              desc: 'International trade gateway with the Pharr-Reynosa bridge. Many categories still have thin Map Pack profiles.',
+              desc: "Home of the Pharr International Bridge, with freight companies and family neighborhoods.",
             },
           ].map(({ city, desc }) => (
             <div class="p-4 rounded-xl border border-border bg-bg-surface flex items-start gap-4 reveal">
@@ -239,7 +239,7 @@ const schema = [
   />
 
   <CTASection
-    headline="Ready to rank in every RGV city you serve?"
+    headline="Which Valley cities should find you?"
     subheadline="Grade your Google presence in about a minute. If you want help with the cities you serve, call us after."
     primaryCTA={{ label: 'Check my Google listing', href: graderHref('service-areas-final') }}
     secondaryCTA={{ label: `Call ${site.phone}`, href: site.phoneHref }}

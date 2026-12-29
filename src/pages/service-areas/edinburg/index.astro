@@ -20,28 +20,28 @@ const area = getAreaBySlug('edinburg')!;
 
 const title = 'Digital Marketing Agency & SEO in Edinburg, TX | RankRGV';
 const description =
-  "Edinburg's local SEO & digital marketing agency. RankRGV helps Edinburg businesses rank on Google and beat competitors. Free audit: (956) 391-5991.";
+  "Edinburg's local SEO & digital marketing agency. Websites, Google listings and ads for businesses near UTRGV and the county seat. Free audit: (956) 391-5991.";
 
 const faqs = [
   {
     question: "How is marketing in Edinburg different from the rest of the RGV?",
     answer:
-      "Edinburg is the Hidalgo County seat and home to UTRGV, two factors that shape its search market significantly. Professional services (legal, accounting, healthcare) see disproportionately high search volume compared to a city of 100,000. The university also creates a younger, tech-savvy customer base that searches more and converts faster online. We build strategies around this demographic reality, not generic 'South Texas' templates.",
+      "Edinburg is the Hidalgo County seat and home to UTRGV. That mix brings courthouse visitors, students, staff and longtime families, and they don't all search for the same things. We start with which of those groups you serve and build your pages and Google listing around them.",
   },
   {
     question: "How competitive is local SEO in Edinburg compared to McAllen?",
     answer:
-      "Significantly less competitive. Most Edinburg businesses ranking today have thin websites, few reviews, and no dedicated city-service pages. McAllen gets the majority of RGV marketing attention, which means Edinburg keywords are largely uncontested. The same work usually goes further here than it would in McAllen.",
+      "They are separate searches, so ranking in McAllen doesn't carry over. Some Edinburg searches, like hvac repair, are too small for the tools to give a difficulty score at all. They can still bring calls. We look at who shows up in Edinburg for your service and judge it from there.",
   },
   {
     question: "Do you work with businesses near the UTRGV campus?",
     answer:
-      "Yes, and we understand the unique dynamics of marketing to a university market. Businesses near UTRGV face a mix of student customers and faculty/staff, each with different search behaviors and price sensitivities. We've analyzed what kinds of searches come from the UTRGV corridor and can build content strategies that capture both audiences.",
+      "Yes. Businesses near campus often serve two groups at once: students, who care about price and hours, and faculty and staff who live here year round. We make sure your listing and pages answer both.",
   },
   {
     question: "Which Edinburg industries are the best fit for local SEO?",
     answer:
-      "Professional services top the list, attorneys, CPAs, financial advisors, and healthcare providers all see strong local search demand in Edinburg. Home services (HVAC, roofing, plumbing) are also high-volume. The UTRGV ecosystem creates demand for tutoring services, apartments, food delivery, and student-oriented businesses. Any service business where customers search before they call is a strong candidate.",
+      "Law offices, CPAs, clinics and dentists are a natural fit around the courthouse and campus. So are AC, roofing and plumbing companies, tutoring services, apartments and restaurants. What matters is that people look you up before they call or visit.",
   },
 ];
 
@@ -80,7 +80,7 @@ const schema = [
   <Hero
     badge="Serving Edinburg, TX & Hidalgo County"
     headline={`Edinburg's local SEO & digital marketing agency.<br /><span class="gradient-text">Built for the county seat.</span>`}
-    subheadline="Edinburg is the Hidalgo County seat and home to UTRGV. It has strong professional services demand, a growing student economy, and SEO competition so low that properly built businesses rank in weeks."
+    subheadline="Edinburg is the Hidalgo County seat and home to UTRGV. We help local businesses get found by the students, families and professionals who search here."
     primaryCTA={{ label: 'Check my Google listing', href: graderHref('edinburg-hub-hero') }}
     secondaryCTA={{ label: 'View our services', href: '#edinburg-services' }}
     mockupQuery="digital marketing edinburg tx"
@@ -90,8 +90,8 @@ const schema = [
   <TrustSignals
     stats={[
       { value: '100K+', label: 'Edinburg population' },
-      { value: 'UTRGV', label: 'University drives professional search demand' },
-      { value: 'Low', label: 'Local SEO competition in many categories' },
+      { value: 'UTRGV', label: 'Campus in the city' },
+      { value: 'From $600', label: 'Local SEO a month, plus tax' },
       { value: 'Hidalgo', label: 'County seat, full market coverage' },
     ]}
   />
@@ -101,16 +101,16 @@ const schema = [
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
         <div class="reveal">
           <h2 id="edinburg-market" class="text-3xl sm:text-4xl font-bold text-text mb-6">
-            Edinburg ranks faster than almost anywhere else in the RGV
+            Edinburg customers search for Edinburg businesses
           </h2>
           <p class="text-text-muted text-lg leading-relaxed mb-5">
-            Most marketing agencies focus their RGV efforts on McAllen, the biggest market. That leaves Edinburg almost completely unoptimized. Businesses ranking in Edinburg today are often there by default: few competitors, thin content, and no real optimization. A properly built site breaks in fast.
+            Many Valley businesses have one page that lists every city. Google has little reason to show it to someone in Edinburg. A page that explains what you do here, backed by a complete Google listing, gives it one.
           </p>
           <p class="text-text-muted text-lg leading-relaxed mb-5">
-            UTRGV drives a professional-services search market that punches above Edinburg's population size. Attorneys, healthcare providers, financial advisors, these businesses see search volume that would surprise most people. The county seat status also means Edinburg attracts searches from across all of Hidalgo County.
+            The courthouse and county offices bring people in from across Hidalgo County, and UTRGV brings students and staff. Some need a lawyer or a clinic near where they already are. Clear hours, services and directions help them choose you.
           </p>
           <p class="text-text-muted text-lg leading-relaxed">
-            We help Edinburg businesses build the local presence that captures this demand, before the market catches up with itself.
+            We start with your Google listing, then fix the pages that matter most. You get a plain English report every month.
           </p>
         </div>
         <div class="reveal reveal-delay-1 space-y-4">
@@ -222,7 +222,7 @@ const schema = [
   <FAQSection faqs={faqs} headline="Questions about digital marketing in Edinburg" />
 
   <CTASection
-    headline="Ready to dominate Edinburg searches?"
+    headline="How does your business show up in Edinburg?"
     subheadline="Get a free grade of your Google listing and see how you stack up in Edinburg. Questions after? Call us."
     primaryCTA={{ label: 'Check my Google listing', href: graderHref('edinburg-hub-final') }}
     secondaryCTA={{ label: `Call ${site.phone}`, href: site.phoneHref }}

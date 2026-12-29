@@ -27,12 +27,12 @@ const faqs = [
   {
     question: "Why should I hire a McAllen-based marketing agency instead of a national company?",
     answer:
-      "National agencies manage hundreds of clients across the country. They don't know that McAllen searches behave differently than Austin or Dallas, that the bilingual market affects search patterns, or which local competitors are actually your biggest threats. We work exclusively in the RGV, this is the only market we optimize for. That means faster results and strategies that actually fit how your customers search.",
+      "You talk to Eddie, who lives and works here, instead of an account manager in another state. The Rio Grande Valley is our main focus, so we already know that customers here search in English and Spanish and that McAllen and Edinburg are separate searches. You see the plan before we build anything.",
   },
   {
     question: "How competitive is the digital marketing space in McAllen?",
     answer:
-      "Less competitive than most Texas metros. McAllen has real search demand, people are actively looking for local SEO, web design, and digital marketing services, but the local competition is weak. Most agencies ranking today have thin content and no dedicated service-area pages.",
+      "It depends on what you do. We pulled DataForSEO difficulty scores on October 22, 2026 (0 to 100, lower is easier). In McAllen, ac repair scored 0, dentist scored 2 and plumber scored 12. Personal injury attorney scored 36, higher than Austin's 19. We check your own service before we recommend a plan.",
   },
   {
     question: "Do you understand the bilingual customer base in McAllen?",
@@ -42,7 +42,7 @@ const faqs = [
   {
     question: "Which industries in McAllen benefit most from local SEO?",
     answer:
-      "Any business where customers search before they call: healthcare, legal services, home services (HVAC, plumbing, roofing), automotive repair, restaurants, retail, and professional services. The common thread is high-intent search, people who are ready to hire, not just browsing. In McAllen specifically, healthcare, legal, and home services are the highest-volume categories.",
+      "Businesses whose customers search before they call: home services like AC, plumbing and roofing, clinics, law firms, auto repair, restaurants and shops. The best fit is a service people need soon and compare on Google first. The free audit shows how many people search for yours in McAllen.",
   },
 ];
 
@@ -104,8 +104,8 @@ const schema = [
     stats={[
       { value: 'McAllen', label: 'Primary Market' },
       { value: '4', label: 'Services Available' },
-      { value: '#1', label: 'Map Pack Target' },
-      { value: 'RGV', label: 'Our Only Market' },
+      { value: 'No contract', label: 'Month to month' },
+      { value: 'English', label: 'And Spanish' },
     ]}
   />
 
@@ -121,10 +121,10 @@ const schema = [
             McAllen is the economic hub of the Rio Grande Valley, one of the fastest-growing metros in Texas with a thriving healthcare, retail, and professional services sector. Customers here search in both English and Spanish, are highly mobile, and make decisions fast.
           </p>
           <p class="text-text-muted text-lg leading-relaxed mb-5">
-            National agencies don't understand that dynamic. They build generic pages that technically mention McAllen but aren't optimized for how people here actually search. We're RGV-only, every strategy we build is shaped by the local market.
+            A page that only mentions McAllen in the title doesn't answer what people here ask. We write for how your customers search, in the language they use, and we keep your Google listing matched to your site.
           </p>
           <p class="text-text-muted text-lg leading-relaxed">
-            The McAllen digital marketing space is less competitive than most Texas markets. Businesses that build a real local SEO foundation now will own these rankings for years.
+            Some searches here are easy to compete for and some are not. AC repair scored 0 for difficulty in McAllen on October 22, 2026, while personal injury attorney scored 36 (DataForSEO). That is why we look at your service first.
           </p>
         </div>
 
@@ -149,7 +149,7 @@ const schema = [
             {[
               { value: '145K+', label: 'McAllen population' },
               { value: 'Hidalgo', label: 'County' },
-              { value: 'Low', label: 'SEO competition vs. other Texas metros' },
+              { value: 'From $600', label: 'Local SEO a month, plus tax' },
               { value: 'Monthly', label: 'Ranking reports' },
             ].map(({ value, label }) => (
               <div class="bg-bg-surface rounded-xl p-4 border border-border text-center">
@@ -270,7 +270,7 @@ const schema = [
   />
 
   <CTASection
-    headline="Ready to dominate McAllen searches?"
+    headline="See where you stand in McAllen."
     subheadline="See how your business shows up on Google in McAllen. Free, takes about a minute. Call us if you want help with what it finds."
     primaryCTA={{ label: 'Check my Google listing', href: graderHref('mcallen-hub-final') }}
     secondaryCTA={{ label: `Call ${site.phone}`, href: site.phoneHref }}

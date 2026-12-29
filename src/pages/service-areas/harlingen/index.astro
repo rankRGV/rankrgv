@@ -26,17 +26,17 @@ const faqs = [
   {
     question: "What makes Harlingen's SEO market different from McAllen?",
     answer:
-      "Harlingen is anchored by Valley Baptist Medical Center and the UTRGV Health Sciences campus, which makes healthcare the dominant search category here in a way it isn't anywhere else in the RGV. Businesses adjacent to the healthcare economy (medical supply, rehabilitation services, home health, insurance, legal) see unusually high search volume for Harlingen's population size. We understand this market and build strategies around it.",
+      "Harlingen has a large healthcare sector, with Valley Baptist Medical Center and UTRGV's health campus, and it sits in Cameron County instead of Hidalgo. That changes who your customers are and which cities they come from. We plan around Harlingen and its neighbors, such as San Benito and La Feria.",
   },
   {
     question: "How competitive is digital marketing in Harlingen?",
     answer:
-      "Less competitive than McAllen, slightly more than Mission or Pharr. Harlingen has a strong mid-size business community with real search demand, but most local businesses have underdeveloped digital presences. The window to build and dominate local search is still wide open in Harlingen. Businesses that move now get the Map Pack positions and hold them.",
+      "It varies by service. A specialty clinic competes with hospitals and large groups, while a fence company may face only a handful of others. We look at the businesses showing up in Harlingen for your service and tell you honestly what it would take to join them.",
   },
   {
     question: "Can you help Harlingen healthcare businesses rank on Google?",
     answer:
-      "Yes. Medical and health practices have specific needs: reputation management, Google's health content guidelines, and schema markup for medical providers. We don't have a Harlingen healthcare client yet, so we won't show you one. We build Harlingen healthcare pages that rank for the searches patients are actually making, clinic name + 'near me,' specialty + 'Harlingen TX,' and urgent care searches.",
+      "Yes. We can set up your Google listing, service pages and the medical details Google reads (schema). We don't have a Harlingen healthcare client yet, so we won't show you one.",
   },
   {
     question: "Do you cover all of Cameron County from Harlingen?",
@@ -80,7 +80,7 @@ const schema = [
   <Hero
     badge="Serving Harlingen, TX & Cameron County"
     headline={`Harlingen's local SEO & digital marketing agency.<br /><span class="gradient-text">Built for Cameron County.</span>`}
-    subheadline="Harlingen anchors Cameron County with Valley Baptist, the UTRGV Health Sciences campus, and a strong mid-size business economy. We help Harlingen businesses rank for the searches that matter, and stay there."
+    subheadline="Harlingen draws patients, travelers and customers from all over Cameron County. We help local businesses show up when those people search."
     primaryCTA={{ label: 'Check my Google listing', href: graderHref('harlingen-hub-hero') }}
     secondaryCTA={{ label: 'View our services', href: '#harlingen-services' }}
     mockupQuery="digital marketing harlingen tx"
@@ -90,9 +90,9 @@ const schema = [
   <TrustSignals
     stats={[
       { value: '70K+', label: 'Harlingen population' },
-      { value: 'Healthcare', label: 'Dominant search category' },
-      { value: 'Valley Baptist', label: 'Anchors Cameron County' },
-      { value: 'Low', label: 'Digital marketing competition' },
+      { value: 'Cameron', label: 'County' },
+      { value: 'Valley Baptist', label: 'Medical center in the city' },
+      { value: 'English', label: 'And Spanish' },
     ]}
   />
 
@@ -101,16 +101,16 @@ const schema = [
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
         <div class="reveal">
           <h2 id="harlingen-market" class="text-3xl sm:text-4xl font-bold text-text mb-6">
-            Harlingen's healthcare economy creates unique SEO opportunities
+            People come to Harlingen from all over Cameron County
           </h2>
           <p class="text-text-muted text-lg leading-relaxed mb-5">
-            Valley Baptist Medical Center, UTRGV Health Sciences, and dozens of specialty clinics make healthcare Harlingen's defining economic sector. But the SEO implications go well beyond medical practices. Every business adjacent to healthcare, medical legal, medical equipment, home health, rehabilitation, benefits from the high-value patient and caregiver searches that flow through Harlingen.
+            Valley Baptist Medical Center and the clinics around it bring patients and their families into the city. Many also need a pharmacy, a place to eat, home health or medical equipment, and they look it up on their phone.
           </p>
           <p class="text-text-muted text-lg leading-relaxed mb-5">
-            Valley International Airport also puts Harlingen on the regional map for business travel, which affects hospitality and professional services searches. Harlingen businesses that capture these searches have a real competitive advantage over their McAllen and Brownsville counterparts.
+            Valley International Airport brings in travelers who don't know the area. Hotels, restaurants, car services and repair shops all depend on being easy to find on a map.
           </p>
           <p class="text-text-muted text-lg leading-relaxed">
-            We serve Harlingen as a specialist market, not a checkbox on a regional coverage list. Every Harlingen strategy we build is shaped by the real search patterns here.
+            We check your hours, categories, photos and service area first, because a wrong detail there costs you the call before anyone sees your website.
           </p>
         </div>
         <div class="reveal reveal-delay-1 space-y-4">
@@ -126,8 +126,8 @@ const schema = [
           <div class="grid grid-cols-2 gap-3">
             {[
               { value: '70K+', label: 'Harlingen population' },
-              { value: 'Healthcare', label: 'Major local search category' },
-              { value: 'Low', label: 'Competition for most keywords' },
+              { value: 'Airport', label: 'Valley International' },
+              { value: 'From $600', label: 'Local SEO a month, plus tax' },
               { value: 'Monthly', label: 'Ranking reports' },
             ].map(({ value, label }) => (
               <div class="bg-bg-surface rounded-xl p-4 border border-border text-center">
@@ -222,7 +222,7 @@ const schema = [
   <FAQSection faqs={faqs} headline="Questions about digital marketing in Harlingen" />
 
   <CTASection
-    headline="Ready to rank in Harlingen and Cameron County?"
+    headline="Can Harlingen customers find you?"
     subheadline="Run a free grade on your Google listing and see where you stand in Harlingen. Call us if you want a hand with the results."
     primaryCTA={{ label: 'Check my Google listing', href: graderHref('harlingen-hub-final') }}
     secondaryCTA={{ label: `Call ${site.phone}`, href: site.phoneHref }}

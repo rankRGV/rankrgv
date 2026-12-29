@@ -19,18 +19,18 @@ const area = getAreaBySlug('mission')!;
 
 const title = 'Digital Marketing Agency & SEO in Mission, TX | RankRGV';
 const description =
-  "Mission's local SEO & digital marketing agency. RankRGV gets Mission businesses ranked on Google before competitors catch up. Call (956) 391-5991.";
+  "Mission's local SEO & digital marketing agency. Websites, Google listings and ads for businesses from Mile 2 to Bentsen Grove. Call (956) 391-5991.";
 
 const faqs = [
   {
-    question: "Why is Mission such a good opportunity for local SEO right now?",
+    question: "Is local SEO worth it for a Mission business?",
     answer:
-      "Mission is growing fast, the Mile 2 Road business corridor is expanding, new residential developments are bringing new residents with spending power, and search demand is rising. But the local SEO market hasn't caught up yet. Most Mission businesses ranking today got there by default: no real competition, thin content, no optimization strategy. The window to establish dominant rankings before this market matures is still wide open, and it won't stay that way.",
+      "It can be, if your customers search before they call. Mission keeps adding homes and shops along Mile 2 Road, and new residents look online for a plumber, a dentist or a mechanic nearby. We check how many people search for your service first. If the numbers don't support it, we tell you.",
   },
   {
     question: "Is Mission SEO different from McAllen SEO even though they're neighboring cities?",
     answer:
-      "Yes. Search intent differs by city even when the cities are adjacent. Someone searching 'HVAC Mission TX' is specifically looking for a Mission-based provider, they don't want a McAllen business 10 miles away. Google knows this and serves local results for each city independently. A McAllen page will not rank for Mission searches, and vice versa. You need a dedicated Mission page to capture Mission customers.",
+      "Yes. Someone who types HVAC Mission TX wants a company that works in Mission. Google weighs how close and how relevant you are, so a McAllen page alone may not show for that search. If you serve both cities, each one should be covered on your site and in your Google listing.",
   },
   {
     question: "Do you work with new businesses opening in Mission?",
@@ -40,7 +40,7 @@ const faqs = [
   {
     question: "Which Mission businesses benefit most from local SEO?",
     answer:
-      "Home services (HVAC, plumbing, roofing, landscaping) are the highest-volume category in Mission given the residential growth. Restaurants, auto repair, and healthcare providers are strong secondary categories. The Mile 2 Road commercial corridor sees service searches for everything from insurance to dentistry. Any business serving the Mission residential base is a strong candidate.",
+      "Home services are a strong fit with so many houses going up: AC, plumbing, roofing, fencing and landscaping. Auto repair, restaurants, dentists and insurance offices along Mile 2 Road can do well too.",
   },
 ];
 
@@ -79,7 +79,7 @@ const schema = [
   <Hero
     badge="Serving Mission, TX & Hidalgo County"
     headline={`Mission's local SEO & digital marketing agency.<br /><span class="gradient-text">Next door to McAllen.</span>`}
-    subheadline="Mission is growing fast and its SEO competition is still low. New residents, new businesses, and an expanding Mile 2 Road corridor, the opportunity to dominate local search here won't last forever."
+    subheadline="Mission keeps growing, and new residents look online for the businesses near them. We help yours be one they find."
     primaryCTA={{ label: 'Check my Google listing', href: graderHref('mission-hub-hero') }}
     secondaryCTA={{ label: 'View our services', href: '#mission-services' }}
     mockupQuery="digital marketing mission tx"
@@ -90,7 +90,7 @@ const schema = [
     stats={[
       { value: '85K+', label: 'Mission population, and growing' },
       { value: 'Mile 2', label: 'Expanding business corridor' },
-      { value: 'Low', label: 'Competition in many categories' },
+      { value: 'English', label: 'And Spanish' },
       { value: 'Hidalgo', label: 'County, full area coverage' },
     ]}
   />
@@ -100,16 +100,16 @@ const schema = [
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
         <div class="reveal">
           <h2 id="mission-market" class="text-3xl sm:text-4xl font-bold text-text mb-6">
-            Mission is the easiest market in the RGV to rank in, for now
+            New homes in Mission mean new customers looking for you
           </h2>
           <p class="text-text-muted text-lg leading-relaxed mb-5">
-            Mission's population is growing faster than its digital marketing market has developed. New subdivisions like Bentsen Grove and Los Ebanos are bringing thousands of new residents who search online for everything, but most of the businesses serving them haven't claimed, let alone optimized, their local presence.
+            A family that just moved in needs an AC company, a dentist and someone to fix the fence. They search, compare a few listings and call. A listing with old photos and no reviews is easy to skip.
           </p>
           <p class="text-text-muted text-lg leading-relaxed mb-5">
-            The citrus industry may have put Mission on the map historically, but it's the Mile 2 Road business corridor that's driving the modern economy. New commercial developments here are creating fresh categories of local search demand every year.
+            Mission is known for citrus, and today much of its business runs along Mile 2 Road. If you opened there recently, your Google listing may be the first sign customers see.
           </p>
           <p class="text-text-muted text-lg leading-relaxed">
-            We tell every Mission client the same thing: this window won't stay open forever. As McAllen's growth spills west and Mission's population keeps climbing, this market will tighten. Moving now means owning rankings before anyone else thinks to.
+            We set up the listing, write a page about your work in Mission, and help you ask happy customers for reviews. It builds over months, and you can see the progress in your report.
           </p>
         </div>
         <div class="reveal reveal-delay-1 space-y-4">
@@ -126,7 +126,7 @@ const schema = [
             {[
               { value: '85K+', label: 'Mission population' },
               { value: 'Next door', label: 'To McAllen' },
-              { value: 'Low', label: 'Local SEO competition in many categories' },
+              { value: 'From $600', label: 'Local SEO a month, plus tax' },
               { value: 'Monthly', label: 'Ranking reports' },
             ].map(({ value, label }) => (
               <div class="bg-bg-surface rounded-xl p-4 border border-border text-center">
@@ -220,7 +220,7 @@ const schema = [
   <FAQSection faqs={faqs} headline="Questions about digital marketing in Mission" />
 
   <CTASection
-    headline="Ready to own Mission search results before the competition arrives?"
+    headline="Want more calls from Mission?"
     subheadline="Grade your Google presence in Mission for free. You'll see your score and what is holding it back."
     primaryCTA={{ label: 'Check my Google listing', href: graderHref('mission-hub-final') }}
     secondaryCTA={{ label: `Call ${site.phone}`, href: site.phoneHref }}
