@@ -20,7 +20,7 @@
   --color-border: #e2e8f0;
 
   /* Font */
-  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter Variable', 'Inter', system-ui, -apple-system, sans-serif;
 }
 
 /* ── Scroll Reveal ───────────────────────────────────────── */
@@ -318,6 +318,11 @@ details[open] .faq-icon {
   border: none;
   border-top: 1px solid #e2e8f0;
   margin: 2rem 0;
+}
+
+/* Wide tables scroll inside themselves on phones instead of pushing the page sideways. */
+@media (max-width: 639px) {
+  .prose table { display: block; overflow-x: auto; }
 }
 
 /* Blog callout box — used inline in posts */

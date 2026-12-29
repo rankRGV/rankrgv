@@ -1,0 +1,367 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-29T16:04:17.274843+00:00",
+  "title": "Design System: RankRGV",
+  "extensions": {
+    "colorMeta": {
+      "rank-blue": {
+        "role": "primary",
+        "displayName": "Rank Blue",
+        "canonical": "#1d4ed8",
+        "tonalRamp": [
+          "#0f1b3e",
+          "#102b77",
+          "#173daa",
+          "#1e50de",
+          "#4e76e7",
+          "#829eee",
+          "#b5c6f5",
+          "#eaeffa"
+        ]
+      },
+      "rank-blue-deep": {
+        "role": "primary",
+        "displayName": "Deep Rank Blue",
+        "canonical": "#1e3a8a",
+        "tonalRamp": [
+          "#131d3a",
+          "#182f6f",
+          "#22439f",
+          "#2d57ce",
+          "#5a7cdb",
+          "#8aa2e6",
+          "#bac8f0",
+          "#eceff9"
+        ]
+      },
+      "rank-blue-light": {
+        "role": "primary",
+        "displayName": "Light Rank Blue",
+        "canonical": "#3b82f6",
+        "tonalRamp": [
+          "#0a2042",
+          "#063581",
+          "#084bb9",
+          "#0b62f0",
+          "#3f85f6",
+          "#77a8f9",
+          "#afccfb",
+          "#e9f0fc"
+        ]
+      },
+      "sky-link": {
+        "role": "primary",
+        "displayName": "Sky Link",
+        "canonical": "#93c5fd",
+        "tonalRamp": [
+          "#092544",
+          "#024084",
+          "#045bbe",
+          "#0577f7",
+          "#3a95fb",
+          "#74b4fc",
+          "#add3fd",
+          "#e8f2fc"
+        ]
+      },
+      "night-navy": {
+        "role": "neutral",
+        "displayName": "Night Navy",
+        "canonical": "#0f172a",
+        "tonalRamp": [
+          "#182035",
+          "#233663",
+          "#334e8e",
+          "#4265b9",
+          "#6b87ca",
+          "#96aada",
+          "#c1cde9",
+          "#edf0f7"
+        ]
+      },
+      "hero-navy": {
+        "role": "neutral",
+        "displayName": "Hero Navy",
+        "canonical": "#0b1224",
+        "tonalRamp": [
+          "#161f37",
+          "#203467",
+          "#2d4a94",
+          "#3b60c1",
+          "#6683d0",
+          "#92a7de",
+          "#bfcbeb",
+          "#edf0f8"
+        ]
+      },
+      "page": {
+        "role": "neutral",
+        "displayName": "Page",
+        "canonical": "#fbfcfe",
+        "tonalRamp": [
+          "#142039",
+          "#1b366c",
+          "#274d9a",
+          "#3265c9",
+          "#5f87d7",
+          "#8daae3",
+          "#bccdee",
+          "#ecf0f8"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface",
+        "canonical": "#f3f5fa",
+        "tonalRamp": [
+          "#1a2133",
+          "#28385f",
+          "#395088",
+          "#4a68b1",
+          "#7289c4",
+          "#9babd5",
+          "#c4cee6",
+          "#eef0f6"
+        ]
+      },
+      "card": {
+        "role": "neutral",
+        "displayName": "Card",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#434343",
+          "#616161",
+          "#7e7e7e",
+          "#9b9b9b",
+          "#b8b8b8",
+          "#d5d5d5",
+          "#f2f2f2"
+        ]
+      },
+      "slate-text": {
+        "role": "neutral",
+        "displayName": "Slate Text",
+        "canonical": "#64748b",
+        "tonalRamp": [
+          "#21252b",
+          "#38414e",
+          "#515e70",
+          "#697a92",
+          "#8a98ab",
+          "#acb6c4",
+          "#ced4dc",
+          "#f1f2f4"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Border",
+        "canonical": "#e2e8f0",
+        "tonalRamp": [
+          "#1d2530",
+          "#2e4059",
+          "#425c7f",
+          "#5678a6",
+          "#7b96bb",
+          "#a1b5cf",
+          "#c8d3e2",
+          "#eff2f5"
+        ]
+      },
+      "star-gold": {
+        "role": "reserved",
+        "displayName": "Star Gold",
+        "canonical": "#fbbf24",
+        "tonalRamp": [
+          "#443309",
+          "#846002",
+          "#be8a03",
+          "#f7b305",
+          "#fbc53a",
+          "#fcd673",
+          "#fde7ad",
+          "#fcf7e8"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Homepage headline."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card and step headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Paragraphs."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons, facts, links and form headings."
+      }
+    },
+    "shadows": [
+      {
+        "name": "report-card",
+        "value": "0 1px 2px rgb(15 23 42 / .04), 0 24px 48px -16px rgb(29 78 216 / .18)",
+        "purpose": "Hero listing check card."
+      },
+      {
+        "name": "card-hover",
+        "value": "0 20px 40px -20px rgb(29 78 216 / .25)",
+        "purpose": "Clickable service cards."
+      },
+      {
+        "name": "header-scrolled",
+        "value": "0 1px 16px rgba(0, 0, 0, 0.1)",
+        "purpose": "Header after scroll."
+      }
+    ],
+    "motion": [
+      {
+        "name": "reveal",
+        "value": "opacity 0.3s ease, transform 0.3s ease",
+        "purpose": "Section entrance from 40% opacity and 12px."
+      },
+      {
+        "name": "press",
+        "value": "transform 0.16s ease-out",
+        "purpose": "Button press."
+      },
+      {
+        "name": "accordion",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Menu panels opening."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The main action on a page.",
+      "html": "<button class=\"ds-btn-primary\">Check my Google listing</button>",
+      "css": ".ds-btn-primary{font-family:'Inter Variable',Inter,system-ui,sans-serif;display:inline-flex;align-items:center;font-size:16px;font-weight:600;padding:12px 28px;border-radius:8px;cursor:pointer;transition:background .2s ease,color .2s ease,border-color .2s ease,transform .16s ease-out;background:#1d4ed8;color:#fff;border:0}.ds-btn-primary:hover{background:#1e3a8a;transform:scale(1.02);box-shadow:0 0 24px rgba(29,78,216,.35)}.ds-btn-primary:active{transform:scale(.97)}.ds-btn-primary:focus-visible{outline:3px solid #3b82f6;outline-offset:3px}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Second choice on light backgrounds.",
+      "html": "<button class=\"ds-btn-outline\">View local SEO</button>",
+      "css": ".ds-btn-outline{font-family:'Inter Variable',Inter,system-ui,sans-serif;display:inline-flex;align-items:center;font-size:16px;font-weight:600;padding:12px 28px;border-radius:8px;cursor:pointer;transition:background .2s ease,color .2s ease,border-color .2s ease,transform .16s ease-out;background:transparent;color:#1d4ed8;border:2px solid #1d4ed8}.ds-btn-outline:hover{background:#1d4ed8;color:#fff}.ds-btn-outline:active{transform:scale(.97)}.ds-btn-outline:focus-visible{outline:3px solid #3b82f6;outline-offset:3px}"
+    },
+    {
+      "name": "On Dark Button",
+      "kind": "button",
+      "refersTo": "button-on-dark",
+      "description": "Second choice on navy.",
+      "html": "<div class=\"ds-dark\"><button class=\"ds-btn-dark\">Call 956-391-5991</button></div>",
+      "css": ".ds-dark{background:#0f172a;padding:24px}.ds-btn-dark{font-family:'Inter Variable',Inter,system-ui,sans-serif;display:inline-flex;align-items:center;font-size:16px;font-weight:600;padding:12px 28px;border-radius:8px;cursor:pointer;transition:background .2s ease,color .2s ease,border-color .2s ease,transform .16s ease-out;background:transparent;color:#fff;border:2px solid rgba(255,255,255,.3)}.ds-btn-dark:hover{border-color:rgba(255,255,255,.7);background:rgba(255,255,255,.08)}.ds-btn-dark:active{transform:scale(.97)}.ds-btn-dark:focus-visible{outline:3px solid #3b82f6;outline-offset:3px}"
+    },
+    {
+      "name": "Listing Check Field",
+      "kind": "input",
+      "refersTo": "input-hero",
+      "description": "Business name field on the homepage.",
+      "html": "<input class=\"ds-input\" aria-label=\"Your business name\" placeholder=\"Your business name\">",
+      "css": ".ds-input{font-family:'Inter Variable',Inter,system-ui,sans-serif;box-sizing:border-box;width:100%;height:50px;padding:0 14px;border:1px solid #e2e8f0;border-radius:10px;background:#fff;font-size:16px;color:#0f172a}.ds-input:focus,.ds-input:focus-visible{outline:2px solid #1d4ed8;outline-offset:1px;border-color:transparent}"
+    },
+    {
+      "name": "City Chip",
+      "kind": "chip",
+      "refersTo": "chip-on-dark",
+      "description": "City links on navy.",
+      "html": "<div class=\"ds-chipbox\"><a class=\"ds-chip\" href=\"#\">McAllen</a></div>",
+      "css": ".ds-chipbox{background:#0b1224;padding:24px}.ds-chip{font-family:'Inter Variable',Inter,system-ui,sans-serif;display:inline-flex;align-items:center;height:32px;padding:0 12px;border:1px solid rgba(255,255,255,.2);border-radius:99px;background:rgba(255,255,255,.06);color:#fff;font-size:14px;font-weight:500;text-decoration:none;transition:border-color 150ms ease,color 150ms ease}.ds-chip:hover{border-color:#93c5fd;color:#93c5fd}.ds-chip:focus-visible{outline:3px solid #3b82f6;outline-offset:3px}"
+    },
+    {
+      "name": "Service Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Clickable card for a main service.",
+      "html": "<a class=\"ds-card\" href=\"#\"><strong>Get found on Google Maps in the RGV</strong><span>You get reports in plain English.</span></a>",
+      "css": ".ds-card{font-family:'Inter Variable',Inter,system-ui,sans-serif;display:block;background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:24px;color:#0f172a;text-decoration:none;transition:border-color .2s ease,box-shadow .2s ease}.ds-card strong{display:block;font-size:18px;font-weight:700}.ds-card span{display:block;margin-top:8px;font-size:16px;line-height:1.625;color:#64748b}.ds-card:hover{border-color:#1d4ed8;box-shadow:0 20px 40px -20px rgb(29 78 216 / .25)}.ds-card:focus-visible{outline:3px solid #3b82f6;outline-offset:3px}"
+    },
+    {
+      "name": "FAQ Row",
+      "kind": "custom",
+      "refersTo": "card",
+      "description": "Question that opens in place.",
+      "html": "<details class=\"ds-faq\"><summary>Do I need a long-term contract?<span aria-hidden=\"true\">+</span></summary><p>No. Local SEO is month-to-month.</p></details>",
+      "css": ".ds-faq{font-family:'Inter Variable',Inter,system-ui,sans-serif;background:#fbfcfe;border:1px solid #e2e8f0;border-radius:12px;color:#0f172a}.ds-faq summary{display:flex;justify-content:space-between;padding:20px 24px;font-weight:600;cursor:pointer;list-style:none}.ds-faq summary:hover{background:#f3f5fa}.ds-faq span{color:#1d4ed8;transition:transform .2s ease}.ds-faq[open] span{transform:rotate(45deg)}.ds-faq p{margin:0;padding:0 24px 20px;color:#64748b;line-height:1.625}.ds-faq summary:focus-visible{outline:3px solid #3b82f6;outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Open Book",
+    "overview": "RankRGV shows its prices, plan contents and real listing reports in plain view. The design works like an open ledger on a counter: clean ground, strong headings, facts lined up where an owner can check them. Nothing important hides behind a hover, a carousel or a call.\n\nThe look is calm and direct. Navy opens the page, cool off-white carries the facts, and one blue marks what to press. Real things do the persuading: a named client's report, a word for word review, Eddie's face and phone number.\n\nThe homepage is the reference page. Older pages still carry an earlier style, listed under Known Drift, and should move toward the homepage when they are next touched.",
+    "keyCharacteristics": [
+      "Blue and navy only, on cool off-white.",
+      "One typeface, with weight and size doing the work.",
+      "White cards with a thin border, mostly flat.",
+      "Real reports, reviews and people instead of stock art.",
+      "Short motion that never hides content."
+    ],
+    "rules": [
+      {
+        "name": "The One Blue Rule",
+        "body": "Blue means \"you can act on this\" or \"this is confirmed\". It is never decoration.",
+        "section": "colors"
+      },
+      {
+        "name": "The Stars Only Rule",
+        "body": "Gold belongs to review stars and nothing else. No gold headlines, stats, checkmarks or buttons.",
+        "section": "colors"
+      },
+      {
+        "name": "The Weight Before Color Rule",
+        "body": "Emphasis comes from size and weight. A headline is one color from start to finish.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Raised Thing Rule",
+        "body": "Each screen has at most one element with a large shadow, and it is the thing we want the visitor to use.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep every page to Rank Blue, the navies and the cool neutrals.",
+      "Do put the price, the tax note and the terms next to the button they belong to.",
+      "Do use Sky Link (#93c5fd) for links on navy.",
+      "Do label any mockup as an example.",
+      "Do show the tax note directly under each listed price.",
+      "Do check phone and desktop before calling a page finished."
+    ],
+    "donts": [
+      "Don't use gold for anything except review stars.",
+      "Don't color part of a headline to make it stand out.",
+      "Don't use purple, indigo (#312e81) or purple gradients.",
+      "Don't add small all-caps labels above headings.",
+      "Don't put an arrow on every button and link.",
+      "Don't show stats that aren't real measurements.",
+      "Don't use a fake browser window or fake search result as the main image."
+    ]
+  }
+}
