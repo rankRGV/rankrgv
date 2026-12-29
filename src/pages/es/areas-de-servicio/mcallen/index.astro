@@ -12,22 +12,22 @@ const faqs = [
   {
     question: '¿Cuánto tiempo tarda el SEO local en funcionar en McAllen?',
     answer:
-      'El SEO se construye con los meses. Qué tan rápido se mueven las posiciones depende de dónde empiezas, de tu servicio y de tu competencia. Medimos el avance y te explicamos qué cambió. No prometemos una posición específica en Google ni un número de llamadas.',
+      'El SEO se construye con los meses. Qué tan rápido se mueven las posiciones depende de dónde empieza, de su servicio y de su competencia. Medimos el avance y le explicamos qué cambió. No prometemos una posición específica en Google ni un número de llamadas.',
   },
   {
     question: '¿Por qué contratar una agencia de McAllen y no una nacional?',
     answer:
-      'Las agencias nacionales manejan cientos de clientes en todo el país. No saben cómo funciona el mercado bilingüe del Valle, ni qué palabras clave mueven negocios en McAllen vs. Edinburg. Nosotros trabajamos exclusivamente en el RGV: este es nuestro único mercado. Eso se traduce en estrategias más precisas y resultados más rápidos para tu negocio.',
+      'Las agencias nacionales manejan cientos de clientes en todo el país. No saben cómo funciona el mercado bilingüe del Valle, ni qué palabras clave mueven negocios en McAllen vs. Edinburg. Nosotros trabajamos exclusivamente en el RGV: este es nuestro único mercado. Usted habla directo con Eddie, en español o en inglés, y el plan se hace para su ciudad.',
   },
   {
     question: '¿Qué industrias de McAllen se benefician más del SEO local?',
     answer:
-      'Cualquier negocio donde el cliente busca antes de llamar: médicos, abogados, HVAC, plomería, techos, restaurantes, tiendas, y servicios profesionales. En McAllen específicamente, salud, legal y servicios para el hogar son las categorías con mayor volumen de búsqueda.',
+      'Cualquier negocio donde el cliente busca antes de llamar: médicos, abogados, HVAC, plomería, techos, restaurantes, tiendas, y servicios profesionales. En la auditoría gratis revisamos cuánta gente busca su servicio en McAllen, antes de que usted decida.',
   },
   {
     question: '¿Trabajan con negocios bilingües en McAllen?',
     answer:
-      'Sí. El Valle tiene una dinámica única: los clientes buscan en inglés y en español dependiendo del servicio. Tomamos eso en cuenta al hacer investigación de palabras clave y estrategia de contenido. Podemos ayudarte a capturar búsquedas en ambos idiomas.',
+      'Sí. El Valle tiene una dinámica única: los clientes buscan en inglés y en español dependiendo del servicio. Tomamos eso en cuenta al hacer investigación de palabras clave y estrategia de contenido. Podemos ayudarle a capturar búsquedas en ambos idiomas.',
   },
 ];
 
@@ -62,7 +62,7 @@ const schema = [
     <div class="absolute inset-0 bg-gradient-to-br from-brand-blue-dark/60 to-bg-dark"></div>
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl">
-        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-blue/10 border border-brand-blue/20 text-brand-blue text-sm font-semibold mb-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 border border-white/20 text-white/90 text-sm font-semibold mb-6">
           <span>Sirviendo McAllen, TX y el Condado de Hidalgo</span>
         </div>
         <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
@@ -73,7 +73,7 @@ const schema = [
         </p>
         <div class="flex flex-wrap gap-4">
           <a href={graderHref('mcallen-hero', 'es')} class="inline-flex items-center justify-center px-6 py-3 rounded-xl bg-brand-blue text-white font-semibold text-base shadow-lg hover:opacity-90 transition-opacity">
-            Califica tu negocio gratis
+            Revisar mi perfil de Google
           </a>
           <a href="tel:9563915991" class="inline-flex items-center justify-center px-6 py-3 rounded-xl bg-white/10 border border-white/20 text-white font-semibold text-base hover:bg-white/15 transition-colors">
             (956) 391-5991
@@ -89,7 +89,7 @@ const schema = [
       <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
         {[
           { value: 'McAllen', label: 'Mercado Principal' },
-          { value: '90 días', label: 'Primeros resultados promedio' },
+          { value: 'Español', label: 'Hable directo con Eddie' },
           { value: '#1', label: 'Meta en el Map Pack' },
           { value: 'RGV', label: 'Nuestro único mercado' },
         ].map(({ value, label }) => (
@@ -117,7 +117,7 @@ const schema = [
             Una agencia de fuera no entiende esa dinámica. Hacen páginas genéricas que mencionan McAllen pero no están optimizadas para cómo realmente busca la gente de aquí. Nosotros somos RGV-only: cada estrategia que construimos está diseñada para este mercado.
           </p>
           <p class="text-text-muted text-lg leading-relaxed">
-            El mercado digital de McAllen tiene menos competencia que otros metros de Texas. Los negocios que construyan una base sólida de SEO local ahora van a dominar estos resultados por años.
+            Qué tan difícil es aparecer depende de su servicio. En la medición de DataForSEO del 22 de octubre de 2026, “ac repair” salió con dificultad 0 de 100 en McAllen y 31 en Austin. “Personal injury attorney” salió con 36 en McAllen y 19 en Austin. Por eso revisamos su caso antes de recomendarle algo.
           </p>
         </div>
         <div class="reveal reveal-delay-1 space-y-4">
@@ -133,9 +133,9 @@ const schema = [
           <div class="grid grid-cols-2 gap-3">
             {[
               { value: '145K+', label: 'Población de McAllen' },
-              { value: '#1', label: 'Ciudad de mayor crecimiento en el RGV' },
-              { value: 'Baja', label: 'Competencia SEO vs. otros metros de Texas' },
-              { value: '90 días', label: 'Tiempo promedio a primeros rankings' },
+              { value: 'Hidalgo', label: 'Condado' },
+              { value: 'Desde $600', label: 'SEO local al mes, más impuesto' },
+              { value: 'Cada mes', label: 'Reporte claro de su avance' },
             ].map(({ value, label }) => (
               <div class="bg-bg-surface rounded-xl p-4 border border-border text-center">
                 <div class="text-xl font-extrabold gradient-text mb-0.5">{value}</div>
@@ -156,7 +156,7 @@ const schema = [
           Servicios de marketing digital para negocios en McAllen
         </h2>
         <p class="text-text-muted text-lg reveal reveal-delay-1">
-          Tres servicios enfocados. Un solo objetivo: más clientes de McAllen encontrando tu negocio en Google.
+          Tres servicios enfocados. Un solo objetivo: más clientes de McAllen encontrando su negocio en Google.
         </p>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -164,7 +164,7 @@ const schema = [
           {
             icon: '📍',
             name: 'SEO Local',
-            desc: 'Aparece en el Google Map Pack cuando alguien en McAllen busca lo que tú ofreces. Optimización de GBP, citas locales y contenido para el Valle.',
+            desc: 'Aparezca en el Google Map Pack cuando alguien en McAllen busque lo que usted ofrece. Optimización de GBP, citas locales y contenido para el Valle.',
             href: '/es/seo-local/',
           },
           {
@@ -176,7 +176,7 @@ const schema = [
           {
             icon: '⚙️',
             name: 'Automatización',
-            desc: 'Respuestas automáticas a leads, seguimiento de clientes y flujos de trabajo que ahorran tiempo, para que te enfoques en hacer crecer tu negocio.',
+            desc: 'Respuestas automáticas a leads, seguimiento de clientes y flujos de trabajo que ahorran tiempo, para que usted se enfoque en hacer crecer su negocio.',
             href: '/business-automation/',
           },
         ].map(({ icon, name, desc, href }) => (
@@ -195,7 +195,7 @@ const schema = [
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
       <h2 class="text-2xl font-bold text-text mb-4 reveal">Servimos todo McAllen</h2>
       <p class="text-text-muted mb-8 reveal reveal-delay-1">
-        Desde el norte de McAllen hasta Sharyland, Downtown hasta La Paloma: si tus clientes están en el área de McAllen, te ayudamos a que te encuentren.
+        Desde el norte de McAllen hasta Sharyland, Downtown hasta La Paloma: si sus clientes están en el área de McAllen, le ayudamos a que lo encuentren.
       </p>
       <div class="flex flex-wrap gap-3 justify-center reveal reveal-delay-2">
         {['North McAllen', 'South McAllen', 'Downtown McAllen', 'La Paloma', 'Sharyland', 'y más...'].map((n) => (
@@ -230,14 +230,14 @@ const schema = [
     <div class="absolute inset-0 opacity-[0.07]" style="background-image: radial-gradient(circle at 1px 1px, white 1px, transparent 0); background-size: 24px 24px;"></div>
     <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
       <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4 reveal">
-        ¿Listo para dominar las búsquedas en McAllen?
+        ¿Quiere saber cómo aparece hoy en McAllen?
       </h2>
       <p class="text-white/70 text-lg mb-8 reveal reveal-delay-1">
-        Llámanos y hablamos de tu negocio en 15 minutos, o pide una auditoría escrita gratis.
+        Llámenos y hablamos de su negocio en 15 minutos, o pida una auditoría escrita gratis.
       </p>
       <div class="flex flex-wrap gap-4 justify-center reveal reveal-delay-2">
         <a href={graderHref('mcallen-final', 'es')} class="inline-flex items-center justify-center px-8 py-4 rounded-xl bg-brand-blue text-white font-semibold text-lg shadow-lg hover:opacity-90 transition-opacity">
-          Califica tu negocio gratis
+          Revisar mi perfil de Google
         </a>
         <a href="tel:9563915991" class="inline-flex items-center justify-center px-8 py-4 rounded-xl bg-white/10 border border-white/20 text-white font-semibold text-lg hover:bg-white/15 transition-colors">
           (956) 391-5991
