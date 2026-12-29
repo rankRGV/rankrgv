@@ -1,0 +1,51 @@
+---
+// Thank you page for the /get-more-calls/ ad form. The script below is the same lead count as /thank-you/.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { Image } from 'astro:assets';
+import { site } from '@/config/site';
+import eddiePhoto from '@/assets/eddie-urbano.png';
+
+const next = [
+  { title: 'Eddie contacts you', text: "You'll get a call or text the same business day." },
+  { title: 'You talk for 15 minutes', text: 'You look at your Google listing together and see if the plan fits.' },
+  { title: 'You decide', text: 'If you want to start, Eddie tells you which photos and info to send.' },
+];
+---
+
+<BaseLayout title="Eddie got your message | RankRGV" description="Your request was sent. Eddie will call or text you the same business day." noindex={true} bare={true}>
+  <section class="min-h-screen bg-bg py-14 lg:py-24">
+    <div class="max-w-2xl mx-auto px-4 sm:px-6">
+      <Image src={eddiePhoto} alt="Eddie Urbano" width={192} loading="eager" class="w-24 h-24 rounded-full object-cover object-top mb-6" />
+      <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-text mb-4">Eddie got your message</h1>
+      <p class="text-lg text-[#475569] leading-relaxed mb-10">Want to talk sooner? Call or text <a href={site.phoneHref} class="text-brand-blue font-semibold underline whitespace-nowrap">{site.phone}</a>.</p>
+      <h2 class="text-2xl font-extrabold tracking-tight text-text mb-5">What happens next</h2>
+      <ol class="space-y-5">
+        {next.map((s, i) => (
+          <li><h3 class="font-bold text-xl text-text mb-1">{i + 1}. {s.title}</h3><p class="text-lg text-[#475569] leading-relaxed">{s.text}</p></li>
+        ))}
+      </ol>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  // Count the lead here: Formspark only redirects to this page after it
+  // accepts the submission. The contact form leaves a note in sessionStorage
+  // on submit; no note (direct visit) or a stale note means no lead. The note
+  // is cleared after one use so a reload doesn't count twice.
+  (() => {
+    let pending: { label?: string; path?: string; t?: number } | null = null;
+    try {
+      pending = JSON.parse(sessionStorage.getItem('rankrgv_pending_lead') || 'null');
+      sessionStorage.removeItem('rankrgv_pending_lead');
+    } catch { return; }
+    if (!pending || !pending.t || Date.now() - pending.t > 30 * 60 * 1000) return;
+    if (typeof (window as any).fbq === 'function') (window as any).fbq('track', 'Lead', { content_name: pending.label || 'contact_form' });
+    if (typeof (window as any).gtag !== 'function') return;
+    (window as any).gtag('event', 'generate_lead', {
+      event_category: 'engagement',
+      event_label: pending.label || 'contact_form',
+      page_path: pending.path || '/contact/',
+    });
+  })();
+</script>

@@ -14,6 +14,8 @@ export default defineConfig({
           'https://rankrgv.com/privacy-policy/',
           'https://rankrgv.com/terms/',
           'https://rankrgv.com/google-ads-tool/',
+          'https://rankrgv.com/get-more-calls/',
+          'https://rankrgv.com/thank-you/get-more-calls/',
         ].includes(page) &&
         !page.startsWith('https://rankrgv.com/start/') &&
         !page.startsWith('https://rankrgv.com/welcome/') &&

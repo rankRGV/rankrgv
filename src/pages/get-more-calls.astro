@@ -1,0 +1,368 @@
+---
+// Paid ad landing page for the $397 plan with a website included (Eddie, 2026-12-29).
+// Ads only: noindex and out of the sitemap, so it doesn't compete with /increase-call-plan/.
+// Website terms: vault "Business Grader" Decisions, 2026-12-03. Guarantee terms: /increase-call-plan/#guarantee.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { Image } from 'astro:assets';
+import { site } from '@/config/site';
+import eddiePhoto from '@/assets/eddie-urbano.png';
+import logo from '@/assets/RankRGV_compact_logo.png';
+
+const title = 'Your Website and Google Listing, Done for You | RankRGV';
+const description =
+  'A simple website and a cared for Google Business Profile for Rio Grande Valley businesses. $397 a month plus sales tax. No setup fee.';
+
+const steps = [
+  { title: 'Send the short form', text: 'Eddie contacts you the same business day.' },
+  { title: 'Talk for 15 minutes', text: "We look at your Google listing together. If this plan isn't right for you, Eddie will say so." },
+  { title: 'Send your photos and info', text: 'Your website can be up within a week of getting them. We start on your Google listing too.' },
+];
+
+const work = [
+  { when: 'In month one', items: [
+    ['Your listing, filled out right', 'We fix your categories, services, hours and photos.'],
+    ['About 35 directory listings', 'Your name, address and phone match everywhere.'],
+  ] },
+  { when: 'Every month', items: [
+    ['4 posts and up to 8 of your photos', 'Show people your latest work.'],
+    ['A reply to every review', 'Within 1 business day. You also get a QR code and link to ask for more.'],
+    ['A one page report', 'It shows how many calls came from Google.'],
+  ] },
+];
+
+const faqs = [
+  { q: 'What kind of website is it?', a: 'A small information site with one page or a few pages and a contact form. If you need online booking or a store, ask us for a custom quote.' },
+  { q: 'I already have a website. Can I still sign up?', a: "Yes. If you like your site, keep it and we'll work on your Google listing. If it needs replacing, we'll build you a new one." },
+  { q: 'Do I own the website?', a: 'You register and own your domain from day one. After 90 days on the plan, the website code is yours too.' },
+  { q: 'What happens if I cancel?', a: "The plan is month to month. Your site stays up to the end of the month you paid for. If you only want us to keep hosting it, that's $37 a month." },
+  { q: 'Will I be number one on Google?', a: "We don't promise rankings. This plan is built around getting you more calls from your Google listing." },
+  { q: 'Can you do it in Spanish?', a: 'Yes. Your posts and review replies can be in English, Spanish or both.' },
+];
+
+const field = 'w-full h-[50px] rounded-[10px] border border-[#7c8aa0] bg-white px-3.5 aria-[invalid=true]:border-red-600 scroll-mt-10 text-text ';
+const label = 'block text-sm font-semibold text-text mb-1.5';
+const error = 'text-red-700 text-sm font-semibold mt-1.5';
+---
+
+<BaseLayout title={title} description={description} noindex={true} bare={true}>
+  <div class="hero-bg">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 min-h-16 py-2 flex flex-wrap items-center justify-between gap-x-4">
+      <Image src={logo} alt="RankRGV" width={336} loading="eager" class="h-7 w-auto" style="filter:brightness(0) invert(1)" />
+      <a href={site.phoneHref} class="inline-flex items-center min-h-11 text-white font-semibold text-sm sm:text-base no-underline hover:underline">Call {site.phone}</a>
+    </div>
+  </div>
+
+  <!-- Hero and form -->
+  <section class="hero-bg pt-6 pb-14 lg:pt-14 lg:pb-24" aria-label="The plan">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-[1.15fr_1fr] gap-10 lg:gap-16 items-start">
+      <div class="lg:pt-6 min-w-0 [overflow-wrap:anywhere]">
+        <h1 class="text-white font-extrabold tracking-tight leading-[1.06] text-[2.2rem] sm:text-5xl lg:text-[3.25rem] mb-4 lg:mb-5" style="text-wrap:balance">
+          Your website and Google listing, done for you
+        </h1>
+        <p class="text-white/85 text-lg leading-relaxed mb-5 max-w-xl">
+          When people in the Valley look you up, they should find your work and a number to call. We build your website, fix your Google listing, and keep both up to date.
+        </p>
+        <p class="text-white mb-5"><span class="block text-3xl font-extrabold tracking-tight">$397 a month</span><span class="block text-white/80 mt-1">Plus sales tax. No setup fee. Month to month.</span></p>
+        <div class="lg:hidden"><a href="#fit" class="btn-primary w-full justify-center text-base" style="min-height:52px">Ask Eddie about my business</a></div>
+        <p class="text-white/90 mt-5 max-w-xl leading-relaxed"><a href="#guarantee" class="text-white font-semibold underline underline-offset-4">30% more Google calls in 90 days, or we work the next 90 days free.</a> For Google listings open a year or more.</p>
+        <figure class="mt-7 lg:mt-10 max-w-xl">
+          <div class="text-[#fbbf24] text-lg leading-none mb-2" role="img" aria-label="5 stars">★★★★★</div>
+          <blockquote class="text-white text-base sm:text-lg leading-relaxed">"He has taken the time to correct main issues and has increased calls going to my phone."</blockquote>
+          <figcaption class="text-white/70 text-sm mt-2">Cool Aid AC, Edinburg. Google review from a Local SEO client.</figcaption>
+        </figure>
+      </div>
+
+      <div id="fit" class="bg-white rounded-2xl p-5 sm:p-8 scroll-mt-4">
+        <div class="flex items-center gap-3 mb-4">
+          <Image src={eddiePhoto} alt="" width={112} loading="eager" class="w-14 h-14 rounded-full object-cover object-top" />
+          <p class="text-text leading-snug"><strong class="block">Eddie Urbano</strong><span class="text-[#475569] text-sm">Founder of RankRGV, McAllen</span></p>
+        </div>
+        <h2 class="text-2xl font-extrabold tracking-tight text-text mb-1 text-balance">Ask Eddie if the plan fits your business</h2>
+        <p class="text-[#475569] mb-5">Four quick questions. You won't be charged today.</p>
+        <form action={`https://submit-form.com/${site.formsparkId}`} method="POST" id="fit-form" class="space-y-4">
+          <input type="checkbox" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off" />
+          <input type="hidden" name="_redirect" value={`${site.url}/thank-you/get-more-calls/`} />
+          <input type="hidden" name="plan_interest" value="Get More Calls ad page: $397 plan with website" />
+          <input type="hidden" name="ad_source" id="ad_source" value="" />
+          <div>
+            <label for="name" class={label}>Your name</label>
+            <input type="text" id="name" name="name" required autocomplete="name" aria-describedby="name-error" class={field} />
+            <p id="name-error" class={error} hidden>Please add your name.</p>
+          </div>
+          <div>
+            <label for="business" class={label}>Business name</label>
+            <input type="text" id="business" name="business" required autocomplete="organization" aria-describedby="business-error" class={field} />
+            <p id="business-error" class={error} hidden>Please add your business name.</p>
+          </div>
+          <div>
+            <label for="phone" class={label}>Best phone number</label>
+            <input type="tel" id="phone" name="phone" required autocomplete="tel" inputmode="tel" aria-describedby="phone-error" class={field} />
+            <p id="phone-error" class={error} hidden>Please check the number. It needs 10 digits.</p>
+          </div>
+          <fieldset>
+            <legend class={label}>Do you have a website now?</legend>
+            <div class="grid grid-cols-[repeat(auto-fit,minmax(min(5.5rem,100%),1fr))] gap-2">
+              {['No', 'Yes', 'It needs work'].map((v) => (
+                <label class="flex items-center justify-center text-center min-h-[50px] rounded-[10px] border border-[#7c8aa0] px-1.5 text-sm leading-tight font-semibold text-text cursor-pointer has-[:checked]:border-brand-blue has-[:checked]:bg-brand-blue has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand-blue-light has-[:focus-visible]:ring-offset-2">
+                  <input type="radio" name="has_website" value={v} required class="sr-only" />{v}
+                </label>
+              ))}
+            </div>
+            <p id="has_website-error" class={error} hidden>Please pick one.</p>
+          </fieldset>
+          <div class="cf-turnstile min-h-[65px]" data-sitekey="0x4AAAAAAE4-5t1BJvBEpWkt" data-size="flexible"></div>
+          <p id="form-error" class="text-red-700 font-semibold leading-relaxed" role="alert" hidden></p>
+          <button type="submit" class="btn-primary w-full justify-center text-base disabled:opacity-70 disabled:cursor-wait" style="min-height:52px">Ask Eddie to contact me</button>
+          <p class="text-sm text-[#475569] leading-relaxed">
+            Eddie will call or text you about this request the same business day. Message and data rates may apply. Reply STOP to opt out. <a href="/privacy-policy/" target="_blank" rel="noopener" class="inline-block py-2 -my-2 text-brand-blue underline">Privacy</a> and <a href="/terms/" target="_blank" rel="noopener" class="inline-block py-2 -my-2 text-brand-blue underline">terms</a>.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- The website: a real one we built -->
+  <section class="pt-14 lg:pt-20 bg-bg" aria-labelledby="site">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-[1fr_1.15fr] gap-4 lg:gap-16 items-end mb-8 lg:mb-10">
+        <h2 id="site" class="text-3xl sm:text-4xl font-extrabold tracking-tight text-text" style="text-wrap:balance">Your website shows what you do and how to reach you</h2>
+        <p class="text-lg text-[#475569] leading-relaxed">We build it, host it and set it up so Google can read it. Send us up to 4 text or photo changes a month and we'll make them.</p>
+      </div>
+      <figure>
+        <picture>
+          <source media="(max-width: 639px)" srcset="/images/get-more-calls/cool-aid-site-phone.webp" width="780" height="1070" />
+          <img src="/images/get-more-calls/cool-aid-site.webp" width="1600" height="930" loading="lazy" alt="Cool Aid Air Conditioning's homepage, with the crew standing in front of their red van and a button to call" class="w-full h-auto rounded-2xl border border-border" />
+        </picture>
+        <figcaption class="text-[#475569] mt-3">A real website we built for Cool Aid AC in Edinburg. They're on a bigger plan with more pages. Yours starts with one page or a few.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- The Google listing -->
+  <section class="py-16 lg:py-24 bg-bg" aria-labelledby="listing">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-[minmax(0,25rem)_1fr] gap-10 lg:gap-20 items-center">
+      <!-- Sample only: every label says what goes there, so nothing reads as a real business or review. -->
+      <figure class="order-2 lg:order-1 w-full max-w-[25rem] mx-auto lg:mx-0">
+        <div class="rounded-2xl border border-border bg-white overflow-hidden" aria-hidden="true">
+          <svg viewBox="0 0 400 150" class="block w-full h-auto" preserveAspectRatio="xMidYMid slice">
+            <rect width="400" height="150" fill="#dbe6fd" />
+            <path d="M0 0h96v46H0zM232 92h84v58h-84zM340 0h60v38h-60z" fill="#c7d7fb" />
+            <path d="M-10 62 410 20M-10 128 410 86M70-10 118 160M205-10 253 160M318-10 366 160" stroke="#fff" stroke-width="9" fill="none" />
+            <path d="M-10 160C90 120 130 70 230 60S360 40 410-10" stroke="#fff" stroke-width="15" fill="none" />
+            <ellipse cx="200" cy="105" rx="13" ry="4" fill="#1e3a8a" opacity=".25" />
+            <path d="M200 104c-4-13-23-23-23-43a23 23 0 1 1 46 0c0 20-19 30-23 43z" fill="#1d4ed8" />
+            <circle cx="200" cy="61" r="8.5" fill="#fff" />
+          </svg>
+          <div class="p-5">
+            <p class="text-xl font-extrabold tracking-tight text-text">Your Business Name</p>
+            <p class="text-[#475569] mt-0.5">What you do, in your city</p>
+            <p class="text-[#475569]">Your hours, kept right</p>
+            <div class="grid grid-cols-3 gap-2 mt-4 text-sm font-semibold text-center">
+              <span class="rounded-full bg-brand-blue text-white py-2">Call</span>
+              <span class="rounded-full border border-border text-brand-blue py-2">Directions</span>
+              <span class="rounded-full border border-border text-brand-blue py-2">Website</span>
+            </div>
+            <div class="mt-5 pt-4 border-t border-border">
+              <p class="font-bold text-text">New post</p>
+              <p class="text-[#475569]">A job you finished this week</p>
+            </div>
+            <div class="mt-4 pt-4 border-t border-border">
+              <p class="font-bold text-text">Customer review</p>
+              <p class="mt-2 rounded-xl bg-bg-surface px-4 py-3 text-text"><strong>Your reply:</strong> within 1 business day</p>
+            </div>
+          </div>
+        </div>
+        <figcaption class="text-sm text-[#475569] mt-3">Sample listing. Yours has your own name, photos and reviews.</figcaption>
+      </figure>
+
+      <div class="order-1 lg:order-2">
+        <h2 id="listing" class="text-3xl sm:text-4xl font-extrabold tracking-tight text-text mb-8 text-balance">We fix your Google listing, then look after it</h2>
+        <div class="space-y-8">
+          {work.map((w) => (
+            <div>
+              <h3 class="font-extrabold text-xl text-text mb-1">{w.when}</h3>
+              <ul class="divide-y divide-border">
+                {w.items.map(([what, more]) => (
+                  <li class="py-3"><strong class="text-lg text-text">{what}</strong><span class="block text-[#475569] leading-relaxed">{more}</span></li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guarantee -->
+  <section class="py-16 lg:py-24 bg-brand-blue-dark text-white" aria-labelledby="guarantee">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-[1.2fr_1fr] gap-10 lg:gap-20 items-center">
+      <div>
+        <h2 id="guarantee" class="text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold tracking-tight leading-[1.06] text-balance scroll-mt-8">30% more Google calls in 90 days, or we work the next 90 days free</h2>
+        <!-- Shows how the count works. The lengths are the rule (100 and 130), not a client's result. -->
+        <div class="mt-9 lg:mt-11 max-w-xl space-y-5">
+          <div>
+            <p class="font-semibold mb-2">Your calls, same 90 days last year</p>
+            <div class="h-9 rounded-lg bg-white/25" style="width:76.9%"></div>
+          </div>
+          <div>
+            <p class="font-semibold mb-2">Our goal for your first 90 days</p>
+            <div class="h-9 flex rounded-lg overflow-hidden text-brand-blue-dark">
+              <div class="bg-white" style="width:76.9%"></div>
+              <div class="flex-1 bg-[#93c5fd] flex items-center justify-center font-extrabold">+30%</div>
+            </div>
+          </div>
+        </div>
+        <p class="mt-7 text-lg leading-relaxed text-white/90 max-w-xl text-pretty">We use the call count Google shows you, so you can check it yourself. Your listing needs to be open a year or more.</p>
+      </div>
+
+      <div class="bg-white text-text rounded-2xl p-6 sm:p-8">
+        <h3 class="text-2xl font-extrabold tracking-tight mb-5">Your part is three things</h3>
+        <ul class="space-y-4 text-lg font-semibold">
+          {['Answer or return your calls', 'Share your review link with customers', 'Stay the full 90 days'].map((r) => (
+            <li class="flex gap-3.5 items-center">
+              <span class="flex-shrink-0 w-9 h-9 rounded-full bg-brand-blue/10 text-brand-blue flex items-center justify-center"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg></span>
+              <span>{r}</span>
+            </li>
+          ))}
+        </ul>
+        <a href="#fit" class="btn-primary w-full justify-center text-base mt-7" style="min-height:52px">Ask Eddie about my business</a>
+        <p class="mt-5 text-[#475569] leading-relaxed text-pretty">Some changes, like a new phone number we don't know about, can cancel the guarantee. <a href="/increase-call-plan/#guarantee" target="_blank" rel="noopener" class="text-brand-blue font-semibold underline">Read the full terms</a>.</p>
+        <p class="mt-3 text-[#475569] leading-relaxed text-pretty"><strong class="text-text">Listing under a year old?</strong> We promise 4 posts a month and a reply to every review within 1 business day, or that month is free.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Eddie and the steps -->
+  <section class="py-14 lg:py-20 bg-bg" aria-labelledby="how">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-[280px_1fr] lg:grid-cols-[360px_1fr] gap-10 lg:gap-20 items-start">
+      <figure>
+        <Image src={eddiePhoto} alt="Eddie Urbano" width={720} loading="lazy" class="w-full max-w-[220px] md:max-w-[360px] aspect-[4/5] rounded-2xl object-cover object-top" />
+        <figcaption class="mt-3 text-[#475569]"><strong class="block text-text text-lg">Eddie Urbano</strong>Founder of RankRGV in McAllen. You work with Eddie directly.</figcaption>
+      </figure>
+      <div>
+        <h2 id="how" class="text-3xl sm:text-4xl font-extrabold tracking-tight text-text mb-7">You'll talk to Eddie first</h2>
+        <ol class="space-y-6 max-w-2xl">
+          {steps.map((s, i) => (
+            <li><h3 class="font-bold text-xl text-text mb-1">{i + 1}. {s.title}</h3><p class="text-[#475569] text-lg leading-relaxed text-pretty">{s.text}</p></li>
+          ))}
+        </ol>
+        <figure class="mt-10 max-w-2xl">
+          <div class="text-[#fbbf24] text-lg leading-none mb-2" role="img" aria-label="5 stars">★★★★★</div>
+          <blockquote class="text-text text-xl font-semibold leading-relaxed text-pretty">"The attention to detail, response time and customer service was amazing!"</blockquote>
+          <figcaption class="text-[#475569] mt-2">Samantha Reynoso, Luxoria Realty, McAllen. Google review from a website client.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-14 lg:py-20 bg-bg-surface" aria-labelledby="faq">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 id="faq" class="text-3xl sm:text-4xl font-extrabold tracking-tight text-text mb-8">Questions owners ask</h2>
+      <div class="space-y-3">
+        {faqs.map((f) => (
+          <details class="bg-white border border-border rounded-xl">
+            <summary class="flex items-center justify-between gap-4 px-5 min-h-14 py-3 font-bold text-text">{f.q}<span class="faq-icon text-brand-blue text-2xl leading-none font-normal" aria-hidden="true">+</span></summary>
+            <p class="px-5 pb-5 text-[#475569] leading-relaxed">{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="hero-bg py-14 lg:py-20 text-center" aria-label="Next step">
+    <div class="max-w-2xl mx-auto px-4 sm:px-6">
+      <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white mb-4" style="text-wrap:balance">Tell Eddie about your business</h2>
+      <p class="text-white/80 text-lg mb-7 text-balance">$397 a month plus sales tax. No setup fee.</p>
+      <a href="#fit" class="btn-primary text-base justify-center w-full sm:w-auto" style="min-height:52px">Ask Eddie about my business</a>
+      <p class="mt-5"><a href={site.phoneHref} class="inline-flex items-center min-h-11 text-white font-semibold underline">Or call {site.phone}</a></p>
+    </div>
+  </section>
+</BaseLayout>
+
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer is:inline></script>
+<script>
+  // Which ad brought them, kept with the lead email.
+  const p = new URLSearchParams(window.location.search);
+  const source = document.getElementById('ad_source') as HTMLInputElement | null;
+  if (source) source.value = ['utm_source', 'utm_campaign', 'utm_content'].map((k) => p.get(k)).filter(Boolean).join(' / ').slice(0, 300);
+
+  const form = document.getElementById('fit-form') as HTMLFormElement;
+  const button = form.querySelector<HTMLButtonElement>('button[type=submit]')!;
+  const formError = document.getElementById('form-error')!;
+  const buttonText = button.textContent;
+  const STORE = 'rankrgv_fit_form';
+  const FIELDS = ['name', 'business', 'phone', 'has_website'];
+  const value = (n: string) => String(new FormData(form).get(n) ?? '').trim();
+  const phoneOk = (v: string) => /^1?\d{10}$/.test(v.replace(/\D/g, ''));
+
+  // Keep what they typed if the Facebook browser reloads the page.
+  try {
+    const saved = JSON.parse(sessionStorage.getItem(STORE) || '{}');
+    for (const n of FIELDS) {
+      const el = form.elements.namedItem(n) as HTMLInputElement | RadioNodeList | null;
+      if (el && saved[n] && !el.value) el.value = saved[n];
+    }
+  } catch { /* storage blocked */ }
+
+  const check = (n: string) => {
+    const ok = n === 'phone' ? phoneOk(value(n)) : value(n) !== '';
+    document.getElementById(`${n}-error`)!.hidden = ok;
+    form.querySelectorAll(`[name="${n}"]`).forEach((el) => el.setAttribute('aria-invalid', String(!ok)));
+    return ok;
+  };
+  form.addEventListener('input', (e) => {
+    const n = (e.target as HTMLInputElement).name;
+    if (!FIELDS.includes(n)) return;
+    if (!document.getElementById(`${n}-error`)!.hidden) check(n);
+    try { sessionStorage.setItem(STORE, JSON.stringify(Object.fromEntries(FIELDS.map((f) => [f, value(f)])))); } catch { /* storage blocked */ }
+  });
+
+  const fail = (text: string) => {
+    formError.textContent = text;
+    formError.hidden = false;
+    button.disabled = false;
+    button.textContent = buttonText;
+  };
+  const reach = 'call or text Eddie at 956-391-5991.';
+
+  // Without scripts the form still posts normally. With scripts, errors stay on this page.
+  form.noValidate = true;
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (button.disabled) return;
+    formError.hidden = true;
+    const bad = FIELDS.filter((n) => !check(n));
+    if (bad.length) { form.querySelector<HTMLElement>(`[name="${bad[0]}"]`)!.focus(); return; }
+
+    const turnstile = (window as any).turnstile;
+    // Formspark rejects submissions without a token. If Cloudflare never loaded, still try: a rejection shows the phone number.
+    if (turnstile && !value('cf-turnstile-response')) {
+      fail("The robot check above isn't finished. Give it a second or tick the box, then try again.");
+      return;
+    }
+    button.disabled = true;
+    button.textContent = 'Sending...';
+    const { _redirect, ...payload } = Object.fromEntries(new FormData(form)) as Record<string, string>;
+    try {
+      const res = await fetch(form.action, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      if (!res.ok) throw new Error(String(res.status));
+    } catch {
+      turnstile?.reset(); // tokens are single use
+      fail(`That didn't send. Try again, or ${reach}`);
+      return;
+    }
+    // The thank you page reads this note and counts the lead (Meta Lead + GA4).
+    try {
+      sessionStorage.removeItem(STORE);
+      sessionStorage.setItem('rankrgv_pending_lead', JSON.stringify({ label: 'get_more_calls', path: window.location.pathname, t: Date.now() }));
+    } catch { /* storage blocked: the lead still arrives by email */ }
+    window.location.assign('/thank-you/get-more-calls/');
+  });
+  // Coming back with the back button: the button must work again.
+  window.addEventListener('pageshow', () => { button.disabled = false; button.textContent = buttonText; });
+</script>

@@ -14,6 +14,8 @@
   ],
   "utility_pages": [
     "/thank-you/",
+    "/thank-you/get-more-calls/",
+    "/get-more-calls/",
     "/welcome/",
     "/welcome/increase-call-plan/",
     "/es/bienvenida/plan-mas-llamadas/",
@@ -30,6 +32,8 @@
   "not_in_sitemap": [
     "/og-preview",
     "/thank-you/",
+    "/thank-you/get-more-calls/",
+    "/get-more-calls/",
     "/welcome/",
     "/welcome/increase-call-plan/",
     "/es/bienvenida/plan-mas-llamadas/",
@@ -85,6 +89,24 @@
         "city": "",
         "website": "https://example.com",
         "message": "Automated check"
+      }
+    },
+    {
+      "page": "/get-more-calls/",
+      "id": "fit-form",
+      "endpoint": "https://submit-form.com/CTzJGJckq",
+      "redirect": "/thank-you/get-more-calls/",
+      "lead_event": "generate_lead",
+      "error_text": "That didn't send",
+      "keeps": "phone",
+      "fill": {
+        "name": "Verify Test",
+        "business": "Verify Test Co",
+        "phone": "9565550100",
+        "has_website": "It needs work"
+      },
+      "also_sends": {
+        "plan_interest": "Get More Calls ad page"
       }
     },
     {
