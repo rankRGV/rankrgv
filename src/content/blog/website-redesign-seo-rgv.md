@@ -99,7 +99,7 @@ Watch your GBP click-through rate. If the website link on your GBP is returning 
 
 The best redesign outcome for local SEO is one where all your existing rankings are preserved and the new site is faster, cleaner, and more mobile-friendly, which then improves click-through rates and time on site, which are secondary ranking signals.
 
-The additions that tend to move the needle most, beyond fixing the basics: adding a genuine review section to the homepage (not just a widget, but a section with real quotes), adding city-specific service pages if the old site didn't have them, and adding a blog or news section that can be updated regularly. Google reads site activity as a freshness signal.
+The additions that tend to move the needle most, beyond fixing the basics: adding a genuine review section to the homepage (real quotes on the page, instead of a widget), adding city-specific service pages if the old site didn't have them, and adding a blog or news section that can be updated regularly. Google reads site activity as a freshness signal.
 
 A redesign is not a reset. The ranking signals you've built up over months or years are real assets. Treat them like assets going into the new site, and you'll come out of the redesign stronger than you went in.
 

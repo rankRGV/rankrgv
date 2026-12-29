@@ -162,6 +162,8 @@ const clients = [
   .spec-h1 { font-size: clamp(2.35rem, 5.6vw, 4.1rem); line-height: 1.04; letter-spacing: -0.035em; }
   @media (min-width: 1024px) { .spec-line { white-space: nowrap; } .spec-h1 { font-size: clamp(2.35rem, calc((100vw - 500px) / 12.5), 4.1rem); } }
   .spec-line { display: block; }
+  /* Phones: size the headline so its longest line stays on one line in each language. */
+  @media (max-width: 639px) { .spec-h1:not(.spec-h1--es) { font-size: min(2.35rem, calc((100vw - 36px) / 10)); } .spec-h1.spec-h1--es { font-size: min(1.95rem, calc((100vw - 36px) / 11)); } }
   /* Spanish lines run a little longer; scale down slightly so each still fits on one line. */
   .spec-h1--es { font-size: clamp(1.95rem, 5.2vw, 3.8rem); }
   @media (min-width: 1024px) { .spec-h1--es { font-size: clamp(1.95rem, calc((100vw - 500px) / 13.5), 3.8rem); } }

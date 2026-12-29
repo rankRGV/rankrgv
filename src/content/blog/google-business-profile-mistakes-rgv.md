@@ -43,7 +43,7 @@ Here are the seven we see most often, and what to do about each one.
 
 This is the single most impactful mistake on this list, and it's also the most common.
 
-Your primary category is a big part of what Google calls [relevance](https://support.google.com/business/answer/7091): how well your profile matches what someone is searching for. Not just where you rank, but whether you show up at all. Get it wrong and you're invisible to the exact people looking for your services, no matter how good everything else looks.
+Your primary category is a big part of what Google calls [relevance](https://support.google.com/business/answer/7091): how well your profile matches what someone is searching for. It can decide if you show up at all. Get it wrong and you're invisible to the exact people looking for your services, no matter how good everything else looks.
 
 We audited a Mission law firm that had set their primary category to "Law Firm." Reasonable choice, right? Except their main revenue came from personal injury cases, and they weren't showing up for "personal injury attorney Mission TX" or "car accident lawyer McAllen," the searches that actually bring in clients. Switching the primary category to "Personal Injury Attorney" and keeping "Law Firm" as a secondary took three weeks to show meaningful movement. The searches they'd been invisible for started showing the profile.
 

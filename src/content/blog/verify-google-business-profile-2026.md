@@ -40,7 +40,7 @@ For most small businesses in the Rio Grande Valley, verification takes anywhere 
 
 ## Why does Google Business Profile verification matter for local rankings?
 
-An unverified Google Business Profile is completely invisible. You can fill out every field, add photos, list all your services, and none of it will appear in local search results until verification is complete. Verification also unlocks your ability to respond to reviews, post updates, access performance insights, and appear in Google Maps.
+An unverified Google Business Profile is completely invisible. You can fill out every field, add photos, list all your services, and none of it will appear in local search results until verification is complete. Once you are verified, you can also respond to reviews, post updates, see your performance numbers, and appear in Google Maps.
 
 For a service-area business in the RGV trying to rank in multiple cities, getting verified quickly and correctly is step one of everything else.
 
