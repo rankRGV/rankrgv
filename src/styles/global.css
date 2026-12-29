@@ -320,9 +320,13 @@ details[open] .faq-icon {
   margin: 2rem 0;
 }
 
+/* Blog tables: readable cells with a light rule between rows. */
+.prose table { margin: 1.5rem 0; font-size: 0.9375rem; line-height: 1.5; }
+.prose th, .prose td { padding: 0.5rem 1rem 0.5rem 0; text-align: left; vertical-align: top; border-bottom: 1px solid #e2e8f0; }
 /* Wide tables scroll inside themselves on phones instead of pushing the page sideways. */
 @media (max-width: 639px) {
-  .prose table { display: block; overflow-x: auto; }
+  .prose table { display: block; overflow-x: auto; font-size: 0.875rem; }
+  .prose th, .prose td { padding-right: 0.5rem; }
 }
 
 /* Blog callout box — used inline in posts */
