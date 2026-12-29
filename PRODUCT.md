@@ -60,7 +60,7 @@ Success is a real inquiry that becomes a client. Rankings, impressions and call 
 ## Evidence on Hand
 
 - Four real Google reviews, all 5 stars, copied word for word in `src/data/reviews.ts` (last checked 2026-10-17). The count shown on the site must match Google.
-- A real listing check for Cool Aid Air Conditioning, score 98, scanned 2026-10-08: `public/images/grader-report-cool-aid.webp`.
+- A real listing check for Cool Aid Air Conditioning, score 92 (scoring version 2026.12.1), scanned 2026-12-29: `public/images/grader-report-cool-aid-2026-12.webp`. The older 98 came from an easier scoring method, so do not use it. Scan again if the scoring changes.
 - Approved client logos in `public/images/clients/`: Edel Roofing, Cool Aid, Collision Masters, VaultX, Luxoria Realty, Tekton Home Solutions.
 - Founder photo: `src/assets/eddie-urbano.png`.
 
