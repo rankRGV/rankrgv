@@ -10,6 +10,7 @@ export default defineConfig({
       filter: (page) =>
         ![
           'https://rankrgv.com/thank-you/',
+          'https://rankrgv.com/es/gracias/',
           'https://rankrgv.com/welcome/',
           'https://rankrgv.com/privacy-policy/',
           'https://rankrgv.com/terms/',

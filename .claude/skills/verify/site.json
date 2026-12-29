@@ -14,6 +14,7 @@
   ],
   "utility_pages": [
     "/thank-you/",
+    "/es/gracias/",
     "/thank-you/get-more-calls/",
     "/get-more-calls/",
     "/welcome/",
@@ -32,6 +33,7 @@
   "not_in_sitemap": [
     "/og-preview",
     "/thank-you/",
+    "/es/gracias/",
     "/thank-you/get-more-calls/",
     "/get-more-calls/",
     "/welcome/",
@@ -72,6 +74,26 @@
         "city": "",
         "website": "https://example.com",
         "message": "Automated check"
+      }
+    },
+    {
+      "page": "/es/contacto/",
+      "id": "contact-form",
+      "endpoint": "https://submit-form.com/CTzJGJckq",
+      "redirect": "/es/gracias/",
+      "lead_event": "generate_lead",
+      "fill": {
+        "name": "Verify Test",
+        "business": "Verify Test Co",
+        "email": "verify@example.com",
+        "phone": "9565550100",
+        "sms_consent": "yes",
+        "city": "",
+        "website": "https://example.com",
+        "message": "Automated check"
+      },
+      "also_sends": {
+        "language": "Spanish: reply in Spanish"
       }
     },
     {

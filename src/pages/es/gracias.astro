@@ -1,0 +1,45 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import LeadTracking from '@/components/LeadTracking.astro';
+import { site } from '@/config/site';
+
+const title = 'Recibimos su mensaje | RankRGV';
+const description = 'Recibimos su solicitud. Revisamos su perfil de Google y su sitio web antes de hablar con usted. Le respondemos el mismo día hábil.';
+const links = [
+  { href: '/es/precios/', title: 'Precios', body: 'Todos los planes con lo que incluye cada uno.' },
+  { href: '/es/seo-local/', title: 'SEO local', body: 'Cómo trabajamos para que lo encuentren en Google.' },
+  { href: '/es/plan-mas-llamadas/', title: 'Plan Más Llamadas', body: 'Trabajo en su perfil de Google por $397 al mes más impuesto.' },
+];
+---
+
+<BaseLayout lang="es" title={title} description={description} canonical={`${site.url}/es/gracias/`} noindex={true}>
+  <section class="min-h-[80vh] flex items-center justify-center py-20 bg-bg">
+    <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="w-20 h-20 rounded-full bg-green-100 flex items-center justify-center mx-auto mb-8">
+        <svg class="w-10 h-10 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+        </svg>
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-text mb-4">Listo, ya tenemos su mensaje.</h1>
+      <p class="text-text-muted text-lg leading-relaxed mb-8">
+        Antes de comunicarnos, revisamos su perfil de Google, su sitio web y quién aparece arriba de usted en las búsquedas. Así, cuando hablemos, ya conocemos su caso.
+      </p>
+      <p class="text-text-muted mb-10">
+        <strong class="text-text">Le respondemos:</strong> el mismo día hábil, en español.
+        <br />
+        ¿Le urge? Llame o mande un mensaje de texto al <a href={site.phoneHref} class="text-brand-blue font-semibold hover:underline whitespace-nowrap">{site.phone}</a>.
+      </p>
+      <h2 class="font-bold text-text mb-5">Mientras tanto</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
+        {links.map((l) => (
+          <a href={l.href} class="bg-white border border-border rounded-xl p-4 text-left hover:border-brand-blue transition-colors duration-200 no-underline group">
+            <div class="font-semibold text-text text-sm mb-1 group-hover:text-brand-blue transition-colors">{l.title}</div>
+            <div class="text-xs text-text-muted leading-snug">{l.body}</div>
+          </a>
+        ))}
+      </div>
+      <a href="/es/" class="text-sm text-brand-blue font-semibold hover:underline">Volver al inicio</a>
+    </div>
+  </section>
+  <LeadTracking fallbackPath="/es/contacto/" />
+</BaseLayout>

@@ -108,12 +108,12 @@
   "lastmod": "2026-10-29"
  },
  "/contact/": {
-  "hash": "d044f89b1c1d050c",
-  "lastmod": "2026-10-18"
+  "hash": "481f75e76a469bb7",
+  "lastmod": "2026-12-29"
  },
  "/es/": {
-  "hash": "b59b7186bc39e135",
-  "lastmod": "2026-11-14"
+  "hash": "6a1f766b14bd4f91",
+  "lastmod": "2026-12-29"
  },
  "/es/areas-de-servicio/brownsville/": {
   "hash": "9eb0d1f8b913c823",
@@ -139,6 +139,10 @@
   "hash": "c47d8f78c2d37b3a",
   "lastmod": "2026-10-20"
  },
+ "/es/contacto/": {
+  "hash": "b4a459881a34e18d",
+  "lastmod": "2026-12-29"
+ },
  "/es/crear-perfil-de-google/": {
   "hash": "d21f42a881559554",
   "lastmod": "2026-11-24"
@@ -148,16 +152,16 @@
   "lastmod": "2026-11-23"
  },
  "/es/precios/": {
-  "hash": "fe4ef9e1f0921954",
-  "lastmod": "2026-11-24"
+  "hash": "053eadd9de250076",
+  "lastmod": "2026-12-29"
  },
  "/es/seo-local/": {
   "hash": "1a2a2cc691ed94fd",
   "lastmod": "2026-12-04"
  },
  "/get-started/": {
-  "hash": "bfa1faa451489e78",
-  "lastmod": "2026-10-18"
+  "hash": "e24d99990891fd4f",
+  "lastmod": "2026-12-29"
  },
  "/google-business-profile-setup/": {
   "hash": "b91f89fca50f5047",
@@ -176,8 +180,8 @@
   "lastmod": "2026-12-27"
  },
  "/pricing/": {
-  "hash": "ae7bd551ee5af91a",
-  "lastmod": "2026-11-24"
+  "hash": "2697b1fabf8fc11f",
+  "lastmod": "2026-12-29"
  },
  "/service-areas/": {
   "hash": "22b21281264457af",

@@ -1,0 +1,98 @@
+---
+// Spanish contact page. Same facts as /contact/, plus one Eddie confirmed on 2026-12-29:
+// he takes calls and texts in Spanish himself.
+import { Image } from 'astro:assets';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ContactForm from '@/components/ContactForm.astro';
+import ClientLogos from '@/components/ClientLogos.astro';
+import eddiePhoto from '@/assets/eddie-urbano.png';
+import { buildWebPageSchema, buildBreadcrumbSchema } from '@/components/SchemaMarkup.astro';
+import { site } from '@/config/site';
+
+const title = 'Contacto en Español | Auditoría SEO Gratis | RankRGV';
+const description =
+  'Hable en español con Eddie Urbano de RankRGV en McAllen. Llame, mande un mensaje o pida una auditoría gratis por escrito. (956) 391-5991.';
+const schema = [
+  buildWebPageSchema(title, description, '/es/contacto/'),
+  buildBreadcrumbSchema([
+    { label: 'Inicio', href: '/es/' },
+    { label: 'Contacto', href: '/es/contacto/' },
+  ]),
+];
+const steps = [
+  { step: '1', heading: 'Revisamos su negocio', body: 'Antes de hablar, vemos su perfil de Google, su sitio web y quién aparece arriba de usted en sus búsquedas principales.' },
+  { step: '2', heading: 'Una llamada de 15 minutos', body: 'Le decimos qué está funcionando, qué falta y qué hace su competencia que usted no. No tiene que saber exactamente qué necesita todavía.' },
+  { step: '3', heading: 'O una auditoría por escrito', body: '¿Prefiere leer? Le mandamos gratis un resumen de cómo está hoy en Google: oportunidades, lo que le falta a su perfil y una comparación con su competencia.' },
+];
+---
+
+<BaseLayout
+  lang="es"
+  title={title}
+  description={description}
+  canonical={`${site.url}/es/contacto/`}
+  schema={schema}
+  hreflang={[
+    { lang: 'en', href: `${site.url}/contact/` },
+    { lang: 'es', href: `${site.url}/es/contacto/` },
+    { lang: 'x-default', href: `${site.url}/contact/` },
+  ]}
+>
+  <section class="hero-bg py-10 lg:py-16">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <a href="/contact/" hreflang="en" lang="en" class="inline-flex items-center min-h-11 mb-2 text-sm font-semibold text-white/80 hover:text-white no-underline">Prefer English? View in English</a>
+      <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-white mb-4">Hablemos en español.</h1>
+      <p class="text-lg sm:text-xl text-white/80 max-w-xl mx-auto mb-7">
+        Eddie contesta las llamadas y los mensajes, y habla español. También puede llenar el formulario y le respondemos el mismo día hábil.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-3 justify-center">
+        <a href={site.phoneHref} class="btn-primary justify-center">Llamar al {site.phone}</a>
+        <a href={site.phoneHref.replace('tel:', 'sms:')} class="btn-secondary justify-center">Mandar un mensaje de texto</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-14 lg:py-20 bg-bg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+        <div class="order-2 lg:order-1">
+          <div class="flex items-center gap-4 mb-10">
+            <Image src={eddiePhoto} alt="Eddie Urbano, fundador de RankRGV" widths={[96, 144]} sizes="72px" class="w-[72px] h-[72px] rounded-full object-cover object-[50%_20%] flex-shrink-0" />
+            <p class="text-text-muted leading-snug"><span class="block font-bold text-text">Eddie Urbano, fundador</span>Usted habla conmigo, no con un gerente de cuentas.</p>
+          </div>
+
+          <h2 class="text-2xl font-bold text-text mb-6">Qué pasa cuando nos contacta</h2>
+          <ol class="space-y-6 mb-10">
+            {steps.map(({ step, heading, body }) => (
+              <li class="flex gap-5">
+                <span class="flex-shrink-0 w-10 h-10 rounded-full bg-brand-blue/10 flex items-center justify-center text-brand-blue font-bold text-sm" aria-hidden="true">{step}</span>
+                <div>
+                  <h3 class="font-bold text-text mb-1">{heading}</h3>
+                  <p class="text-text-muted text-sm leading-relaxed">{body}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+
+          <dl class="bg-bg-surface rounded-2xl border border-border p-6 space-y-4 text-sm">
+            <div><dt class="font-semibold text-text">Teléfono</dt><dd class="text-text-muted">Lunes a sábado, de 8 a.m. a 6 p.m. Domingos cerrado. Fuera de horario, deje un mensaje de voz o use el formulario.</dd></div>
+            <div><dt class="font-semibold text-text">Correo</dt><dd><a href={`mailto:${site.email}`} class="text-brand-blue font-semibold hover:underline">{site.email}</a></dd></div>
+            <div><dt class="font-semibold text-text">Dónde trabajamos</dt><dd class="text-text-muted">McAllen, Brownsville, Edinburg, Harlingen, Mission, Pharr y sus alrededores. No tenemos local abierto al público; trabajamos con usted por teléfono, mensaje y correo.</dd></div>
+            <div><dt class="font-semibold text-text">En Google</dt><dd><a href={site.social.gbp} target="_blank" rel="noopener noreferrer" class="text-brand-blue font-semibold hover:underline">Vea nuestro perfil y nuestras reseñas</a></dd></div>
+          </dl>
+        </div>
+
+        <div class="order-1 lg:order-2">
+          <ContactForm
+            lang="es"
+            headline="Pida su auditoría gratis"
+            subheadline="Cuéntenos de su negocio y le decimos cómo está hoy en Google."
+            submitLabel="Pedir mi auditoría gratis"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <ClientLogos lang="es" />
+</BaseLayout>

@@ -37,7 +37,7 @@ const gbpCards = [
       'Monthly snapshot: calls, direction requests and profile views next to your baseline',
       '90 day calls guarantee for listings open a year or more',
     ],
-    cta: { label: 'See the Increase Call Plan →', href: '/increase-call-plan/' },
+    cta: { label: 'See the Increase Call Plan', href: '/increase-call-plan/' },
   },
 ];
 
@@ -296,44 +296,41 @@ const pricingFaqs = [
     { lang: 'x-default', href: 'https://rankrgv.com/pricing/' },
   ]}
 >
-  <!-- Hero -->
-  <section
-    class="relative py-20 overflow-hidden"
-    style="background: linear-gradient(135deg, #1d4ed8 0%, #1e3a8a 60%, #312e81 100%);"
-  >
-    <div
-      class="absolute inset-0 pointer-events-none"
-      style="background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.07) 1px, transparent 0); background-size: 28px 28px;"
-      aria-hidden="true"
-    ></div>
-    <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-      <div class="inline-flex items-center gap-2 bg-white/10 border border-white/20 text-white/90 text-sm font-semibold px-4 py-1.5 rounded-full mb-6">
-        No hidden fees · No long-term contracts
-      </div>
-      <h1 class="text-4xl sm:text-5xl font-extrabold text-white mb-6 leading-tight">
-        Transparent pricing for<br />RGV businesses.
+  <!-- Hero: every starting price is on the first screen, each one jumps to its plans. -->
+  <section class="hero-bg py-8 lg:py-14">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white mb-3 leading-tight">
+        Transparent pricing for RGV businesses.
       </h1>
-      <p class="text-xl text-white/80 max-w-2xl mx-auto">
+      <p class="text-lg text-white/80 max-w-2xl mx-auto mb-6">
         Our prices are on this page so you know the cost before the first call.
       </p>
+      <nav class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-3 max-w-sm sm:max-w-none mx-auto" aria-label="Starting prices">
+        <a href="#local-seo-pricing" class="inline-flex items-center justify-between sm:justify-center gap-2 min-h-11 px-4 rounded-xl border border-white/25 bg-white/5 text-white text-sm whitespace-nowrap no-underline hover:border-white transition-colors"><span>Local SEO</span><strong class="font-bold whitespace-nowrap">from $600/mo</strong></a>
+        <a href="#increase-call-plan-pricing" class="inline-flex items-center justify-between sm:justify-center gap-2 min-h-11 px-4 rounded-xl border border-white/25 bg-white/5 text-white text-sm whitespace-nowrap no-underline hover:border-white transition-colors"><span>Increase Call Plan</span><strong class="font-bold whitespace-nowrap">$397/mo</strong></a>
+        <a href="#ads-management-pricing" class="inline-flex items-center justify-between sm:justify-center gap-2 min-h-11 px-4 rounded-xl border border-white/25 bg-white/5 text-white text-sm whitespace-nowrap no-underline hover:border-white transition-colors"><span>Google &amp; Meta Ads</span><strong class="font-bold whitespace-nowrap">from $425/mo</strong></a>
+        <a href="#web-design-pricing" class="inline-flex items-center justify-between sm:justify-center gap-2 min-h-11 px-4 rounded-xl border border-white/25 bg-white/5 text-white text-sm whitespace-nowrap no-underline hover:border-white transition-colors"><span>Websites</span><strong class="font-bold whitespace-nowrap">from $1,500</strong></a>
+      </nav>
+      <p class="mt-5 text-sm text-white/80">No long term contracts on monthly plans. Sales tax is added to every price.</p>
     </div>
   </section>
-
-  <ClientLogos />
-
 
   <!-- Local SEO -->
   <PricingSection
     id="local-seo-pricing"
     headline="Local SEO packages"
+    terms="Month to month. Leave any month."
+    compact
     subheadline="Monthly retainers built to rank you across every RGV city your customers search from."
     cards={seoCards}
     note="Every Local SEO plan includes your Google Business Profile work: posts, photos and review replies. You do not pay for it separately."
     bg="bg-surface"
   />
 
+  <ClientLogos />
+
   <!-- Increase Call Plan -->
-  <section class="py-20 bg-bg" aria-label="Increase Call Plan pricing">
+  <section class="py-20 bg-bg" id="increase-call-plan-pricing" aria-label="Increase Call Plan pricing">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-2xl mx-auto text-center mb-10">
         <div class="inline-flex items-center gap-2 bg-brand-blue/10 text-brand-blue text-xs font-bold uppercase tracking-wider px-3 py-1.5 rounded-full mb-4 reveal">
@@ -343,6 +340,7 @@ const pricingFaqs = [
         <p class="text-text-muted text-lg reveal reveal-delay-1">
           For businesses that want more calls from Google without the full ranking work. Profile fixes, directory listings, posts, photos and review replies, with a calls guarantee for listings open a year or more. No setup fee.
         </p>
+        <p class="mt-3 font-semibold text-text">Month to month. For the calls guarantee you stay the first 90 days, then stop any month.</p>
       </div>
       <div class="max-w-sm mx-auto reveal reveal-delay-2">
         <PricingCard {...gbpCards[0]} />
@@ -353,6 +351,7 @@ const pricingFaqs = [
   <PricingSection
     id="ads-management-pricing"
     headline="Google & Meta Ads management"
+    terms="Month to month. No long term contract."
     subheadline="For businesses that want leads faster. Flat monthly fee based on your ad budget, no setup fees, no commissions on spend."
     cards={adsCards}
     note="Spending more than $10,000/month? We scope those accounts individually, usually a base fee plus a percentage of spend. Reach out for a custom quote."
@@ -367,6 +366,7 @@ const pricingFaqs = [
         <p class="text-text-muted text-lg reveal reveal-delay-1">
           Not the same as Google Ads. LSA is pay-per-lead, requires Google's own verification process for your business, and shows above regular search and Google Ads results with the Google Verified badge.
         </p>
+        <p class="mt-3 font-semibold text-text">Month to month. No long term contract.</p>
       </div>
       <div class="max-w-sm mx-auto reveal reveal-delay-2">
         <PricingCard {...lsaCards[0]} />

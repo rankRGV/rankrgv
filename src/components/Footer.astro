@@ -41,7 +41,7 @@ function getFooterServiceLink(slug: string, fallbackLabel: string) {
 
       <!-- Brand column -->
       <div class="lg:col-span-1">
-        <a href="/" class="inline-block mb-4 no-underline">
+        <a href={es ? '/es/' : '/'} class="inline-block mb-4 no-underline">
           <span class="text-2xl font-extrabold text-white tracking-tight">
             Rank<span class="gradient-text">RGV</span>
           </span>
@@ -154,7 +154,7 @@ function getFooterServiceLink(slug: string, fallbackLabel: string) {
           <li><a href="/blog/" class="text-sm text-white/60 hover:text-white transition-colors no-underline">Blog</a></li>
           <li><a href={es ? '/es/crear-perfil-de-google/' : '/google-business-profile-setup/'} class="text-sm text-white/60 hover:text-white transition-colors no-underline">{es ? 'Guía: crear su perfil de Google' : 'Guide: set up your Google profile'}</a></li>
           <li><a href={es ? '/es/precios/' : '/pricing/'} class="text-sm text-white/60 hover:text-white transition-colors no-underline">{es ? 'Precios' : 'Pricing'}</a></li>
-          <li><a href="/contact/" class="text-sm text-white/60 hover:text-white transition-colors no-underline">{es ? 'Contacto' : 'Contact'}</a></li>
+          <li><a href={es ? '/es/contacto/' : '/contact/'} class="text-sm text-white/60 hover:text-white transition-colors no-underline">{es ? 'Contacto' : 'Contact'}</a></li>
           <li><a href="/privacy-policy/" class="text-sm text-white/60 hover:text-white transition-colors no-underline">{es ? 'Privacidad' : 'Privacy Policy'}</a></li>
           <li><a href="/terms/" class="text-sm text-white/60 hover:text-white transition-colors no-underline">{es ? 'Términos' : 'Terms of Service'}</a></li>
         </ul>

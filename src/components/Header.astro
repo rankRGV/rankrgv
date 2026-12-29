@@ -25,7 +25,7 @@ const navEs = [
   { label: 'Precios', href: '/es/precios/', dropdown: null },
   { label: 'Blog', href: '/blog/', dropdown: null },
   { label: 'Nosotros', href: '/about/', dropdown: null },
-  { label: 'Contacto', href: '/contact/', dropdown: null },
+  { label: 'Contacto', href: '/es/contacto/', dropdown: null },
 ];
 ---
 
@@ -61,7 +61,7 @@ const navEs = [
     <div class="flex items-center justify-between h-14 lg:h-16">
 
       <!-- Logo -->
-      <a href="/" class="flex items-center gap-2 no-underline flex-shrink-0" aria-label="RankRGV Home">
+      <a href={es ? '/es/' : '/'} class="flex items-center gap-2 no-underline flex-shrink-0" aria-label="RankRGV Home">
         <Image
           id="site-logo"
           src={logoSrc}
