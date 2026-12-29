@@ -1,32 +1,148 @@
 ---
 // Thank you page for the /get-more-calls/ ad form. The script below is the same lead count as /thank-you/.
+// Facts come from /get-more-calls/ and /increase-call-plan/#guarantee. Change them there first, then here.
+// When Eddie's two minute video is filmed, it goes at the top of "Before you talk to Eddie" and the answers stay under it.
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { Image } from 'astro:assets';
 import { site } from '@/config/site';
 import eddiePhoto from '@/assets/eddie-urbano.png';
+import logo from '@/assets/RankRGV_compact_logo.png';
+
+const smsHref = site.phoneHref.replace('tel:', 'sms:');
 
 const next = [
-  { title: 'Eddie contacts you', text: "You'll get a call or text the same business day." },
-  { title: 'You talk for 15 minutes', text: 'You look at your Google listing together and see if the plan fits.' },
-  { title: 'You decide', text: 'If you want to start, Eddie tells you which photos and info to send.' },
+  { title: 'Eddie calls or texts you', text: 'It will come from 956-391-5991. Eddie answers messages as they come in.' },
+  { title: 'You talk for 15 minutes', text: "You look at your Google listing together. If the plan isn't right for you, Eddie will say so." },
+  { title: 'You decide', text: 'If you want to start, Eddie tells you which photos and info to send. Your website can be up within a week of getting them.' },
+];
+
+const look = [
+  'Does your business come up at all?',
+  'Are the phone number and hours right?',
+  'Do the photos show your best work?',
+  'Has anyone replied to your reviews?',
+];
+
+const answers = [
+  { q: 'What do I get for $397 a month?', a: 'A small website, built and hosted for you, and a Google listing we look after every month: 4 posts, up to 8 of your photos and a reply to every review. Sales tax is extra. There is no setup fee.' },
+  { q: 'Will it work?', a: "We don't promise a spot on Google. We do promise 30% more Google calls in 90 days, or we work the next 90 days free. Your listing needs to be open a year or more.", terms: true },
+  { q: 'Am I stuck in a contract?', a: 'No. It is month to month. Your domain is yours from day one, and after 90 days on the plan the website code is yours too.' },
+  { q: 'How much work is it for me?', a: 'You send photos and tell us about your business. After that, answer your calls and share your review link with customers.' },
 ];
 ---
 
-<BaseLayout title="Eddie got your message | RankRGV" description="Your request was sent. Eddie will call or text you the same business day." noindex={true} bare={true}>
-  <section class="min-h-screen bg-bg py-14 lg:py-24">
-    <div class="max-w-2xl mx-auto px-4 sm:px-6">
-      <Image src={eddiePhoto} alt="Eddie Urbano" width={192} loading="eager" class="w-24 h-24 rounded-full object-cover object-top mb-6" />
-      <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-text mb-4">Eddie got your message</h1>
-      <p class="text-lg text-[#475569] leading-relaxed mb-10">Want to talk sooner? Call or text <a href={site.phoneHref} class="text-brand-blue font-semibold underline whitespace-nowrap">{site.phone}</a>.</p>
-      <h2 class="text-2xl font-extrabold tracking-tight text-text mb-5">What happens next</h2>
-      <ol class="space-y-5">
+<BaseLayout title="Eddie got your message | RankRGV" description="Your request was sent. Eddie will call or text you soon." noindex={true} bare={true}>
+  <!-- Confirmation, and who will be calling -->
+  <section class="hero-bg pb-12 lg:pb-24" aria-labelledby="sent">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="min-h-16 py-4 flex items-center">
+        <Image src={logo} alt="RankRGV" width={336} loading="eager" class="h-7 w-auto" style="filter:brightness(0) invert(1)" />
+      </div>
+      <div class="pt-6 lg:pt-14 grid lg:grid-cols-[1.25fr_1fr] gap-9 lg:gap-20 items-center">
+        <div>
+          <svg class="sent-check w-14 h-14 lg:w-16 lg:h-16 mb-6" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <circle cx="32" cy="32" r="32" fill="#1d4ed8" />
+            <path d="M19 33.5l9 9 18-20" pathLength="1" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <h1 id="sent" class="text-white font-extrabold tracking-tight leading-[1.05] text-[2.6rem] sm:text-6xl lg:text-[4.25rem] mb-5 text-balance">Eddie got your message</h1>
+          <p class="text-white/85 text-lg sm:text-xl leading-relaxed max-w-lg text-pretty">Eddie answers messages as they come in, so expect a call or text soon. Save this number so you'll know who it is.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl overflow-hidden w-full max-w-md lg:max-w-none">
+          <div class="flex lg:block items-center gap-4 p-5 pb-0 lg:p-0">
+            <Image src={eddiePhoto} alt="Eddie Urbano" width={768} loading="eager" class="w-24 h-24 rounded-xl lg:rounded-none lg:w-full lg:h-[20rem] object-cover object-[50%_12%] flex-shrink-0" />
+            <div class="lg:px-7 lg:pt-6">
+              <p class="text-text font-extrabold tracking-tight text-xl lg:text-2xl">Eddie Urbano</p>
+              <p class="text-[#475569]">Founder of RankRGV, McAllen</p>
+              <p class="text-text font-extrabold tracking-tight text-2xl lg:text-3xl mt-1.5 whitespace-nowrap">{site.phone}</p>
+            </div>
+          </div>
+          <div class="p-5 lg:px-7 lg:pb-7">
+            <p class="text-[#475569] mb-3">Want to talk sooner?</p>
+            <div class="grid grid-cols-2 gap-3">
+              <a href={smsHref} class="btn-primary justify-center" style="min-height:52px;padding-inline:0.75rem">Text Eddie</a>
+              <a href={site.phoneHref} class="btn-outline justify-center" style="min-height:52px;padding-inline:0.75rem">Call Eddie</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Steps -->
+  <section class="py-14 lg:py-24 bg-bg" aria-labelledby="next">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-[1fr_1.6fr] gap-8 lg:gap-20">
+      <h2 id="next" class="text-3xl sm:text-4xl font-extrabold tracking-tight text-text text-balance">What happens next</h2>
+      <ol>
         {next.map((s, i) => (
-          <li><h3 class="font-bold text-xl text-text mb-1">{i + 1}. {s.title}</h3><p class="text-lg text-[#475569] leading-relaxed">{s.text}</p></li>
+          <li class="grid grid-cols-[2.5rem_1fr] sm:grid-cols-[4rem_1fr] pb-9 last:pb-0">
+            <span class="text-brand-blue font-extrabold text-3xl sm:text-4xl leading-none tabular-nums" aria-hidden="true">{i + 1}</span>
+            <div>
+              <h3 class="font-extrabold tracking-tight text-xl sm:text-2xl text-text mb-1.5">{s.title}</h3>
+              <p class="text-lg text-[#475569] leading-relaxed text-pretty max-w-xl">{s.text}</p>
+            </div>
+          </li>
         ))}
       </ol>
     </div>
   </section>
+
+  <!-- One useful thing to do while they wait -->
+  <section class="py-14 lg:py-24 bg-brand-blue-dark text-white" aria-labelledby="look">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-[1.2fr_1fr] gap-9 lg:gap-20 items-center">
+      <div>
+        <h2 id="look" class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.06] text-balance mb-5">While you wait, look yourself up on Google</h2>
+        <p class="text-lg text-white/90 leading-relaxed max-w-xl text-pretty">Search your business name and your city, the way a customer would. Then tell Eddie what you saw. It's the first thing you'll go over together.</p>
+        <a href="https://www.google.com/" target="_blank" rel="noopener" class="btn-secondary justify-center w-full sm:w-auto mt-7" style="min-height:52px">Open Google</a>
+      </div>
+      <div class="bg-white text-text rounded-2xl p-6 sm:p-8">
+        <h3 class="text-2xl font-extrabold tracking-tight mb-3">What to look for</h3>
+        <ul class="divide-y divide-border">
+          {look.map((l) => <li class="py-3.5 last:pb-0 text-lg font-semibold leading-snug text-balance">{l}</li>)}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Worries, answered before the call -->
+  <section class="py-14 lg:py-24 bg-bg" aria-labelledby="answers">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 id="answers" class="text-3xl sm:text-4xl font-extrabold tracking-tight text-text mb-9 lg:mb-12 text-balance">Before you talk to Eddie</h2>
+      <div class="grid md:grid-cols-2 gap-x-14 lg:gap-x-20 gap-y-9 lg:gap-y-12">
+        {answers.map((f) => (
+          <div>
+            <h3 class="font-extrabold tracking-tight text-xl sm:text-2xl text-text mb-2">{f.q}</h3>
+            <p class="text-lg text-[#475569] leading-relaxed text-pretty">{f.a}{f.terms && <> <a href="/increase-call-plan/#guarantee" target="_blank" rel="noopener" class="text-brand-blue font-semibold underline">Read the full terms</a>.</>}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Review -->
+  <section class="py-14 lg:py-20 bg-bg-surface" aria-label="A client's review">
+    <figure class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-[#fbbf24] text-2xl leading-none mb-4" role="img" aria-label="5 stars">★★★★★</div>
+      <blockquote class="text-text text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight leading-snug text-balance max-w-4xl">"He is honest, knowledgeable and communicative in regards to our concerns."</blockquote>
+      <figcaption class="text-[#475569] text-lg mt-4">Monica Castillo, Cool Aid Air Conditioning, Edinburg. Google review.</figcaption>
+    </figure>
+  </section>
+
+  <section class="hero-bg py-8" aria-label="Contact">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-x-8 gap-y-1">
+      <a href={site.phoneHref} class="inline-flex items-center min-h-11 text-white font-semibold underline underline-offset-4">Call or text {site.phone}</a>
+      <a href="/" class="inline-flex items-center min-h-11 text-[#93c5fd] font-semibold underline underline-offset-4">Go to rankrgv.com</a>
+    </div>
+  </section>
 </BaseLayout>
+
+<style>
+  /* The check draws itself once. It is already there if motion is off. */
+  @media (prefers-reduced-motion: no-preference) {
+    .sent-check path { stroke-dasharray: 1; animation: draw 0.5s 0.25s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+    @keyframes draw { from { stroke-dashoffset: 1; } }
+  }
+</style>
 
 <script>
   // Count the lead here: Formspark only redirects to this page after it
