@@ -21,7 +21,7 @@ faqs:
     answer: "Primary category. It determines whether you qualify for relevant searches at all, before anything else even matters."
 ---
 
-Every field in your Google Business Profile is a ranking signal. Most businesses fill in the bare minimum and leave most of their visibility on the table. We see this on nearly every profile we audit: the fields that take ten minutes to fix are usually the ones nobody has touched. A fully optimized GBP can outperform a neglected one even when the neglected profile has more reviews. Here's what to fix, in order of impact.
+Every field in your Google Business Profile is a ranking signal. It's easy to fill in the bare minimum and move on. Many of the fields that get skipped take ten minutes to fix. Here's what to fix, in order of impact.
 
 <div class="key-takeaways">
 

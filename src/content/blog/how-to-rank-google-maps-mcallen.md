@@ -36,7 +36,7 @@ If your business isn't in that box, you're not losing to better competitors. You
 
 </div>
 
-We audit a lot of McAllen business listings. The overwhelming pattern: solid businesses with years of experience, zero online presence, wondering why the phone isn't ringing. The good news is the McAllen market is significantly less competitive than other Texas metros. Here's how. (For the full picture of what we do in this market, see our [McAllen overview →](/service-areas/mcallen/).)
+A solid business with years of experience can still be hard to find on Google Maps. How hard it is to fix depends on your service: some McAllen searches score far lower for difficulty than the same search in Austin, and [some score higher](/blog/rgv-local-seo-keyword-opportunity/). Here's where to start. (For the full picture of what we do in this market, see our [McAllen overview →](/service-areas/mcallen/).)
 
 ## What is the Google Map Pack?
 
@@ -108,7 +108,7 @@ GBP profiles with more photos get more views and more clicks. This isn't an opin
 
 Upload your storefront or service vehicle, photos of your actual work, and team photos. Real photos of a plumber working in a McAllen home are worth ten generic stock images. Customers can tell the difference immediately. Add at least one new photo per week. Freshness is part of the signal.
 
-Most McAllen businesses upload photos when they set up their GBP and then go dark. A consistent photo habit alone puts you ahead of most local competitors.
+Don't stop after the first upload. New photos show customers what your work looks like now.
 
 ## Post Weekly GBP Updates
 

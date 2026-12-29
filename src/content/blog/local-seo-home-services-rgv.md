@@ -1,6 +1,6 @@
 ---
 title: "Local SEO Playbook for RGV Home Service Businesses"
-description: "HVAC, plumbing, roofing: high-intent searches, emergency calls, and a market that's still largely unclaimed. Here's how to own it."
+description: "HVAC, plumbing, roofing: how Valley home service companies can show up on Google when someone needs help today."
 pubDate: 2026-04-30
 updatedDate: 2026-10-22
 author: "Eddie Urbano"
@@ -37,7 +37,7 @@ Here's how to do it. It's exactly what our [local SEO service](/local-seo/) is b
 - "AC repair McAllen" scores 0 for keyword difficulty, versus 11 in San Antonio and 21 in Houston (DataForSEO, October 2026). Plumbing is closer to even.
 - The conversion happens on the phone, not the website, so a fast mobile site with a visible phone number matters more than long-form content.
 - Forget a fixed review target. Clear 20 (the point where 47% of consumers stop considering a business, per [BrightLocal, 2026](https://www.brightlocal.com/research/local-consumer-review-survey/)), then beat whatever your top competitors already have.
-- Spanish searches and the weeks before peak season are the two openings most Valley contractors leave on the table.
+- Spanish searches and the weeks before peak season are two good places to put extra work.
 - City-specific service pages (not one homepage mentioning every city) are what separate businesses ranking in multiple RGV cities from those stuck on page two.
 
 </div>
@@ -60,7 +60,7 @@ The second is the city-plus-service search. "HVAC company Mission TX," "water he
 
 The third is the seasonal or anticipatory search. "AC tune up McAllen before summer," "roof inspection after storm Edinburg." Lower urgency, but often higher job value because these customers are proactive and usually not in a rush, which means they're easier to serve well and more likely to leave a good review.
 
-Most home service businesses show up decently for the third type because it's easier to rank for and the searches are less competitive. Very few are showing up consistently for the first two, which is where the money is.
+Most home service businesses show up decently for the third type because it's easier to rank for and the searches are less competitive. The first two are harder, and they bring the more urgent jobs.
 
 ## What Your GBP Needs to Win
 

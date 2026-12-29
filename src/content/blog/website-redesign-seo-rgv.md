@@ -15,7 +15,7 @@ faqs:
   - question: "Does switching website platforms always hurt SEO?"
     answer: "Not necessarily, but it almost always changes URLs, which requires redirects. The platform itself (Squarespace vs. WordPress vs. Wix) matters less than whether the redirect map is built correctly and whether the content and title tags are preserved."
   - question: "How fast does a website need to load for SEO in 2026?"
-    answer: "Google's Core Web Vitals benchmarks are the standard. A Largest Contentful Paint (LCP) under 2.5 seconds is the target. For mobile specifically, most RGV business sites we audit score below this. Images that aren't compressed and layout that's not optimized for mobile are the two most common causes."
+    answer: "Google's Core Web Vitals benchmarks are the standard. A Largest Contentful Paint (LCP) under 2.5 seconds is the target. Test your own site on Google PageSpeed Insights, using the mobile score. Large images and heavy scripts are common causes of a slow result."
   - question: "Should I redesign my website if my current site is ranking well?"
     answer: "If it's ranking well and converting well, be very careful. The reason to redesign is usually visual or UX: the site looks outdated or is hard to use. If you're getting consistent traffic and calls, the redesign should be structured around preserving everything that's working and improving what isn't. Don't fix rankings that aren't broken."
 ---
@@ -65,7 +65,7 @@ Platform changes are where redirects matter most. If you're moving from WordPres
 
 ## What to Fix While You're In There
 
-A redesign is the best opportunity you'll have to fix SEO problems without disrupting a site that's already working. Here's what most RGV business sites are missing and should address during any rebuild.
+A redesign is the best opportunity you'll have to fix SEO problems without disrupting a site that's already working. Here's what to check during any rebuild.
 
 **Title tags for every page.** Not "Home" or your business name. "HVAC Repair in McAllen, TX | [Business Name]" is a title tag. "Roofing Contractor Edinburg TX | Free Estimates" is a title tag. Every primary page should have the main keyword and the city in the title.
 
@@ -117,7 +117,7 @@ Domain changes are the highest-risk scenario. You'll need 301 redirects from eve
 Not necessarily, but it almost always changes URLs, which requires redirects. The platform itself (Squarespace vs. WordPress vs. Wix) matters less than whether the redirect map is built correctly and whether the content and title tags are preserved.
 
 **How fast does a website need to load for SEO in 2026?**
-Google's Core Web Vitals benchmarks are the standard. A Largest Contentful Paint (LCP) under 2.5 seconds is the target. For mobile specifically, most RGV business sites we audit score below this. Images that aren't compressed and layout that's not optimized for mobile are the two most common causes.
+Google's Core Web Vitals benchmarks are the standard. A Largest Contentful Paint (LCP) under 2.5 seconds is the target. Test your own site on Google PageSpeed Insights, using the mobile score. Large images and heavy scripts are common causes of a slow result.
 
 **Should I redesign my website if my current site is ranking well?**
 If it's ranking well and converting well, be very careful. The reason to redesign is usually visual or UX: the site looks outdated or is hard to use. If you're getting consistent traffic and calls, the redesign should be structured around preserving everything that's working and improving what isn't. Don't fix rankings that aren't broken.

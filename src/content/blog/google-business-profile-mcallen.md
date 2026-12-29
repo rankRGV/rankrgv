@@ -31,7 +31,7 @@ Here's how to build it right.
 
 **Key takeaways**
 
-- **Primary category is the single most influential field.** It decides which searches you're even eligible to show up in, not just where you rank. A Harlingen auto body shop fixed this and started appearing for the right searches within weeks.
+- **Primary category is the single most influential field.** It decides which searches you're even eligible to show up in, not just where you rank. An auto body shop listed under the wrong category may never show for "auto body shop near me."
 - NAP (name, address, phone) needs to be identical everywhere (GBP, website, Yelp, Facebook). Even small formatting differences like "St." vs. "Street" register as discrepancies to Google.
 - Aim for steady review velocity (2 to 4 new reviews per month) and at least one new photo per week; consistency beats bursts for both.
 - Map Pack movement takes months of steady work, and nobody can honestly promise a date. Lower-competition categories and cities tend to move first.
@@ -90,7 +90,7 @@ GBP profiles with more photos get more views and more clicks. Google explicitly 
 
 Upload your cover photo (storefront, service vehicle, or your best work), your logo, photos of actual work you've done, and team photos. Use real photos of your team working in an RGV home or business, not stock photos. People can tell the difference.
 
-The habit that matters: add at least one new photo per week. Most McAllen businesses upload photos when they first set up their GBP and never add another one. That's a ranking signal left on the table, and it's one of the easiest things to stay consistent on.
+The habit that matters: add at least one new photo per week. It's easy to upload photos on day one and forget about them. A weekly photo takes a minute and shows customers you're open and working.
 
 <div class="callout">
 
@@ -116,7 +116,7 @@ Never pay for reviews. Never incentivize them with discounts. Never ask friends 
 
 ## Post Weekly Updates
 
-GBP Posts are short updates that appear on your listing: promotions, service spotlights, new offerings, community stuff you're involved in. Most businesses post once and never again. Do this weekly and you're already ahead of most of your competition in McAllen.
+GBP Posts are short updates that appear on your listing: promotions, service spotlights, new offerings, community stuff you're involved in. Post once a week so your listing always shows something current.
 
 Standard posts expire after 7 days, so the habit matters. It takes five minutes and signals to Google that your business is active. An inactive GBP ranks lower. In the RGV, where the competition is already soft, consistency is how you separate yourself.
 
@@ -142,7 +142,7 @@ Better yet: populate it yourself. Log in with a separate Google account, post th
 
 It depends on where your profile starts and what your competitors already have. SEO builds over months, not weeks, and nobody can honestly promise you a position or a date. We send a ranking report every month so you can see where you moved and where you didn't. Lower-competition categories tend to move first.
 
-The RGV market is genuinely less competitive than most Texas metros. Build the foundation now and you'll hold those positions for years.
+Some McAllen searches are easier to compete for than the same search in a bigger Texas city, and some aren't. [We published the scores](/blog/rgv-local-seo-keyword-opportunity/). Get the basics right first, then keep the profile up to date.
 
 ---
 

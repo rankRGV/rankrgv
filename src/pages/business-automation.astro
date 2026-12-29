@@ -24,12 +24,12 @@ const faqs = [
   {
     question: 'What is business automation and how does it help my RGV business?',
     answer:
-      "Business automation means setting up software systems that handle repetitive tasks automatically: things like texting a missed caller, requesting a Google review after a job, or sending a follow-up message to a lead who didn't book. For most McAllen small businesses, this means fewer leads falling through the cracks, faster response times, and more 5-star reviews: without adding staff or working longer hours.",
+      "Business automation means setting up software systems that handle repetitive tasks automatically: things like texting a missed caller, requesting a Google review after a job, or sending a follow-up message to a lead who didn't book. The goal is that every caller hears back quickly and every customer gets asked for a review, even when you are on a job.",
   },
   {
     question: "What's a missed call text-back and why do I need it?",
     answer:
-      "A missed call text-back automatically sends a text message to anyone who calls your business and doesn't get answered within seconds. <a href=\"https://hbr.org/2011/03/the-short-life-of-online-sales-leads\" class=\"text-brand-blue font-semibold hover:underline\">Harvard Business Review research</a> found the average company takes 42 hours to respond to a new lead, and only 37% respond within the first hour. If you miss a call and don't follow up within 5 minutes, most leads are gone. The text-back keeps you in the conversation even when you're busy. It's one of the fastest ROI automations we set up.",
+      "A missed call text-back automatically sends a text message to anyone who calls your business and doesn't get answered within seconds. <a href=\"https://hbr.org/2011/03/the-short-life-of-online-sales-leads\" class=\"text-brand-blue font-semibold hover:underline\">Harvard Business Review research</a> found the average company takes 42 hours to respond to a new lead, and only 37% respond within the first hour. A quick text lets the caller know you saw the call and gives them an easy way to answer.",
   },
   {
     question: 'How does automated review generation work?',
@@ -56,7 +56,7 @@ const faqs = [
 const howToSteps = [
   {
     name: 'Lead Flow Audit',
-    text: "We map exactly how leads currently come into your business (phone calls, web forms, social messages, walk-ins) and where they fall through the cracks. Most RGV businesses lose 30–50% of their leads at this stage without realizing it.",
+    text: "We map exactly how leads currently come into your business (phone calls, web forms, social messages, walk-ins) and where they fall through the cracks. You see how many calls and messages went unanswered.",
   },
   {
     name: 'Automation Design',
@@ -104,17 +104,17 @@ const schema = [
   <Hero
     badge="Business Automation · McAllen, TX"
     headline='Stop losing leads to missed calls<br /><span class="gradient-text">and slow follow-up.</span>'
-    subheadline="Every missed call is a missed customer. We set up automated systems that text back missed callers, request reviews, and follow up with leads: 24/7, automatically."
+    subheadline="We set up automated systems that text back missed callers, request reviews, and follow up with leads: 24/7, automatically."
     visualType="sms"
     secondaryCTA={{ label: 'See how it works', href: '#how-we-work' }}
   />
 
   <TrustSignals
     stats={[
-      { value: '<5 min', label: 'Automated lead response time' },
+      { value: '< 60 sec', label: 'Missed call text-back' },
       { value: '24/7', label: 'Follow-up that never sleeps' },
-      { value: '3×', label: 'Avg. increase in Google reviews' },
-      { value: '0', label: 'Leads that fall through the cracks' },
+      { value: '30 min', label: 'Training for your team' },
+      { value: '30 days', label: 'Free fixes after launch' },
     ]}
   />
 
@@ -124,16 +124,16 @@ const schema = [
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
         <div class="reveal">
           <h2 id="lead-loss" class="text-3xl sm:text-4xl font-bold text-text mb-6">
-            Most McAllen businesses are losing 30–50% of their leads without knowing it
+            What happens to the calls you miss?
           </h2>
           <p class="text-text-muted text-lg leading-relaxed mb-5">
-            A customer calls your business while you're on a job. No answer. They hang up and call your competitor. That's revenue that never showed up in your numbers, so you never see it.
+            A customer calls your business while you're on a job. No answer. They may hang up and call the next business. You might never know they were looking for you.
           </p>
           <p class="text-text-muted text-lg leading-relaxed mb-5">
-            <a href="https://hbr.org/2011/03/the-short-life-of-online-sales-leads" class="text-brand-blue font-semibold hover:underline">Harvard Business Review research</a> found the average company takes <strong>42 hours</strong> to respond to a new lead, and only 37% respond within the first hour. If a lead submits a form on your website at 9pm and you see it at 9am the next morning, they've already called three other businesses. The window is measured in minutes, not hours.
+            <a href="https://hbr.org/2011/03/the-short-life-of-online-sales-leads" class="text-brand-blue font-semibold hover:underline">Harvard Business Review research</a> found the average company takes <strong>42 hours</strong> to respond to a new lead, and only 37% respond within the first hour. If a lead submits a form on your website at 9pm and you see it at 9am the next morning, they may already have called someone else.
           </p>
           <p class="text-text-muted text-lg leading-relaxed">
-            Business automation closes these gaps permanently. Missed caller gets a text in 30 seconds. Form submission gets a follow-up email in 2 minutes. Completed job triggers a review request automatically. You stop losing business you never knew you were losing.
+            Automation covers those gaps. A missed caller gets a text in under a minute. Someone who fills out a form gets an answer right away. A finished job sends a review request. You still close the sale; the system makes sure nobody is left waiting.
           </p>
         </div>
 
@@ -142,14 +142,14 @@ const schema = [
           {[
             {
               scenario: 'Missed call, no follow-up',
-              result: 'Lead goes to competitor',
+              result: 'The caller may try someone else',
               icon: 'M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 8V5z',
-              fixed: 'Text-back sent in 30 seconds',
+              fixed: 'Text-back sent in under 60 seconds',
               bad: true,
             },
             {
               scenario: 'Form submitted at 9pm',
-              result: 'Seen next morning: too late',
+              result: 'No answer until the next morning',
               icon: 'M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z',
               fixed: 'Auto-response in 2 minutes',
               bad: true,
@@ -163,7 +163,7 @@ const schema = [
             },
             {
               scenario: 'Lead goes cold after quote',
-              result: 'Booked elsewhere',
+              result: 'Nobody checks back',
               icon: 'M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z',
               fixed: '3-touch follow-up sequence fires',
               bad: true,
@@ -206,7 +206,7 @@ const schema = [
           {
             icon: 'M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 8V5z',
             title: 'Missed Call Text-Back',
-            body: 'Anyone who calls and doesn\'t get answered receives an automatic text within 30 seconds: "Hey, we missed your call: how can we help?" Keeps you in the conversation instead of losing the lead.',
+            body: 'Anyone who calls and doesn\'t get answered receives an automatic text in under 60 seconds: "Hey, we missed your call: how can we help?" Keeps you in the conversation instead of losing the lead.',
           },
           {
             icon: 'M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z',
@@ -216,12 +216,12 @@ const schema = [
           {
             icon: 'M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z',
             title: 'Lead Follow-Up Automation',
-            body: "When a lead submits a form or sends a message, an automated sequence fires: immediate reply, 2-hour follow-up, next-day check-in. Most leads close after the 2nd or 3rd touch. We make sure those touches happen.",
+            body: "When a lead submits a form or sends a message, an automated sequence fires: immediate reply, 2-hour follow-up, next-day check-in. You decide the timing and the wording.",
           },
           {
             icon: 'M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z',
             title: 'Appointment Reminders',
-            body: '24 hours before and 1 hour before every appointment, your customer gets an automatic reminder via text. No-show rates drop significantly. Your schedule stays full.',
+            body: '24 hours before and 1 hour before every appointment, your customer gets an automatic reminder via text. It helps people remember, or tell you early if plans change.',
           },
           {
             icon: 'M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z',

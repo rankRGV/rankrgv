@@ -9,7 +9,7 @@ targetKeyword: "law firm SEO McAllen"
 draft: false
 faqs:
   - question: "What's the most important thing a small law firm in McAllen can do for local SEO?"
-    answer: "Fix your GBP primary category to match your primary practice area, and start a systematic review request process. Those two changes alone will separate you from most local competitors who have neither set up correctly."
+    answer: "Fix your GBP primary category to match your primary practice area, and start a systematic review request process. Start with those two, because everything else builds on them."
   - question: "Does a law firm need a separate page for every practice area?"
     answer: "Yes, if you want to rank for multiple practice areas. A single services page can't compete for \"personal injury attorney McAllen\" and \"immigration lawyer McAllen\" and \"criminal defense Edinburg\" simultaneously. Dedicated pages are the structure that makes multi-practice-area ranking possible."
   - question: "Should law firm content be in Spanish?"
@@ -110,7 +110,7 @@ Consistent velocity matters more than volume. A firm that gets 3 reviews a month
 ## Frequently Asked Questions
 
 **What's the most important thing a small law firm in McAllen can do for local SEO?**
-Fix your GBP primary category to match your primary practice area, and start a systematic review request process. Those two changes alone will separate you from most local competitors who have neither set up correctly.
+Fix your GBP primary category to match your primary practice area, and start a systematic review request process. Start with those two, because everything else builds on them.
 
 **Does a law firm need a separate page for every practice area?**
 Yes, if you want to rank for multiple practice areas. A single services page can't compete for "personal injury attorney McAllen" and "immigration lawyer McAllen" and "criminal defense Edinburg" simultaneously. Dedicated pages are the structure that makes multi-practice-area ranking possible.

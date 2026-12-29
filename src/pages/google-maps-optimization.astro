@@ -43,7 +43,7 @@ const faqs = [
   {
     question: 'How long does it take to get into the Google Map Pack in McAllen?',
     answer:
-      "There is no fixed timeline, and we do not promise a Map Pack position. It depends on your category's competition level, how complete your Google Business Profile is today, how many reviews you have vs. competitors, and your website's current technical health. We assess all of these in a free audit before giving you a realistic timeline.",
+      "There is no fixed timeline, and we do not promise a Map Pack position. It depends on your category's competition level, how complete your Google Business Profile is today, how many reviews you have vs. competitors, and your website's current technical health. We assess all of these in a free audit and tell you how hard it looks.",
   },
   {
     question: 'Why does my business show up in Google Maps for some searches but not others?',
@@ -53,7 +53,7 @@ const faqs = [
   {
     question: 'What is a Google Business Profile and why does it matter for local rankings?',
     answer:
-      "A Google Business Profile (GBP, formerly Google My Business) is the free business listing that powers your appearance in Google Maps and the local Map Pack. It includes your business name, category, phone number, website, hours, photos, reviews, and service areas. It's the single most important factor in local Map Pack rankings. Most RGV businesses have a GBP that is incomplete, in the wrong category, or missing key information, which directly suppresses their rankings even when their website is solid.",
+      "A Google Business Profile (GBP, formerly Google My Business) is the free business listing that powers your appearance in Google Maps and the local Map Pack. It includes your business name, category, phone number, website, hours, photos, reviews, and service areas. It is what customers see in the Map Pack. A wrong category or missing details can keep it from showing for the right searches, even when your website is solid.",
   },
   {
     question: 'Do I need a physical address to show up on Google Maps?',
@@ -70,7 +70,7 @@ const faqs = [
 const howToSteps = [
   {
     name: 'Google Business Profile Audit',
-    text: 'We audit your current GBP setup: business category accuracy, service area configuration, photo quality and quantity, Q&A completeness, post frequency, and the backend signals Google uses to determine Map Pack eligibility. Most profiles we see are missing 3–5 critical signals.',
+    text: 'We audit your current GBP setup: business category accuracy, service area configuration, photo quality and quantity, Q&A completeness, post frequency, and the backend signals Google uses to determine Map Pack eligibility. You get a list of what is missing and what to fix first.',
   },
   {
     name: 'Category & Service Area Optimization',
@@ -90,7 +90,7 @@ const howToSteps = [
   },
   {
     name: 'Monthly Monitoring & Push',
-    text: 'We track your Map Pack position for every target keyword monthly and keep applying the signals that move rankings: fresh GBP posts, new photos, review growth, and any algorithm-specific adjustments. Rankings compound: we keep pushing.',
+    text: 'We track your Map Pack position for every target keyword monthly and keep applying the signals that move rankings: fresh GBP posts, new photos, review growth, and any algorithm-specific adjustments. The report shows what moved and what didn\'t.',
   },
 ];
 
@@ -117,8 +117,8 @@ const schema = [
 <ServiceLayout service={serviceData} schema={schema}>
   <Hero
     badge="Google Map Pack · McAllen & the RGV"
-    headline='Three spots. Most of the calls.<br /><span class="gradient-text">Here’s how the Map Pack works.</span>'
-    subheadline="The Map Pack is the block of three listings at the top of local searches in McAllen. Getting in isn't luck. Google weighs a specific set of signals, and we fix them."
+    headline='Three spots at the top.<br /><span class="gradient-text">Here’s how the Map Pack works.</span>'
+    subheadline="The Map Pack is the block of three listings at the top of local searches in McAllen. Google looks at how well your listing matches the search, how close you are and how well known you are. We work on the parts you can control."
     secondaryCTA={{ label: 'See how it works', href: '#how-we-work' }}
     mockupQuery="best dentist near mcallen tx"
     mockupCategory="Dentist · McAllen, TX"
@@ -142,16 +142,16 @@ const schema = [
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
         <div class="reveal">
           <h2 id="what-is-map-pack" class="text-3xl sm:text-4xl font-bold text-text mb-6">
-            What is the Google Map Pack, and why is it everything?
+            What is the Google Map Pack, and why does it matter?
           </h2>
           <p class="text-text-muted text-lg leading-relaxed mb-6">
-            The <strong>Google Map Pack</strong> is the block of 3 local business listings that appears at the top of Google search results for local queries: above all organic results, above paid ads on mobile, above everything. It includes a map, business name, star rating, phone number, and address or service area.
+            The <strong>Google Map Pack</strong> is the block of 3 local business listings that appears at the top of Google search results for local queries: often above the regular results. It includes a map, business name, star rating, phone number, and address or service area.
           </p>
           <p class="text-text-muted text-lg leading-relaxed mb-6">
             <a href="https://firstpagesage.com/reports/google-click-through-rates-ctrs-by-ranking-position/" class="text-brand-blue underline">First Page Sage's September 2026 U.S. report</a> found the three Map Pack listings had an average click-through rate of 13.1%. In the same report, the local pack and Google Business Profile received 8.6% of discovery clicks in 2026.
           </p>
           <p class="text-text-muted text-lg leading-relaxed">
-            In the RGV, most Map Pack positions are held by businesses that haven't actively optimized anything. They're ranking on age and proximity alone, not because they're the best option. A properly optimized profile can compete for those spots.
+            Search for your own service and look at the three businesses in the box. Compare their reviews, photos, hours and services with yours. That tells you more about your market than any general claim could.
           </p>
         </div>
 
@@ -210,7 +210,7 @@ const schema = [
           What we optimize in your Google Business Profile
         </h2>
         <p class="text-text-muted text-lg reveal reveal-delay-1">
-          Your GBP is the most important ranking factor in local search, and most McAllen profiles are leaving rankings on the table.
+          These are the parts of your listing we check and keep up to date.
         </p>
       </div>
 
@@ -262,8 +262,8 @@ const schema = [
   </section>
 
   <HowWeWork
-    headline="How we get your business into the Google Map Pack"
-    subheadline="A proven process built for RGV businesses: from audit to monthly report."
+    headline="How we work on your Map Pack visibility"
+    subheadline="Step by step, from audit to monthly report."
     steps={howToSteps.map((s, i) => ({
       number: String(i + 1).padStart(2, '0'),
       title: s.name,
@@ -276,29 +276,29 @@ const schema = [
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl mx-auto">
         <h2 id="why-missing" class="text-3xl sm:text-4xl font-bold text-text mb-6 reveal">
-          Why most McAllen businesses don't show up on Google Maps
+          Why a business might not show up on Google Maps
         </h2>
         <div class="space-y-5 text-text-muted text-lg leading-relaxed">
           <p class="reveal reveal-delay-1">
-            We audit Google Business Profiles for McAllen businesses every week. The same five problems show up every time: wrong primary category, missing service areas, no photos posted in the past 6 months, fewer than 10 reviews, and a website that doesn't mention the city once in its content.
+            When we audit a listing, we check five things first: the main category, the service areas, how recent the photos are, the number of reviews, and whether the website says which cities you serve.
           </p>
           <p class="reveal reveal-delay-2">
-            Each of these is a ranking suppressor. Each one is fixable. And because most businesses in the RGV have all five, fixing even a few moves you ahead of competitors who haven't touched their profile in years.
+            All five can be fixed, and some take a few minutes. Reviews take longer, because they have to come from real customers.
           </p>
           <p class="reveal reveal-delay-3">
-            The Map Pack is not a lottery. It's an optimization competition, and in most McAllen, Brownsville, and Edinburg categories, the bar to clear is remarkably low. The businesses that optimize now will own these positions for years.
+            Distance is the part nobody can change. Google shows different results depending on where the person is standing, so you may show up in one part of McAllen and not in another. We track that on a map.
           </p>
         </div>
 
         <!-- Common GBP problems -->
         <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-4 reveal reveal-delay-4">
           {[
-            { problem: 'Wrong primary GBP category', impact: 'Invisible for main keyword searches' },
-            { problem: 'Service areas not configured', impact: "Can't rank in cities you serve" },
-            { problem: 'Fewer than 10 Google reviews', impact: 'Outranked by less qualified competitors' },
-            { problem: 'No photos posted in 6+ months', impact: 'Signals inactive business to Google' },
-            { problem: 'Inconsistent NAP across directories', impact: 'Confuses Google, suppresses ranking' },
-            { problem: 'Website never mentions city name', impact: 'No location signal for Maps algorithm' },
+            { problem: 'Wrong primary GBP category', impact: 'May not show for your main service' },
+            { problem: 'Service areas not configured', impact: "Google doesn't know which cities you cover" },
+            { problem: 'Fewer than 10 Google reviews', impact: 'Customers have little to go on' },
+            { problem: 'No photos posted in 6+ months', impact: 'Customers may wonder if you are still open' },
+            { problem: 'Inconsistent NAP across directories', impact: 'Customers may call the wrong number' },
+            { problem: 'Website never mentions city name', impact: 'Harder to tell where you work' },
           ].map(({ problem, impact }) => (
             <div class="bg-bg-surface rounded-xl p-4 border border-border">
               <div class="flex items-start gap-3">

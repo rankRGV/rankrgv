@@ -57,19 +57,19 @@ Home service and dental searches are lower in McAllen, sometimes by a lot. Plumb
 
 The RGV has historically been underserved by digital marketing. Most of the established local businesses here built their customer base on word of mouth and relationships, not Google. The agencies that existed were focused on basic website builds and social media, not technical SEO. And national SEO firms almost never target markets this size.
 
-The result: the businesses that do show up at the top of local searches in McAllen and Edinburg often got there almost by accident. They claimed their GBP, their website isn't completely broken, and there was nobody else in the category trying harder. That's the baseline you're competing against.
+The result: in the easier categories, a complete Google profile and a clear website can be enough to compete. Look at who shows up for your service and see how much they've done.
 
 This is not a criticism of those businesses. It's context for what's available right now.
 
-## The Window Won't Stay Open Forever
+## Will It Get Harder?
 
-This is the part worth paying attention to.
+Probably, in some categories.
 
 The Valley is growing. Cross-border commerce, healthcare expansion, the semiconductor manufacturing announcements, population growth in Mission and Pharr: the economic activity coming into the RGV over the next several years is the kind of thing that attracts investment, attracts businesses, and eventually attracts people who know how to compete online.
 
 Rankings you earn tend to keep paying off in a way most other marketing doesn't. A page that reaches the top for a high-intent keyword in McAllen keeps bringing calls without a per-click cost, as long as you keep it maintained.
 
-The businesses that wait will be competing against an established field instead of an open one.
+Nobody can say when or by how much. The work you do now still counts later, as long as you keep it up.
 
 <div class="callout">
 
@@ -79,7 +79,7 @@ The businesses that wait will be competing against an established field instead 
 
 ## What "Taking Advantage" Actually Looks Like
 
-It doesn't require a massive budget or a team. For most RGV businesses, the path from zero to first-page rankings runs through three things done consistently.
+It doesn't require a massive budget or a team. For most RGV businesses, it comes down to three things done consistently.
 
 First, your [Google Business Profile](/increase-call-plan/) needs to be complete and active. The right primary category, current photos added weekly, a steady stream of reviews, and responses to every review. This is your fastest path to [Map Pack visibility](/blog/how-to-rank-google-maps-mcallen/).
 

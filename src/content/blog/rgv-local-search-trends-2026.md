@@ -13,14 +13,14 @@ faqs:
   - question: "Will AI eventually replace the Google Map Pack?"
     answer: "Google has been consistent about keeping local business results separate from AI Overviews. The map pack is a commerce-driven product. It generates significant ad revenue through Local Service Ads and drives business discovery. There's no sign Google intends to collapse it into an AI answer."
   - question: "What's the single biggest opportunity in the RGV local search market right now?"
-    answer: "Spanish-language optimization for the map pack and organic results. Most businesses haven't done it. The searches have real volume. The competition is low. For any business where a Spanish-speaking customer base is relevant (which is most businesses in the Valley), this is the lowest-effort, highest-ceiling move available in 2026."
+    answer: "Spanish-language optimization for the map pack and organic results. If you have Spanish-speaking customers, adding Spanish to your profile and main pages is one of the simplest changes you can make. Check the search numbers for your service first."
   - question: "How have the search trends changed for the restaurant and retail sector in the RGV?"
     answer: "Both sectors are seeing more of their search traffic come through Google Maps directly, not through a Google search that leads to a website. Customers are discovering restaurants and retail by browsing Maps for categories near them. This makes GBP photos, hours accuracy, and menu completeness more important than a restaurant or retail website for initial discovery."
   - question: "What should an RGV business prioritize if they can only focus on one thing?"
-    answer: "Their Google Business Profile. Complete it, photograph it, respond to every review, post on it weekly, and keep the hours and attributes updated. That single asset drives more inbound calls and direction requests for most local businesses than their website, their social media, and any paid advertising combined."
+    answer: "Their Google Business Profile. Complete it, photograph it, respond to every review, post on it weekly, and keep the hours and attributes updated. It's free, and it's often the first thing a customer sees."
 ---
 
-The way Valley residents find local businesses has shifted more in the past 18 months than in the previous several years combined. Some of the changes are subtle: adjustments to how Google weighs certain signals. Others are visible to anyone paying attention: AI answers appearing above traditional results, voice search behavior changing in bilingual households, and the [map pack](/google-maps-optimization/) becoming more competitive in cities that used to be wide open.
+The way Valley residents find local businesses has shifted more in the past 18 months than in the previous several years combined. Some of the changes are subtle: adjustments to how Google weighs certain signals. Others are visible to anyone paying attention: AI answers appearing above traditional results, voice search behavior changing in bilingual households, and the [map pack](/google-maps-optimization/) becoming more competitive in more Valley cities.
 
 Here's what actually changed in 2026 and what it means for businesses in McAllen, Mission, Edinburg, Harlingen, and [Brownsville](/service-areas/brownsville/) heading into the back half of the year, and how it factors into our [local SEO service](/local-seo/).
 
@@ -49,7 +49,7 @@ Voice search use in the Rio Grande Valley is growing faster than in most other U
 
 The difference between voice search and typed search is primarily format. Voice searches are conversational and longer. "Good HVAC company near me that's open on Saturdays" is a voice search. "HVAC McAllen" is a typed search. The GBP attributes (hours, specialties, language support) play a bigger role in voice search results because those are the fields Google reads to answer conversational questions.
 
-For most Valley businesses, adding Spanish to the [GBP description](/increase-call-plan/) and turning on relevant attributes is still the lowest-effort, highest-impact move available for voice search optimization. Most businesses still haven't done it.
+For most Valley businesses, adding Spanish to the [GBP description](/increase-call-plan/) and turning on relevant attributes is still the lowest-effort, highest-impact move available for voice search optimization. It takes a few minutes.
 
 ## The Map Pack Is Getting More Competitive in Edinburg and Mission
 
@@ -91,7 +91,7 @@ The fundamentals haven't changed and aren't going to. Address proximity still dr
 
 All of the algorithm shifts and AI changes happening at the top of the results page make the local map pack more valuable, not less, because it's the part of local search that AI Overviews haven't replaced. If anything, the businesses that own the map pack in their city are in a stronger position in 2026 than they were in 2024.
 
-The gap between businesses doing the basics well and businesses ignoring them is also wider than it's ever been. The Valley market has gotten more competitive, but it's still a market where doing the basics correctly puts you ahead of most of your competitors. That window is closing as more businesses wake up to what local SEO can do for them.
+The gap between businesses doing the basics well and businesses ignoring them is also wider than it's ever been. The Valley market has gotten more competitive, so the basics matter more, and they need to be kept up.
 
 ---
 
@@ -104,10 +104,10 @@ Yes, arguably more than ever. AI Overviews are affecting informational search tr
 Google has been consistent about keeping local business results separate from AI Overviews. The map pack is a commerce-driven product. It generates significant ad revenue through Local Service Ads and drives business discovery. There's no sign Google intends to collapse it into an AI answer.
 
 **What's the single biggest opportunity in the RGV local search market right now?**
-Spanish-language optimization for the map pack and organic results. Most businesses haven't done it. The searches have real volume. The competition is low. For any business where a Spanish-speaking customer base is relevant (which is most businesses in the Valley), this is the lowest-effort, highest-ceiling move available in 2026.
+Spanish-language optimization for the map pack and organic results. If you have Spanish-speaking customers, adding Spanish to your profile and main pages is one of the simplest changes you can make. Check the search numbers for your service first.
 
 **How have the search trends changed for the restaurant and retail sector in the RGV?**
 Both sectors are seeing more of their search traffic come through Google Maps directly, not through a Google search that leads to a website. Customers are discovering restaurants and retail by browsing Maps for categories near them. This makes GBP photos, hours accuracy, and menu completeness more important than a restaurant or retail website for initial discovery.
 
 **What should an RGV business prioritize if they can only focus on one thing?**
-Their Google Business Profile. Complete it, photograph it, respond to every review, post on it weekly, and keep the hours and attributes updated. That single asset drives more inbound calls and direction requests for most local businesses than their website, their social media, and any paid advertising combined.
+Their Google Business Profile. Complete it, photograph it, respond to every review, post on it weekly, and keep the hours and attributes updated. It's free, and it's often the first thing a customer sees.

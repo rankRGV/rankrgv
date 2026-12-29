@@ -16,9 +16,9 @@ faqs:
   - question: "What keywords should an RGV electrician prioritize first?"
     answer: "Start with your city + \"electrician\" (\"electrician McAllen TX,\" \"electrician Edinburg TX\") and your city + your highest-value service (\"panel upgrade McAllen,\" \"generator installation Harlingen\"). These have commercial intent and enough volume to produce consistent leads."
   - question: "How important are Google reviews for electricians in the Valley?"
-    answer: "Very. Google says review count and rating are part of how it ranks local results. There's no fixed target. The businesses that dominate are simply ahead of their specific competitors. The real consumer-trust floor is 20 reviews (47% won't consider a business below it, per BrightLocal 2026). Check your top 3 competitors and beat them, and request reviews immediately after every job. Not a day later, right then."
+    answer: "Very. Google says review count and rating are part of how it ranks local results. There's no fixed target. What matters is how you compare with the electricians showing up above you. The real consumer-trust floor is 20 reviews (47% won't consider a business below it, per BrightLocal 2026). Check your top 3 competitors and beat them, and request reviews immediately after every job. Not a day later, right then."
   - question: "Should I run Google Ads while building organic rankings?"
-    answer: "Yes, especially if you need leads now. Google Local Services Ads are particularly effective for electricians because they're pay-per-call and include a \"Google Guaranteed\" badge. Running LSAs while building organic rankings gives you immediate visibility and data on which keywords convert best."
+    answer: "Yes, especially if you need leads now. Google Local Services Ads are particularly effective for electricians because they're pay-per-call and include a \"Google Verified\" badge. Running LSAs while building organic rankings gives you immediate visibility and data on which keywords convert best."
 ---
 
 Electricians in the Rio Grande Valley have a visibility problem that has nothing to do with their work. The searches that drive the most valuable calls ("electrician near me," "electrician McAllen TX," "electrical panel upgrade Edinburg") get searched every day, and a lot of local electricians still don't show up for them. Usually that's because nobody has done the basic work yet.
@@ -46,7 +46,7 @@ This is different from a business where someone spends a week comparing options.
 
 Not all electrical searches are equal. Three categories produce the majority of inbound work in the RGV market.
 
-**Emergency and repair calls.** "Electrician near me," "electrical repair McAllen," "no power Edinburg TX." These are the highest-converting searches in the category. Someone in the dark or worried about a safety hazard is calling the first credible result they see. Ranking in positions 1 through 3 for these searches will directly show up in your call volume within weeks of achieving it.
+**Emergency and repair calls.** "Electrician near me," "electrical repair McAllen," "no power Edinburg TX." These are the highest-converting searches in the category. Someone in the dark or worried about a safety hazard is calling the first credible result they see. Showing up near the top for these searches puts you in front of people who need help right now.
 
 **Project and installation searches.** "Electrical panel upgrade McAllen," "generator installation RGV," "EV charger installation Harlingen." These have a longer decision cycle (customers might call two or three electricians), but the job value is much higher. A panel upgrade or whole-home generator installation in the Valley typically runs $3,000 to $10,000+. These searches are worth targeting specifically with dedicated service pages.
 
@@ -56,7 +56,7 @@ Not all electrical searches are equal. Three categories produce the majority of 
 
 Your GBP controls your map pack ranking, and for electricians in the RGV, the map pack is where the job gets won or lost. Set your primary category to "Electrician." Not a variation, the exact category used by the top map pack listings for your highest-value keyword. Then add every specific service you offer to your service list.
 
-Most RGV electricians list their primary category and nothing else, which means they only compete for the broadest "electrician" search. A service list with panel upgrades, outlet installation, ceiling fan installation, generator installation, EV charger installation, outdoor lighting, and commercial electrical makes you eligible for all of those specific searches.
+If you list only your primary category, you mostly compete for the broadest "electrician" search. A service list with panel upgrades, outlet installation, ceiling fan installation, generator installation, EV charger installation, outdoor lighting, and commercial electrical makes you eligible for all of those specific searches.
 
 Response time on reviews matters too. Respond to every review within 24 hours, and respond in Spanish when the review is in Spanish. That response copy is indexed by Google and contributes to your Spanish-language search relevance.
 
@@ -102,10 +102,10 @@ You can appear in the map pack with only a GBP, but a website helps you hold you
 Start with your city + "electrician" ("electrician McAllen TX," "electrician Edinburg TX") and your city + your highest-value service ("panel upgrade McAllen," "generator installation Harlingen"). These have commercial intent and enough volume to produce consistent leads.
 
 **How important are Google reviews for electricians in the Valley?**
-Very. [Google says](https://support.google.com/business/answer/7091) review count and rating are part of how it ranks local results. There's no fixed target. The businesses that dominate are simply ahead of their specific competitors. The real consumer-trust floor is 20 reviews ([47% won't consider a business below it](https://www.brightlocal.com/research/local-consumer-review-survey/), BrightLocal 2026). Check your top 3 competitors and beat them, and request reviews immediately after every job. Not a day later, right then.
+Very. [Google says](https://support.google.com/business/answer/7091) review count and rating are part of how it ranks local results. There's no fixed target. What matters is how you compare with the electricians showing up above you. The real consumer-trust floor is 20 reviews ([47% won't consider a business below it](https://www.brightlocal.com/research/local-consumer-review-survey/), BrightLocal 2026). Check your top 3 competitors and beat them, and request reviews immediately after every job. Not a day later, right then.
 
 **Should I run Google Ads while building organic rankings?**
-Yes, especially if you need leads now. Google Local Services Ads are particularly effective for electricians because they're pay-per-call and include a "Google Guaranteed" badge. Running LSAs while building organic rankings gives you immediate visibility and data on which keywords convert best.
+Yes, especially if you need leads now. Google Local Services Ads are particularly effective for electricians because they're pay-per-call and include a "Google Verified" badge. Running LSAs while building organic rankings gives you immediate visibility and data on which keywords convert best.
 
 ---
 

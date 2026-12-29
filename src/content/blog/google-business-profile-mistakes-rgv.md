@@ -1,6 +1,6 @@
 ---
 title: "7 Google Business Profile Mistakes Costing You Calls"
-description: "Most McAllen businesses have a Google Business Profile, but most have it set up wrong. Here are the 7 mistakes we see most often, and how to fix them fast."
+description: "Seven Google Business Profile mistakes that can cost a McAllen business calls, and how to fix each one."
 pubDate: 2026-04-14
 updatedDate: 2026-09-23
 author: "Eddie Urbano"
@@ -32,7 +32,7 @@ Here are the seven we see most often, and what to do about each one.
 
 **Key takeaways**
 
-- **Wrong primary category is the most common and most damaging mistake.** It decides whether you show up at all, not just where you rank. A Mission law firm switched from "Law Firm" to "Personal Injury Attorney" and saw movement within three weeks.
+- **Wrong primary category is the most common and most damaging mistake.** It decides whether you show up at all, not just where you rank. A personal injury firm listed only as "Law Firm" is a common example.
 - Keyword-stuffing your business name (adding location or service terms to your legal name) violates Google's terms and is one of the most common suspension triggers.
 - Google says more reviews and positive ratings can help local ranking. Ask every customer, steadily. Target 2 to 4 new reviews per month instead of a burst of 20 all at once.
 - Inactive profiles (no new photos, no posts, no recent reviews) get quietly deprioritized. Weekly photos and posts are the easiest way to signal your business is active.
@@ -45,7 +45,7 @@ This is the single most impactful mistake on this list, and it's also the most c
 
 Your primary category is a big part of what Google calls [relevance](https://support.google.com/business/answer/7091): how well your profile matches what someone is searching for. It can decide if you show up at all. Get it wrong and you're invisible to the exact people looking for your services, no matter how good everything else looks.
 
-We audited a Mission law firm that had set their primary category to "Law Firm." Reasonable choice, right? Except their main revenue came from personal injury cases, and they weren't showing up for "personal injury attorney Mission TX" or "car accident lawyer McAllen," the searches that actually bring in clients. Switching the primary category to "Personal Injury Attorney" and keeping "Law Firm" as a secondary took three weeks to show meaningful movement. The searches they'd been invisible for started showing the profile.
+Say a Mission law firm sets its primary category to "Law Firm." Reasonable choice, right? But if most of its work is personal injury, "Personal Injury Attorney" matches what those clients type: "personal injury attorney Mission TX" or "car accident lawyer McAllen." The better setup is the specific category first, with "Law Firm" as a secondary.
 
 The rule: your primary category should be the most specific description of your most important service, not a broad bucket. "Family Dentist" beats "Dentist." "Roofing Contractor" beats "Contractor." "HVAC Contractor" beats "Home Services." Start typing your business type into the GBP category field and use the closest match in Google's exact language, not yours.
 
@@ -65,7 +65,7 @@ Your name in GBP should be exactly what's on your business card, your invoices, 
 
 ## Mistake #3: Not Asking for Reviews
 
-Here's what most McAllen business owners believe about reviews: you get them when happy customers leave them on their own.
+It's easy to think reviews just happen: happy customers leave them on their own.
 
 That's not how it works. Satisfied customers go back to their day. The ones motivated to write something unprompted are disproportionately the unhappy ones. If you're not actively asking for reviews, your profile is being quietly pulled toward a skewed picture of your business, and it's not a flattering one.
 
@@ -119,13 +119,13 @@ Audit these sources and make sure your business name, phone number, and address 
 
 A Google Business Profile isn't a set-it-and-forget-it tool. Google says [businesses with complete and accurate info](https://support.google.com/business/answer/7091) are more likely to show up in local results. Hours, photos and services that go stale stop being accurate.
 
-What "inactive" means in practice: no new photos added in months, no GBP posts in weeks, no recent reviews, no updates to hours or services. A profile like that is telling Google you've stopped paying attention. Google responds by ranking you lower.
+What "inactive" means in practice: no new photos added in months, no GBP posts in weeks, no recent reviews, no updates to hours or services. A profile like that is telling Google you've stopped paying attention. Customers notice too, and may wonder if you're still open.
 
-GBP Posts are the easiest way to signal that your business is alive and active. These are short updates (a service spotlight, a seasonal promotion, a community announcement) that appear directly on your listing. They expire after seven days, which means the only way to keep them fresh is to post weekly. Most McAllen businesses post once when they first discover the feature and then forget about it. That's easy differentiation.
+GBP Posts are the easiest way to signal that your business is alive and active. These are short updates (a service spotlight, a seasonal promotion, a community announcement) that appear directly on your listing. They expire after seven days, which means the only way to keep them fresh is to post weekly. Put it on the calendar so it doesn't get forgotten.
 
 Beyond posts: update your holiday hours when holidays approach. Add new services when you expand. Respond to questions in the Q&A section. Swap in a new photo when something noteworthy happens at your business. Thirty minutes per month of active GBP maintenance is enough to signal to Google that your business is operating normally.
 
-In the RGV, where the baseline level of optimization is still genuinely low across most categories, consistency is the competitive advantage. The businesses ranking at the top of the Map Pack in McAllen, Edinburg, and Brownsville aren't doing anything complicated. They built the foundation and didn't stop.
+None of this is complicated. Build the foundation, then keep it up: photos, posts, reviews and correct hours.
 
 ---
 

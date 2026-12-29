@@ -87,7 +87,7 @@ Month two and three should be on-page work: location-specific service pages on y
 
 After that, your monthly ranking report should show which way things are going for your core search terms. If the foundation is solid and reviews keep coming in, you're looking for a clear trend, not top 3 for everything.
 
-That's not a guarantee. Every market and category is different. But it is a reasonable expectation for what consistent, competent work produces in the RGV.
+That's not a guarantee. Every market and category is different. It is a fair way to check whether the work is being done.
 
 ## The Honest Conflict of Interest Disclosure
 

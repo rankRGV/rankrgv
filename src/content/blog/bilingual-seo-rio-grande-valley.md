@@ -16,7 +16,7 @@ faqs:
   - question: "Should I use formal or informal Spanish for my business content?"
     answer: "In the Rio Grande Valley, the default is warm but professional. Usted in service contexts where you're addressing potential clients. Natural conversational phrasing, not translated corporate language. The goal is to sound like someone who grew up in the Valley, not like a national brand that hired a translator."
   - question: "What Spanish keywords are worth targeting in McAllen?"
-    answer: "Service-based searches with city names tend to have the most intent. \"Plomero en McAllen,\" \"dentista cerca de mí McAllen,\" \"abogado de accidentes Edinburg.\" Whatever your service is, there's a Spanish version of that local search with almost no optimized competition. Most businesses haven't touched it."
+    answer: "Service-based searches with city names tend to have the most intent. \"Plomero en McAllen,\" \"dentista cerca de mí McAllen,\" \"abogado de accidentes Edinburg.\" Whatever your service is, there's a Spanish version of that local search. Check how many people use it before you build a page for it."
   - question: "Can my English-language website rank for Spanish searches?"
     answer: "It can pick up some Spanish traffic through Google's language understanding, but a page written in English will rarely outrank a page written in Spanish for a Spanish query. The highest-leverage move is native Spanish content on your GBP and at least one key service page."
 ---
@@ -31,7 +31,7 @@ That switching behavior is what makes bilingual SEO in the Valley genuinely diff
 
 - Hidalgo County is over 80% Spanish spoken at home, and search behavior actually switches by language: English searches tend to be research-oriented, Spanish searches tend to be direct and intent-driven ("cerca de mí").
 - Google reads bilingual signals across your whole presence: GBP description, review responses, and service page content, not just a separate Spanish website.
-- **Review responses are the highest-leverage, lowest-effort move**: a McAllen dental office started showing up for Spanish searches simply by responding to existing reviews in Spanish, with no new pages built.
+- **Answer Spanish reviews in Spanish.** It takes a minute, and it shows Spanish-speaking customers that you can help them.
 - Native Spanish content outranks auto-translated or machine-translated content, even when it's much shorter. Google and Valley readers can both tell the difference.
 
 </div>
@@ -50,13 +50,13 @@ Google identifies the language of a search query and tries to serve matching con
 
 Here's where it gets interesting for Valley businesses: Google doesn't require you to have a completely separate Spanish website. It reads bilingual signals across your whole presence. Your Google Business Profile description in Spanish matters. Reviews written in Spanish, and your responses to them, matter. Spanish keywords appearing naturally on your service pages matter.
 
-[A McAllen dental office](/blog/local-seo-healthcare-rgv/) started responding to reviews in Spanish. They'd been getting them for years and responding only in English. Within a couple months, they started showing up for Spanish-language searches they'd been invisible for. No new pages built, no new content. Just matching the language of the conversation already happening on their profile.
+If customers already leave you reviews in Spanish, answer them in Spanish. A [dental office](/blog/local-seo-healthcare-rgv/) that replies only in English misses an easy chance to show Spanish-speaking patients they're welcome. You don't need new pages for this. You're matching the language of a conversation that is already on your profile.
 
 ## The Near Me Problem
 
 "Near me" searches are among the most common local searches Google processes. The Spanish equivalent, "cerca de mí," works the same way, but very few Valley businesses have optimized for it.
 
-Adding "cerca de mí" or Spanish city-specific terms to your GBP services list and description doesn't look strange to English-speaking visitors. It tells Google your profile is relevant to Spanish-language local searches. In the RGV, that's a real competitive gap most businesses have left completely open.
+Adding "cerca de mí" or Spanish city-specific terms to your GBP services list and description doesn't look strange to English-speaking visitors. It tells Google your profile is relevant to Spanish-language local searches. It takes a few minutes and costs nothing.
 
 The businesses we see holding strong map pack positions for both English and Spanish searches share a pattern: their GBP description includes both languages naturally, their posts mix languages, and they respond to reviews in whatever language the review was written in.
 
@@ -104,7 +104,7 @@ It's a ranking signal because it tells Google your business is relevant to Spani
 In the Rio Grande Valley, the default is warm but professional. Usted in service contexts where you're addressing potential clients. Natural conversational phrasing, not translated corporate language. The goal is to sound like someone who grew up in the Valley, not like a national brand that hired a translator.
 
 **What Spanish keywords are worth targeting in McAllen?**
-Service-based searches with city names tend to have the most intent. "Plomero en McAllen," "dentista cerca de mí McAllen," "abogado de accidentes Edinburg." Whatever your service is, there's a Spanish version of that local search with almost no optimized competition. Most businesses haven't touched it.
+Service-based searches with city names tend to have the most intent. "Plomero en McAllen," "dentista cerca de mí McAllen," "abogado de accidentes Edinburg." Whatever your service is, there's a Spanish version of that local search. Check how many people use it before you build a page for it.
 
 **Can my English-language website rank for Spanish searches?**
 It can pick up some Spanish traffic through Google's language understanding, but a page written in English will rarely outrank a page written in Spanish for a Spanish query. The highest-leverage move is native Spanish content on your GBP and at least one key service page.

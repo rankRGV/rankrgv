@@ -28,7 +28,7 @@ There's no magic switch for Google Maps ranking, and nobody can honestly promise
 
 - Ranking happens in stages: setup, Google reading your profile, first appearances, building authority, then competing for the top 3. How fast you move through them depends on your category, your city and your competitors.
 - **Proximity matters more than almost anything else.** An address physically inside your target city moves faster than a service address far from it.
-- Most RGV businesses see the biggest advantage not from what they do but from what neglected competitors *aren't* doing. Profiles untouched for years are common.
+- Look at the three businesses above you. If their profiles are old or half filled in, steady work on yours counts for more.
 - Highly competitive categories (personal injury law, insurance) and profiles that sat neglected for years can stretch the timeline a lot.
 
 </div>
@@ -49,7 +49,7 @@ Google starts matching your address, category and services to what people search
 
 ### Stage 3: first real movement
 
-This is where most businesses start seeing something real: map pack appearances for moderate-competition terms, more direction requests and website clicks, and your first reviews adding up. If you're still not appearing anywhere in local results after a couple of months, check three things: did verification actually complete, is your NAP consistent everywhere, and is your category genuinely this competitive.
+At this stage you may start seeing: map pack appearances for moderate-competition terms, more direction requests and website clicks, and your first reviews adding up. If you're still not appearing anywhere in local results after a couple of months, check three things: did verification actually complete, is your NAP consistent everywhere, and is your category genuinely this competitive.
 
 ### Stage 4: building authority
 

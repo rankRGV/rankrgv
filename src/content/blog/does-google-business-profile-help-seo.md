@@ -31,7 +31,7 @@ Google Business Profile doesn't boost your website's organic rankings. Rankings 
 **Key takeaways**
 
 - GBP doesn't directly boost organic rankings. The map pack and local finder run on a separate algorithm where GBP optimization and proximity are the primary signals, not website quality or backlinks.
-- It's still the highest-ROI local marketing asset most RGV businesses have: it's free, it's the first thing customers see on "near me" searches, and a properly built profile can outrank competitors spending real money on ads.
+- It's free, and it's one of the first things customers see on "near me" searches.
 - Indirect organic benefits do exist: NAP consistency, referral traffic, branded search volume, and click-through behavior all feed back into your website's own rankings.
 - The single most common profile-killer is the **wrong primary category**, since it decides whether you qualify for a search at all, not just where you land once you do.
 
@@ -39,7 +39,7 @@ Google Business Profile doesn't boost your website's organic rankings. Rankings 
 
 ## The short answer
 
-GBP isn't a regular organic SEO signal. But it's the single highest-ROI local marketing asset most businesses have. It's free, it's the first thing customers see when they search "near me," and in a market like the Rio Grande Valley, a properly built profile can outrank competitors who are spending real money on ads.
+GBP isn't a regular organic SEO signal. But it's free, and it's one of the first things customers see when they search "near me." That makes it a good place to start.
 
 ## Two different ranking systems
 

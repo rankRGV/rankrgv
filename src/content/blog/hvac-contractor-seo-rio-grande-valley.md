@@ -13,11 +13,11 @@ faqs:
   - question: "Does my HVAC business need separate pages for each RGV city?"
     answer: "Yes. A homepage mentioning five cities can't signal relevance to rank in each of them independently. City-specific pages are one of the highest-leverage moves available to any home service contractor in the Valley right now."
   - question: "Should RGV HVAC contractors run Google Ads?"
-    answer: "Google Local Services Ads are a good place to start for paid HVAC leads. You pay per verified call, not per click, and the \"Google Guaranteed\" badge increases trust with first-time callers. Running LSAs alongside organic SEO gives you visibility in two separate positions on the results page simultaneously."
+    answer: "Google Local Services Ads are a good place to start for paid HVAC leads. You pay per verified call, not per click, and the \"Google Verified\" badge increases trust with first-time callers. Running LSAs alongside organic SEO gives you visibility in two separate positions on the results page simultaneously."
   - question: "What's the most common reason RGV HVAC companies don't show up in the map pack?"
     answer: "Usually one of three things: the GBP primary category doesn't match the exact search term, the review count is too low relative to competitors, or the GBP address is far enough from the searcher that proximity overrides other signals. The first two are fixable."
   - question: "Does bilingual content help HVAC contractors in the RGV?"
-    answer: "Yes, and most RGV HVAC contractors don't use it. Spanish-language searches for HVAC services are nearly uncontested in the Valley. A Spanish version of your primary pages (even just the homepage and contact page) captures searches most of your competitors are completely invisible for."
+    answer: "Yes, if your customers speak Spanish, and in the Valley many do. A Spanish version of your main pages (even just the homepage and contact page) lets those customers read about you and call without switching languages."
 ---
 
 The Rio Grande Valley runs air conditioning from March through October, sometimes longer. Temperatures above 100°F are routine. That's not a climate detail. It's a business context that makes HVAC contractor SEO in this market different from anywhere else in the country.
@@ -43,7 +43,7 @@ Google decides who shows up in the map pack based on three factors: proximity of
 
 ## When should an RGV HVAC contractor start building their SEO?
 
-Before the summer peak, not during it. Every year in the Valley, demand for HVAC services starts climbing in late April. Contractors who have built their local SEO before that window see a significant call spike. Contractors who try to start SEO when the phones are already ringing miss the window entirely because local SEO takes months to build.
+Before the summer peak, not during it. Every year in the Valley, demand for HVAC services starts climbing in late April. Local SEO takes months to build, so work started in summer won't help much that same summer. Start in the fall or winter.
 
 A review collection system started in February compounds into 30 or 40 reviews by May. Started in June, you'll have 5 reviews by the time the season peaks. Think of your SEO like HVAC maintenance. It works best when maintained year-round, not only when it breaks.
 
@@ -51,7 +51,7 @@ A review collection system started in February compounds into 30 or 40 reviews b
 
 Your GBP is the single most important digital asset you own as an HVAC contractor in the RGV. Set the correct primary category first. "HVAC contractor" matches how most customers search, and it's what the top map pack listings in the Valley use. Then fill your service list with every specific service: AC repair, AC installation, AC maintenance, heat pump repair, mini-split installation, ductwork, duct cleaning, commercial HVAC, thermostat installation, indoor air quality.
 
-A profile with 15 services competes for 15 types of searches. Most RGV HVAC contractors list their primary category and stop, which means they only show up for the broadest "HVAC" search.
+A profile with 15 services competes for 15 types of searches. If you list only your primary category, you mostly show up for the broadest "HVAC" search.
 
 Post new photos weekly from job sites and geotag them to the city where the job happened. A photo from an install in Pharr, tagged to Pharr, tells Google your business is actively working in that city, a relevance signal that helps with proximity calculations for searchers there. (See our [Pharr market overview](/service-areas/pharr/) if that's a city you're targeting.)
 
@@ -95,13 +95,13 @@ SEO builds over months, not weeks, and nobody can honestly promise you a positio
 Yes. A homepage mentioning five cities can't signal relevance to rank in each of them independently. City-specific pages are one of the highest-leverage moves available to any home service contractor in the Valley right now.
 
 **Should RGV HVAC contractors run Google Ads?**
-Google Local Services Ads are a good place to start for paid HVAC leads. You pay per verified call, not per click, and the "Google Guaranteed" badge increases trust with first-time callers. Running LSAs alongside organic SEO gives you visibility in two separate positions on the results page simultaneously.
+Google Local Services Ads are a good place to start for paid HVAC leads. You pay per verified call, not per click, and the "Google Verified" badge increases trust with first-time callers. Running LSAs alongside organic SEO gives you visibility in two separate positions on the results page simultaneously.
 
 **What's the most common reason RGV HVAC companies don't show up in the map pack?**
 Usually one of three things: the GBP primary category doesn't match the exact search term, the review count is too low relative to competitors, or the GBP address is far enough from the searcher that proximity overrides other signals. The first two are fixable.
 
 **Does bilingual content help HVAC contractors in the RGV?**
-Yes, and most RGV HVAC contractors don't use it. Spanish-language searches for HVAC services are nearly uncontested in the Valley. A Spanish version of your primary pages (even just the homepage and contact page) captures searches most of your competitors are completely invisible for.
+Yes, if your customers speak Spanish, and in the Valley many do. A Spanish version of your main pages (even just the homepage and contact page) lets those customers read about you and call without switching languages.
 
 ---
 
